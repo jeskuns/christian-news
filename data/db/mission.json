@@ -2,7 +2,7 @@
   "category": "mission",
   "label": "宣教运动",
   "count": 52,
-  "updated_at": "2026-11-28T10:39:01.070630+08:00",
+  "updated_at": "2026-11-29T09:11:28.515559+08:00",
   "articles": [
     {
       "title": "David Platt Says There Are No “Innocent” People Who’ve Never Heard the Gospel",
@@ -52,7 +52,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-28T02:32:17.555809",
+      "fetched_at": "2026-11-29T01:05:05.431347",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -164,7 +164,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-28T02:32:17.527930",
+      "fetched_at": "2026-11-29T01:05:05.355152",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -192,7 +192,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-28T02:32:17.111906",
+      "fetched_at": "2026-11-29T01:05:05.159726",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -713,7 +713,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-28T02:32:17.406693",
+      "fetched_at": "2026-11-29T01:05:05.398524",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -824,7 +824,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-28T02:32:17.112007",
+      "fetched_at": "2026-11-29T01:05:05.160052",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -878,7 +878,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-28T02:32:17.555897",
+      "fetched_at": "2026-11-29T01:05:05.431482",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -906,7 +906,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-26T02:42:25.329039",
+      "fetched_at": "2026-11-29T01:05:05.086513",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1041,7 +1041,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-28T02:32:16.764094",
+      "fetched_at": "2026-11-29T01:05:05.085973",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1097,7 +1097,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-26T02:42:25.328831",
+      "fetched_at": "2026-11-29T01:05:05.086306",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1259,7 +1259,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-28T02:32:17.406958",
+      "fetched_at": "2026-11-29T01:05:05.399211",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1315,7 +1315,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-27T02:42:25.901702",
+      "fetched_at": "2026-11-29T01:05:05.160149",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -1399,7 +1399,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-28T02:32:17.556140",
+      "fetched_at": "2026-11-29T01:05:05.431778",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
