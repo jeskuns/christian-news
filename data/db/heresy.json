@@ -2,7 +2,7 @@
   "category": "heresy",
   "label": "异端辨析",
   "count": 63,
-  "updated_at": "2026-11-29T09:11:28.514090+08:00",
+  "updated_at": "2026-11-30T09:58:30.889947+08:00",
   "articles": [
     {
       "title": "Missionaries to the Jobless",
@@ -108,7 +108,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-29T01:05:08.010680",
+      "fetched_at": "2026-11-30T01:51:18.289601",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -136,7 +136,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-29T01:05:08.010462",
+      "fetched_at": "2026-11-30T01:51:18.289247",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -192,7 +192,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-29T01:05:08.010579",
+      "fetched_at": "2026-11-30T01:51:18.289433",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -948,7 +948,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-14T23:42:39.622418",
+      "fetched_at": "2026-11-30T01:51:18.290259",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -1680,6 +1680,34 @@
       "id": "76028826457f34a8"
     },
     {
+      "title": "Lifelong Latter-day Saints are more religious than both former members and converts",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYlpzQjJ1VThfdHVYRnBLTWVxbUdLc29WOFRTcjVIVHUxRmxEOUFab0pNSnA4QlBiQ0JMZkFfZUdvck1neE50d0FGa0dueV9uMUdsOXdtN0tvUnMzMU1Idy11NEEtdGNsRWlpSUw3UGZBRlhrZXRwdXg3YlJ4blpnb0VSTVRCbnB3WDhiOGJ4Ym9ha2FTdEF0MThucmlnODFFbUdQajVwOFZaVnNKa2xXdkUyTjZpcEVDbFVzUHdVRTcwU2tZY3d4VFhaejc?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-09-22",
+      "summary": "Lifelong Latter-day Saints are more religious than both former members and converts Pew Research Center",
+      "summary_zh": "终生是后期圣徒的人比曾经是成员的人和归信者都更虔诚皮尤研究中心",
+      "title_zh": "终生是后期圣徒的人比曾经是成员的人和归信者都更虔诚。",
+      "content": "",
+      "content_zh": "",
+      "author": "Pew Research Center",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-11-30T01:51:18.290109",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "Pew Research Center"
+      },
+      "id": "db4ea5081749625c"
+    },
+    {
       "title": "韩国朴振英回应邪教质疑：教会里有新天地出身，不代表教会就是新天地",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14OGU4dXdsNkh1WHktb2NFczlTQU1OQ0pwbUJxZkJwdkY1ekpNbjZ5dDJQaEk3VzBqQzdaTldVSFpYS3E5QXlaNWc0RmJBZFJNdlI0VDVn?oc=5",
       "category": "heresy",
@@ -1733,34 +1761,6 @@
         "publisher": "EL PAÍS English"
       },
       "id": "ef9fa3f230f396e7"
-    },
-    {
-      "title": "10th Circuit affirms dismissal of Mormon church tithing fraud class action as too late",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYXJDbTNfSEFoTUFSOEM4VEs1MEt4QUtVb0NnUi1vMG1lanFTU2p1MF9yelduZHR1RHpyUGp0S3VTLUFPN1JxX293Wml6ZDlnQzJ3RXZlMTFPOHFfVjFpRVlzN2d3OEp0YkExYW5iQ0dsSnNvNXU2Nl9YT281eUVoTEpwOFBFeE1SMTVEbW1DVHhtRGFhMWNqWnhsM0U4RXN4U2NDd0x1bTltc1g1VzZLTDlqWE5iYThB?oc=5",
-      "category": "heresy",
-      "source": "摩门教 LDS",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-08-31",
-      "summary": "10th Circuit affirms dismissal of Mormon church tithing fraud class action as too late Courthouse News Service",
-      "summary_zh": "第十巡回法院确认驳回摩门教教堂什一税欺诈集体诉讼，因为为时已晚 法院新闻服务",
-      "title_zh": "第10巡回法院确认解雇摩门教会什一税欺诈集体诉讼为时已晚",
-      "content": "",
-      "content_zh": "",
-      "author": "Courthouse News Service",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-11-27T02:42:29.773058",
-      "extra": {
-        "provider": "google_news",
-        "query": "Mormon LDS church",
-        "publisher": "Courthouse News Service"
-      },
-      "id": "7fcae62a133a0577"
     }
   ]
 }
