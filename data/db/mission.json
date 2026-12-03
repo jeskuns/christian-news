@@ -1,8 +1,8 @@
 {
   "category": "mission",
   "label": "宣教运动",
-  "count": 49,
-  "updated_at": "2026-12-03T00:10:07.780416+08:00",
+  "count": 48,
+  "updated_at": "2026-12-04T04:36:52.610283+08:00",
   "articles": [
     {
       "title": "David Platt Says There Are No “Innocent” People Who’ve Never Heard the Gospel",
@@ -52,7 +52,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-29T01:05:05.431347",
+      "fetched_at": "2026-12-03T20:28:27.681219",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -164,7 +164,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-02T15:59:30.507546",
+      "fetched_at": "2026-12-03T20:28:27.597408",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -192,7 +192,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-02T15:59:30.227361",
+      "fetched_at": "2026-12-03T20:28:27.112451",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -713,7 +713,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-02T15:59:30.938146",
+      "fetched_at": "2026-12-03T20:28:27.453268",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -796,7 +796,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-28T02:32:17.528177",
+      "fetched_at": "2026-12-03T20:28:27.597596",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -824,7 +824,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-30T01:51:14.220265",
+      "fetched_at": "2026-12-03T20:28:27.112559",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -878,7 +878,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-29T01:05:05.431482",
+      "fetched_at": "2026-12-03T20:28:27.681118",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -906,7 +906,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-30T01:51:14.146582",
+      "fetched_at": "2026-12-03T20:28:26.935274",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -971,33 +971,6 @@
       "id": "5bf5ea3cb30d1b34"
     },
     {
-      "title": "Lora Mae Toedter - View Obituary & Service Information",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aVHJrYjRjVExOR0FFN29MUlA5aVVvSkt4ZE1TYTF3VDdPTlN5dHpzSWl0VW9hbGZfVThiZ0tkcndpSDZYY1p4eTBFLXZkVmYyZFRvY0lFOEk0dmFBZVVxY2FnTVh5TEhoZXBB?oc=5",
-      "category": "mission",
-      "source": "Wycliffe Bible Translators",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-10-04",
-      "summary": "Lora Mae Toedter - View Obituary & Service Information www.washburn-mcreavy.com",
-      "summary_zh": "Lora Mae Toedter -查看讣告和服务信息www.washburn-mcreavy.com",
-      "title_zh": "Lora Mae Toedter -查看讣告和服务信息",
-      "content": "",
-      "author": "www.washburn-mcreavy.com",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-10-30T01:22:24.773030",
-      "extra": {
-        "provider": "google_news",
-        "query": "Wycliffe Bible translators",
-        "publisher": "www.washburn-mcreavy.com"
-      },
-      "content_zh": ""
-    },
-    {
       "title": "Bible Translation Year in Review: Dozens of Languages Receive New Testament",
       "url": "https://example.org/news/bible-translation",
       "category": "mission",
@@ -1041,7 +1014,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-02T15:59:29.787649",
+      "fetched_at": "2026-12-03T20:28:26.934764",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1097,7 +1070,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-30T01:51:14.146124",
+      "fetched_at": "2026-12-03T20:28:26.935193",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1259,7 +1232,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-29T01:05:05.399211",
+      "fetched_at": "2026-12-03T20:28:27.453750",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",

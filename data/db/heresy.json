@@ -1,9 +1,65 @@
 {
   "category": "heresy",
   "label": "异端辨析",
-  "count": 66,
-  "updated_at": "2026-12-03T00:10:07.778239+08:00",
+  "count": 69,
+  "updated_at": "2026-12-04T04:36:52.602868+08:00",
   "articles": [
+    {
+      "title": "Latest from Mormon Land: Oaks remembers those hurting at Christmas; Temple Square gets last statue",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd3NSd2V5YjdHUmtpNlhad0VEWFdmNzRJck5OQmVPVW1tbzdRSmctNlZTTVJvZWVVX3M2dU15dDhhamRBSk1lUEdNZEJwNEgyYUhqR010Z1hCSkNVUThOUnJQTWNUdFlCYmgtSEZoUnllMWhDX0VSR3V3bWNxeGoxcjk2NA?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-03",
+      "summary": "Latest from Mormon Land: Oaks remembers those hurting at Christmas; Temple Square gets last statue The Salt Lake Tribune",
+      "summary_zh": "摩门教之地的最新消息：奥克斯纪念那些在圣诞节受到伤害的人；圣殿广场获得最后一座雕像 - 盐湖论坛报",
+      "title_zh": "摩门之地最新消息：奥克斯长老缅怀那些在圣诞节期间遭受痛苦的人；圣殿广场迎来最后一尊雕像",
+      "content": "",
+      "content_zh": "",
+      "author": "The Salt Lake Tribune",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-03T20:28:30.886127",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "The Salt Lake Tribune"
+      },
+      "id": "4654e2158e868e69"
+    },
+    {
+      "title": "Did the church really forbid members from saying ‘Mormon’?",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd0pYbnVRVEVvenMyZ2FMZEhfTkNqcGhoWG9vR1hQTnB6MjBvaHZWelFwQUNxMExjZWFMOFZQdlZnbUJJNUJwR1VLcjRrUjVrTHB0TnBBcnphWUZGd2gzOFFwWTl0WVNqQXV6ejhYaU1GbmpIdTNqYVRYY3hNc29OSVRlTXJEemduZGU4?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-02",
+      "summary": "Did the church really forbid members from saying ‘Mormon’? Deseret News",
+      "summary_zh": "教会真的禁止成员说“摩门教”吗？沙漠新闻",
+      "title_zh": "教会是否真的禁止成员说“摩门”这个词？",
+      "content": "",
+      "content_zh": "",
+      "author": "Deseret News",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-03T20:28:30.886250",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "Deseret News"
+      },
+      "id": "53708834046c602b"
+    },
     {
       "title": "Mormon church to hold 5th annual Nativity Festival",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU1JlTl9Xbl9zd0hrQ1l5RUp6TlhVYVJWRi0zZkI1Wk9fZ3ZrN0ZrZ0pJZ2MwWFNwcXF2U1hRd1lVRW9OeHE3elQ1NUdkdkZMOXhlVmZkOXBKV0ptajh2aXRVZjNucHp6NzlqT0p4TWoxQnRhUnZ1RVhFek9MN0lDZEdUWkp4dU5XN1IzdXB5MEsxT25Dc0daV0h4bHZTU2RBNVNoa3djc0MtWjktM2FYalJ1WFVLaUhVVS1sTW5yaDFpRHpjbnc2aEZUMVQ?oc=5",
@@ -451,6 +507,34 @@
         "publisher": "Chicago Sun-Times"
       },
       "id": "51d09e94aebdd4a0"
+    },
+    {
+      "title": "On Tattoos",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DMndTbG4wZ0k5LXBRN0xnTUZacnZPaElHTTdfWTVvNXNiem1pamlnWWpmdDhMV0tVbVRXVGJZaVNnY0U3Y0RSZldIOTRaMlgySmxadHFYYzZaWnNSRTdJ?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-11-17",
+      "summary": "On Tattoos By Common Consent",
+      "summary_zh": "关于纹身的共同同意",
+      "title_zh": "关于纹身",
+      "content": "",
+      "content_zh": "",
+      "author": "By Common Consent",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-03T20:28:30.886602",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "By Common Consent"
+      },
+      "id": "f74d18a836c8e10f"
     },
     {
       "title": "Sister Wives’ Janelle Brown Recalls Being ‘Excommunicated’ From LDS Church While Pregnant",
@@ -976,7 +1060,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-01T09:18:19.071940",
+      "fetched_at": "2026-12-03T20:28:30.886684",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
