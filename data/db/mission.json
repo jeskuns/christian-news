@@ -1,8 +1,8 @@
 {
   "category": "mission",
   "label": "宣教运动",
-  "count": 48,
-  "updated_at": "2026-12-04T04:36:52.610283+08:00",
+  "count": 43,
+  "updated_at": "2026-12-05T10:26:50.235791+08:00",
   "articles": [
     {
       "title": "David Platt Says There Are No “Innocent” People Who’ve Never Heard the Gospel",
@@ -52,7 +52,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-03T20:28:27.681219",
+      "fetched_at": "2026-12-05T02:19:12.975630",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -164,7 +164,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-03T20:28:27.597408",
+      "fetched_at": "2026-12-05T02:19:12.824651",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -192,7 +192,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-03T20:28:27.112451",
+      "fetched_at": "2026-12-05T02:19:12.569978",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -685,7 +685,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-02T15:59:30.938022",
+      "fetched_at": "2026-12-05T02:19:13.085379",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -713,7 +713,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-03T20:28:27.453268",
+      "fetched_at": "2026-12-05T02:19:13.085491",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -796,7 +796,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-03T20:28:27.597596",
+      "fetched_at": "2026-12-05T02:19:12.824870",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -824,7 +824,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-03T20:28:27.112559",
+      "fetched_at": "2026-12-05T02:19:12.570103",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -878,7 +878,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-03T20:28:27.681118",
+      "fetched_at": "2026-12-05T02:19:12.975511",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -906,7 +906,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-03T20:28:26.935274",
+      "fetched_at": "2026-12-05T02:19:12.317423",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1014,7 +1014,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-03T20:28:26.934764",
+      "fetched_at": "2026-12-05T02:19:12.316854",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1070,7 +1070,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-03T20:28:26.935193",
+      "fetched_at": "2026-12-05T02:19:12.317300",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1211,146 +1211,6 @@
         "publisher": "MyJoyOnline"
       },
       "content_zh": ""
-    },
-    {
-      "title": "Missionaries are still going to Africa. But for African Christian leaders, it is the West that needs help",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIOU9WMEtvN085WXYyYnhaSmhxZ3hRaGRhX0h0NTI5RDYyeHNvMWJ3c0dueGhzcmFiV1ozUGhtaXZBU0tlZTVGbGxCOHg5ZW5OMjhxVGFPMnFhRGJHT0x5V3dTdUFMaFZmdlJfOWpPeXFHN3JtUHBlZXBOTnpsdw?oc=5",
-      "category": "mission",
-      "source": "非洲宣教",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-09-04",
-      "summary": "Missionaries are still going to Africa. But for African Christian leaders, it is the West that needs help CNN",
-      "summary_zh": "传教士仍然要去非洲。但对于非洲的基督教领袖来说，西方需要CNN的帮助，",
-      "title_zh": "传教士仍然要去非洲。但对于非洲的基督教领袖来说，需要帮助的是西方",
-      "content": "",
-      "content_zh": "",
-      "author": "CNN",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "非洲",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-03T20:28:27.453750",
-      "extra": {
-        "provider": "google_news",
-        "query": "Christian mission Africa",
-        "publisher": "CNN"
-      },
-      "id": "507fd369f04ef917"
-    },
-    {
-      "title": "African Churches Are Sending Missionaries to the West as Christianity Shifts South",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmTnBzVXN0alU1d1FfanRWanRFMEl0eXVndmV1XzVrQ3cxczNhY1hZeXoyTV9ONWhmN3Zpejl3WEJUam0tNFA3d0ZnbjlqSFNWSjd2RGE0V05OMVlTaWp3U1pNcENOUVRV?oc=5",
-      "category": "mission",
-      "source": "非洲宣教",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-09-04",
-      "summary": "African Churches Are Sending Missionaries to the West as Christianity Shifts South Mezha.net",
-      "summary_zh": "随着基督教向南方Mezha.net转移，非洲教会正在向西方派遣传教士",
-      "title_zh": "随着基督教向南转移，非洲教会正在向西方派遣传教士",
-      "content": "",
-      "content_zh": "",
-      "author": "Mezha.net",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "非洲",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-02T15:59:30.938556",
-      "extra": {
-        "provider": "google_news",
-        "query": "Christian mission Africa",
-        "publisher": "Mezha.net"
-      },
-      "id": "048adc9ab914e525"
-    },
-    {
-      "title": "News - 143rd Cyber Operations, 194th Intelligence Squadrons mobilize to support global missions",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaGo3V0JMUW5teVFVdFlUMFZkTFNUSzdaVUYwY0d1eVc2NTZidmZ5LWlsT3JRZ1FlZ2xfRmhxay15NklUMC1wbnlaMURHLURoSC1kamJoSnNsR0ZkUmZlY2VCd3RUMGxHY1I0WlNLMEoyNzFxMDZlTnl5UWZ1T0NMal9tVFZZMENyU2V1SXgyZk9icDU1dzU3U1dLNnY0MjB5VDlkWDlTeWQ5NExmWm5vUS1Od0NWV1JWTXJTMXdR?oc=5",
-      "category": "mission",
-      "source": "Operation Mobilization",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-09-04",
-      "summary": "News - 143rd Cyber Operations, 194th Intelligence Squadrons mobilize to support global missions DVIDS",
-      "summary_zh": "新闻-第143网络行动，第194情报中队动员起来支持全球任务DVIDS",
-      "title_zh": "新闻-第143网络行动，第194情报中队动员起来支持全球任务",
-      "content": "",
-      "content_zh": "",
-      "author": "DVIDS",
-      "tags": [],
-      "language": "en",
-      "country": "GB",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-11-30T01:51:14.220429",
-      "extra": {
-        "provider": "google_news",
-        "query": "Operation Mobilization mission",
-        "publisher": "DVIDS"
-      },
-      "id": "1916c3f179fdaa9f"
-    },
-    {
-      "title": "Missionaries are still going to Africa. But for African Christian leaders, it is the West that needs help",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZUg0bENLcHZjREpTdW1zWFFrNnoxcTE5aFRlT1NzRDJPTm1lRGpONDZTVC1fNFRfcXlaaXRUUWhUWU5RelBVblBzT2RNLU9xSV84OFY0azlzSmpCbXcwUVJfcXRaS29jTUtMVUZZeXZacHpCcFA1eWVONTBjMndhVkFFcw?oc=5",
-      "category": "mission",
-      "source": "伊斯兰宣教",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-09-04",
-      "summary": "Missionaries are still going to Africa. But for African Christian leaders, it is the West that needs help CNN",
-      "summary_zh": "传教士仍然要去非洲。但对于非洲的基督教领袖来说，西方需要CNN的帮助，",
-      "title_zh": "传教士仍然要去非洲。但对于非洲的基督教领袖来说，需要帮助的是西方",
-      "content": "",
-      "content_zh": "",
-      "author": "CNN",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-11-17T02:50:08.015036",
-      "extra": {
-        "provider": "google_news",
-        "query": "Christian mission to",
-        "publisher": "CNN"
-      },
-      "id": "9dc30ea6a82b03fc"
-    },
-    {
-      "title": "Jesus camp booted from Burning Man in wild culture clash as group accused of breaking festival rules: ‘Wicked and sad’",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNb1pyTWx3Qm45a3M3c0w3QTEyUDRaQ2ZTOWZSRVBiQ204YlF1VE1nZnFKdy1PaWZGSkI5NXd5WTBRUzl2SW1YaHczcEE2S3hybUMzRnd5TDZaeTVreVQwZkhwSzc0azdMSEk3ZkpmLU5TLVYwanlpUmM0ME9PX1ZYUmhnS1lELS1QMWplTlpZOHVwT0VtbGN6a2pQaTE1VjZ3MThEZWdreEphY0U4TDZQOXVGdVNrNGszX0V5OGduY3psbE9SUWh0QS1FMElaWllvRUVpaWJIOVBIMkpHbVBqRHNNN0JFNkU1enRkd1FBSWdxb2oxV19hVFB3?oc=5",
-      "category": "mission",
-      "source": "伊斯兰宣教",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-09-04",
-      "summary": "Jesus camp booted from Burning Man in wild culture clash as group accused of breaking festival rules: ‘Wicked and sad’ New York Post",
-      "summary_zh": "Jesus Camp在野外文化中从\"烧人\"中脱颖而出,",
-      "title_zh": "耶稣营因被指违反节日规则而被逐出火人节，引发激烈文化冲突：“邪恶而悲哀”",
-      "content": "",
-      "content_zh": "",
-      "author": "New York Post",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-11-17T02:50:08.015701",
-      "extra": {
-        "provider": "google_news",
-        "query": "Christian mission to",
-        "publisher": "New York Post"
-      },
-      "id": "27ae1d3580ae89a2"
     }
   ]
 }
