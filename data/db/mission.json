@@ -1,8 +1,8 @@
 {
   "category": "mission",
   "label": "宣教运动",
-  "count": 43,
-  "updated_at": "2026-12-05T10:26:50.235791+08:00",
+  "count": 42,
+  "updated_at": "2026-12-06T09:39:26.913133+08:00",
   "articles": [
     {
       "title": "David Platt Says There Are No “Innocent” People Who’ve Never Heard the Gospel",
@@ -52,7 +52,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-05T02:19:12.975630",
+      "fetched_at": "2026-12-06T01:32:30.598732",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -164,7 +164,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-05T02:19:12.824651",
+      "fetched_at": "2026-12-06T01:32:30.681540",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -192,7 +192,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-05T02:19:12.569978",
+      "fetched_at": "2026-12-06T01:32:30.228371",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -685,7 +685,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-05T02:19:13.085379",
+      "fetched_at": "2026-12-06T01:32:30.822003",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -713,7 +713,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-05T02:19:13.085491",
+      "fetched_at": "2026-12-06T01:32:30.822273",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -796,7 +796,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-05T02:19:12.824870",
+      "fetched_at": "2026-12-06T01:32:30.681883",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -824,7 +824,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-05T02:19:12.570103",
+      "fetched_at": "2026-12-06T01:32:30.228547",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -878,7 +878,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-05T02:19:12.975511",
+      "fetched_at": "2026-12-06T01:32:30.598562",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -906,7 +906,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-05T02:19:12.317423",
+      "fetched_at": "2026-12-06T01:32:29.960294",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1014,7 +1014,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-05T02:19:12.316854",
+      "fetched_at": "2026-12-06T01:32:29.959452",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1070,7 +1070,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-05T02:19:12.317300",
+      "fetched_at": "2026-12-06T01:32:29.960144",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1185,32 +1185,6 @@
         "publisher": "《時代論壇》Christian Times"
       },
       "id": "5e151e71eeb710d6"
-    },
-    {
-      "title": "Mission schools have the right to remain 100% Christian – Christian Apologetic Alliance",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3ZJcGNnMUNtNzVWMXFmeVg3d0RUWmsyUmk4OUU2bUdBem9lUy1ES0pjS1NxczNuMzZGaFF6WFRIUTN2N2JjUFA0ai1JODFtUk1NSDk5X2YxeUxFWmNMdTFLZEE5cGVOdzU3NzdKOElZeFJwR1JrUHNqQ0YzUElqTjNQNU53bHJTcXl3Y3N5M1VaUGNPLTdmSFJqQkxSQTlMZUFDUklQaHh6dnc5Mk5xdFVLZw?oc=5",
-      "category": "mission",
-      "source": "伊斯兰宣教",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-09-06",
-      "summary": "Mission schools have the right to remain 100% Christian – Christian Apologetic Alliance MyJoyOnline",
-      "summary_zh": "",
-      "title_zh": "",
-      "content": "",
-      "author": "MyJoyOnline",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "fetched_at": "2026-10-29T02:35:11.317420",
-      "extra": {
-        "provider": "google_news",
-        "query": "Christian mission to Muslims",
-        "publisher": "MyJoyOnline"
-      },
-      "content_zh": ""
     }
   ]
 }

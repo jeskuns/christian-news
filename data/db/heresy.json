@@ -1,8 +1,8 @@
 {
   "category": "heresy",
   "label": "异端辨析",
-  "count": 72,
-  "updated_at": "2026-12-05T10:26:50.226117+08:00",
+  "count": 73,
+  "updated_at": "2026-12-06T09:39:26.901224+08:00",
   "articles": [
     {
       "title": "Tiny East Texas town in line for new LDS meetinghouse",
@@ -24,13 +24,41 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-05T02:19:16.483063",
+      "fetched_at": "2026-12-06T01:32:35.127376",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
         "publisher": "Chron"
       },
       "id": "5b6ae31facd3a8ec"
+    },
+    {
+      "title": "What reality TV and Instagram get wrong about being a Mormon wife",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQjZuOENxSEFDaThhcDlyQVZuZTUtT2xJeXhJWERYUC1vUHA0WGRVdG9fQ19CcjItLVctU0RhTHFPV1dQNEh1aUtvNFQtU0c2amhiWkZNRk56MlR6QmhSZlhSNFo3RlM3MG5SdWtDSDRCZXEyNXQtU1VvaDJMYk5EODd2REZ2ZGszclFLQzJubDlxT0ZobDNXX0ZBWWFqdld4?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-05",
+      "summary": "What reality TV and Instagram get wrong about being a Mormon wife New York Post",
+      "summary_zh": "真人秀节目和Instagram对摩门教妻子有什么误解《纽约邮报》",
+      "title_zh": "真人秀和Instagram对摩门教妻子有什么误解",
+      "content": "",
+      "content_zh": "",
+      "author": "New York Post",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-06T01:32:35.126372",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "New York Post"
+      },
+      "id": "134ba00f45e69ef9"
     },
     {
       "title": "Mormon Church Sex Abuse Lawsuits",
@@ -52,7 +80,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-05T02:19:16.482816",
+      "fetched_at": "2026-12-06T01:32:35.126905",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -108,7 +136,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-05T02:19:16.483173",
+      "fetched_at": "2026-12-06T01:32:35.126729",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -136,7 +164,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-05T02:19:16.482948",
+      "fetched_at": "2026-12-06T01:32:35.126560",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -612,7 +640,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-05T02:19:16.483670",
+      "fetched_at": "2026-12-06T01:32:35.127663",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -1144,7 +1172,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-05T02:19:16.483757",
+      "fetched_at": "2026-12-06T01:32:35.127825",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
