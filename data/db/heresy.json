@@ -2,7 +2,7 @@
   "category": "heresy",
   "label": "异端辨析",
   "count": 73,
-  "updated_at": "2026-12-06T09:39:26.901224+08:00",
+  "updated_at": "2026-12-07T09:54:23.837055+08:00",
   "articles": [
     {
       "title": "Tiny East Texas town in line for new LDS meetinghouse",
@@ -24,7 +24,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-06T01:32:35.127376",
+      "fetched_at": "2026-12-07T01:47:20.501929",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -52,7 +52,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-06T01:32:35.126372",
+      "fetched_at": "2026-12-07T01:47:20.501772",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -80,7 +80,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-06T01:32:35.126905",
+      "fetched_at": "2026-12-07T01:47:20.501426",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -164,7 +164,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-06T01:32:35.126560",
+      "fetched_at": "2026-12-07T01:47:20.501231",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -332,7 +332,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-02T15:59:34.028059",
+      "fetched_at": "2026-12-07T01:47:20.501607",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -640,7 +640,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-06T01:32:35.127663",
+      "fetched_at": "2026-12-07T01:47:20.502593",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
