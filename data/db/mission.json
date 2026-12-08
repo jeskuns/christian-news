@@ -1,8 +1,8 @@
 {
   "category": "mission",
   "label": "宣教运动",
-  "count": 53,
-  "updated_at": "2026-12-07T09:54:23.835046+08:00",
+  "count": 52,
+  "updated_at": "2026-12-08T14:52:43.738696+08:00",
   "articles": [
     {
       "title": "Cardinal Ferrão Calls on Christians to Take Up Missionary Responsibility",
@@ -220,7 +220,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:47:16.369286",
+      "fetched_at": "2026-12-08T06:41:49.095465",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -388,7 +388,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:47:16.268911",
+      "fetched_at": "2026-12-08T06:41:49.056987",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -416,7 +416,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:47:15.957542",
+      "fetched_at": "2026-12-08T06:41:48.741284",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -909,7 +909,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-06T01:32:30.822003",
+      "fetched_at": "2026-12-08T06:41:49.252169",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -937,10 +937,10 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:47:17.013255",
+      "fetched_at": "2026-12-08T06:41:49.252434",
       "extra": {
         "provider": "google_news",
-        "query": "Christian mission",
+        "query": "Christian mission Africa",
         "publisher": "EWTN News"
       },
       "id": "5b75fe7b127f5fd1"
@@ -1048,7 +1048,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:47:16.269268",
+      "fetched_at": "2026-12-08T06:41:49.057221",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -1076,7 +1076,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:47:15.957726",
+      "fetched_at": "2026-12-08T06:41:48.741416",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -1130,7 +1130,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:47:16.369106",
+      "fetched_at": "2026-12-08T06:41:49.095340",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1266,7 +1266,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:47:15.830219",
+      "fetched_at": "2026-12-08T06:41:48.431079",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1322,7 +1322,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:47:15.830899",
+      "fetched_at": "2026-12-08T06:41:48.431546",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1465,34 +1465,6 @@
         "publisher": "Baylor Magazine"
       },
       "id": "f7a60dbf06f59a8e"
-    },
-    {
-      "title": "非洲基督徒「逆向」西方宣教机构总监：受众多为非裔移民",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSzBSZ1NTckZjNEVuSlBtYnBacm5FQnZZdmhwT2liUTAybjJ5MDFDNU15RFpMaW5mR0pHenFmanpHTk1fQ0ZyUDVQVHJabUZXc2UxWWxNY0hTLVk4OEcwazhSM1dTQnNmVmpmckY0ZV9ibjB1UlVXQmN5djB0MUlvczhDYkFjWDgzSjNUeVFHN0g3ZFAzNkFHdjl6V091blJGODI3bng3WFRpY0FyNXJBdEtITVc?oc=5",
-      "category": "mission",
-      "source": "宣教运动（中文）",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-09-08",
-      "summary": "非洲基督徒「逆向」西方宣教机构总监：受众多为非裔移民 《時代論壇》Christian Times",
-      "summary_zh": "",
-      "title_zh": "",
-      "content": "",
-      "content_zh": "",
-      "author": "《時代論壇》Christian Times",
-      "tags": [],
-      "language": "zh",
-      "country": "CN",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-11-13T00:56:18.875308",
-      "extra": {
-        "provider": "google_news",
-        "query": "基督教 宣教 宣教士 差会",
-        "publisher": "《時代論壇》Christian Times"
-      },
-      "id": "5e151e71eeb710d6"
     }
   ]
 }

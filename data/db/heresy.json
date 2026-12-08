@@ -1,9 +1,67 @@
 {
   "category": "heresy",
   "label": "异端辨析",
-  "count": 73,
-  "updated_at": "2026-12-07T09:54:23.837055+08:00",
+  "count": 77,
+  "updated_at": "2026-12-08T14:52:43.736540+08:00",
   "articles": [
+    {
+      "title": "Striking while ‘iron is hot’? LDS Church announces 16 new missions.",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BMGJYMldERzBUZHdPZlRsRk9CamlsbklRY3czR0Jta2dzZm5qaDk5TkxBNWlyUjNxWjVhMWhHd3dzRlBNUWZzZ25laXN4bWdrcmM5clZXNGpTdXBUZjFYREhYU1YtT2JwbWVfdTlzTEdtVk5XODc2Q2tB?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-07",
+      "summary": "Striking while ‘iron is hot’? LDS Church announces 16 new missions. The Salt Lake Tribune",
+      "summary_zh": "趁热打铁？ LDS 教会宣布 16 个新使命。盐湖论坛报",
+      "title_zh": "趁热打铁？耶稣基督后期圣徒教会宣布设立16个新传道部。",
+      "content": "",
+      "content_zh": "",
+      "author": "The Salt Lake Tribune",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-08T06:41:52.954071",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "The Salt Lake Tribune"
+      },
+      "id": "66092e040dd70c9e"
+    },
+    {
+      "title": "Polls Showed Idahoans Backed Abortion Rights. Then the Mormon Church Weighed In.",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMk5DSkRoSTExcEJ2WEh4d0RxeG8xV3FaSXppUlM0VnJabXd1U0NZQkNiU2JTdTlHOFBMNkNkWUpvQW8yc3l1VngzNjVIU2RDdjh0Q3hYUVgyS25QXzYwY1FrSDZFak9mNHdYcEVSd1NxTmtKTWJhX3lybTFTZmFPWlpuSEwtRFBYOTBFLUVrTW5qcTczcVh0Mk53VzQxb2Z1WlU5TENWc3hWSVpOMmRKVmlScHVMYi13NmMxelBCQ1ZWUQ?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-07",
+      "summary": "Polls Showed Idahoans Backed Abortion Rights. Then the Mormon Church Weighed In. Mother Jones",
+      "summary_zh": "民意调查显示爱达荷州人支持堕胎权。然后摩门教教会也介入了。琼斯妈妈",
+      "title_zh": "民意调查显示，爱达荷州居民支持堕胎权。然后，摩门教会介入了。",
+      "content": "",
+      "content_zh": "",
+      "author": "Mother Jones",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [
+        "堕胎"
+      ],
+      "priority": 2,
+      "fetched_at": "2026-12-08T06:41:52.954438",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "Mother Jones"
+      },
+      "id": "437221b0687b2d4c"
+    },
     {
       "title": "Tiny East Texas town in line for new LDS meetinghouse",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdDN1MVBJSHRwblQwQnBaXzhHbDNzd21vb1FsYUhWa3M4SmYwNnE4OVRfV081WVhzdm9JMVI3akNkZ29MZDNKdC15enlRa2VmcTdVQkRhQk1LbUpyY3pLbUMzbE1CdE1SVzV3TjUwRGY5WHNNNlMtaEVCOVZRY1A4NV8xMkxpSlFPeXBkQzJHd3ZLUQ?oc=5",
@@ -52,13 +110,41 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:47:20.501772",
+      "fetched_at": "2026-12-08T06:41:52.954787",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
         "publisher": "New York Post"
       },
       "id": "134ba00f45e69ef9"
+    },
+    {
+      "title": "Jehovah's Witness Cult Leader Shuts Down Our Conversation! - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4xUS1idERITnRDQkxWMVU4aXJnTHgwc0R4S1ZYaVFtdTEyQjRfcVhESWxteDVCOV9FYmU0?oc=5",
+      "category": "heresy",
+      "source": "耶和华见证人",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-05",
+      "summary": "Jehovah's Witness Cult Leader Shuts Down Our Conversation! - YouTube Howl.Link",
+      "summary_zh": "耶和华见证人邪教领袖终止了我们的谈话！ - YouTube Howl.Link",
+      "title_zh": "耶和华见证会邪教领袖终止了我们的谈话！ - YouTube",
+      "content": "",
+      "content_zh": "",
+      "author": "Howl.Link",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-08T06:41:52.588806",
+      "extra": {
+        "provider": "google_news",
+        "query": "Jehovah's Witnesses cult Christianity",
+        "publisher": "Howl.Link"
+      },
+      "id": "5a6c35811a59d8bc"
     },
     {
       "title": "Mormon Church Sex Abuse Lawsuits",
@@ -80,7 +166,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:47:20.501426",
+      "fetched_at": "2026-12-08T06:41:52.954624",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -136,13 +222,41 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-06T01:32:35.126729",
+      "fetched_at": "2026-12-08T06:41:52.955256",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
         "publisher": "The Salt Lake Tribune"
       },
       "id": "4654e2158e868e69"
+    },
+    {
+      "title": "Outdoor Boys’ Bizarre Mormon Speech Goes Viral | What Are Students Taught? – Mormon News | Ep. 2243",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOFJnVTczZHN0ZXZTbFBRY05nQXV1T2RudUo1bW9teU9qSk5Qdml4TzN4c1hYMWp4czFwNVc3MnhhVHBxdldZQ2IxTm0wTUZuZVZwbm9pWGplSWloQmoyVUtpTFJtQ2JQbUxvN2duczYyek5oUVVBRi03Y2dMTklPNXpn?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-03",
+      "summary": "Outdoor Boys’ Bizarre Mormon Speech Goes Viral | What Are Students Taught? – Mormon News | Ep. 2243 Mormon Stories",
+      "summary_zh": "Outdoor Boys’ Bizarre Mormon Speech Goes Viral |学生教什么？ – 摩门教新闻 | EP。第2243章 摩门教故事",
+      "title_zh": "户外男孩的怪异摩门教演讲爆红 | 学生们被教导了什么？–摩门新闻 | 第2243集",
+      "content": "",
+      "content_zh": "",
+      "author": "Mormon Stories",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-08T06:41:52.955109",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "Mormon Stories"
+      },
+      "id": "9b933fcf373b9a20"
     },
     {
       "title": "Did the church really forbid members from saying ‘Mormon’?",
@@ -164,7 +278,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:47:20.501231",
+      "fetched_at": "2026-12-08T06:41:52.954264",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -388,7 +502,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-01T09:18:19.071148",
+      "fetched_at": "2026-12-08T06:41:52.954951",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -780,7 +894,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-24T04:40:16.763811",
+      "fetched_at": "2026-12-08T06:41:52.955391",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
