@@ -2,7 +2,7 @@
   "category": "heresy",
   "label": "异端辨析",
   "count": 77,
-  "updated_at": "2026-12-08T14:52:43.736540+08:00",
+  "updated_at": "2026-12-09T12:43:34.610137+08:00",
   "articles": [
     {
       "title": "Striking while ‘iron is hot’? LDS Church announces 16 new missions.",
@@ -54,7 +54,7 @@
         "堕胎"
       ],
       "priority": 2,
-      "fetched_at": "2026-12-08T06:41:52.954438",
+      "fetched_at": "2026-12-09T04:35:57.706933",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -82,7 +82,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:47:20.501929",
+      "fetched_at": "2026-12-09T04:35:57.707297",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -110,7 +110,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-08T06:41:52.954787",
+      "fetched_at": "2026-12-09T04:35:57.707209",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -138,7 +138,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-08T06:41:52.588806",
+      "fetched_at": "2026-12-09T04:35:57.390285",
       "extra": {
         "provider": "google_news",
         "query": "Jehovah's Witnesses cult Christianity",
@@ -166,7 +166,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-08T06:41:52.954624",
+      "fetched_at": "2026-12-09T04:35:57.706724",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -278,7 +278,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-08T06:41:52.954264",
+      "fetched_at": "2026-12-09T04:35:57.706494",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -446,7 +446,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:47:20.501607",
+      "fetched_at": "2026-12-09T04:35:57.706620",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -502,7 +502,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-08T06:41:52.954951",
+      "fetched_at": "2026-12-09T04:35:57.707029",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",

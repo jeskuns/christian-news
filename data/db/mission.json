@@ -1,9 +1,93 @@
 {
   "category": "mission",
   "label": "宣教运动",
-  "count": 52,
-  "updated_at": "2026-12-08T14:52:43.738696+08:00",
+  "count": 53,
+  "updated_at": "2026-12-09T12:43:34.608492+08:00",
   "articles": [
+    {
+      "title": "Tyler man retires after 36 years with Wycliffe Bible Translators",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcmVzTEJ2b3pnOV9PWGhKdENKZ1VlcGNTX1VmZWNSTEN3ZUhnanNEVFFwUWFHc05fV0laUDVjbFdRalJtSFRFUGVhOU5UUVJLTVlSQV9BcTE4VnpPLU1XWkdUcUxKTURYWGR4SUhqNERidFozZG5JOXVBUVYwanZkZXBtdEJ4NUZNdFNZWlRBSlZMRmdXQjB0YkI5SUhkU1JPWW8xRE1n?oc=5",
+      "category": "mission",
+      "source": "Wycliffe Bible Translators",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-08",
+      "summary": "Tyler man retires after 36 years with Wycliffe Bible Translators KLTV.com",
+      "summary_zh": "Tyler man在Wycliffe圣经翻译 KLTV.com公司工作36年后退休.",
+      "title_zh": "Tyler man与Wycliffe圣经翻译公司共事36年后退休",
+      "content": "",
+      "content_zh": "",
+      "author": "KLTV.com",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-09T04:35:53.630085",
+      "extra": {
+        "provider": "google_news",
+        "query": "Wycliffe Bible translators",
+        "publisher": "KLTV.com"
+      },
+      "id": "8963784f5134d98a"
+    },
+    {
+      "title": "Tyler man retires after decades of Bible translation work",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV0I3S0RKYnlWZ1U2T19TWW90bzM4bUpoeWtNTjdFemhaZmRiQ1VweW1rN1c2QWNrU3pmM25RU0xKbVY2bnJZZHVDLVZVUDBKc1o4WXhiRzNjNkFZVG13QzN0ZVVxSXg4WFhtaWVKSnlkaE9ZU3VDakVDLUp2UUVsdmdtV1JZMkdhOVBVNG5oc1VFNFNRUEZjYVpfYUhXZ9IBsgFBVV95cUxNejlCOUhRLTlJc2stbTNMUjJwZ2laQWhNaGdCZ2lnQmF4RWRFc0dKdkJzWTVvY1FzNk9zVFBKWjUtTXNOQWxwdlF4d1V1d1JEZmwtQjU1Q2RQMHdwT2VrTFJMWXhzcDNJampxdUtKYUY2dmtEemhqLUxraHZwNHU3RU9uWW9nUjNLRjdZNjR6dkZ6VHJKcTk4R0VDRmUyYUlNY1hZSGtpVVZzeE5QN2pTRGln?oc=5",
+      "category": "mission",
+      "source": "Wycliffe Bible Translators",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-08",
+      "summary": "Tyler man retires after decades of Bible translation work KLTV.com",
+      "summary_zh": "Tyler man 几十年后退休 圣经翻译作品 KLTV.com",
+      "title_zh": "Tylerman在圣经翻译工作几十年后退休了",
+      "content": "",
+      "content_zh": "",
+      "author": "KLTV.com",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-09T04:35:53.630205",
+      "extra": {
+        "provider": "google_news",
+        "query": "Wycliffe Bible translators",
+        "publisher": "KLTV.com"
+      },
+      "id": "71d4f35f2ab093e5"
+    },
+    {
+      "title": "Tyler man retires after decades of Bible translation work",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjRtZFExVEg5Q1dsOG1fRk5DLXNhM0xzeXZWcFhFOXpvRVllaVlLdkNUOHRqQUxtUVBFVDQ0UXBISzZEOVItaXN0LUlNaS1iNzA5VVVBaUEyTGp1bU1OM3BpaUNnV3ZOVEd2dE52alVaR1B2RjFQOEU1NmFRdlFraExZZnJ4V0dVMTNaWHRnS0cycnM5WUtDbw?oc=5",
+      "category": "mission",
+      "source": "Wycliffe Bible Translators",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-08",
+      "summary": "Tyler man retires after decades of Bible translation work KLTV.com",
+      "summary_zh": "Tyler man 几十年后退休 圣经翻译作品 KLTV.com",
+      "title_zh": "Tylerman在圣经翻译工作几十年后退休了",
+      "content": "",
+      "content_zh": "",
+      "author": "KLTV.com",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-09T04:35:53.630710",
+      "extra": {
+        "provider": "google_news",
+        "query": "Wycliffe Bible translators",
+        "publisher": "KLTV.com"
+      },
+      "id": "8c496e81f3d23a3a"
+    },
     {
       "title": "Cardinal Ferrão Calls on Christians to Take Up Missionary Responsibility",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQam4tQzltRnUwclBYQ0pIRVItMkFwLWdkekFNT2RKQVg4Tk5KbmlmaUFpcFRiazZTT2tXWEQ0OFVxclNjdVJmY1kyTGJKN1lzOUlzWmY5YTF2STRmX3NGSjFrdGo3eUdsSnJDV2hwbVhDTjdMSTN0SHI5U0JpZWpObDQwZEgxN0o3Tl82ZW1IdUNBaE8xTno1emFSbzJBc1oyMHZUSnpYUQ?oc=5",
@@ -388,7 +472,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-08T06:41:49.056987",
+      "fetched_at": "2026-12-09T04:35:54.272294",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -416,7 +500,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-08T06:41:48.741284",
+      "fetched_at": "2026-12-09T04:35:54.044182",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -909,7 +993,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-08T06:41:49.252169",
+      "fetched_at": "2026-12-09T04:35:54.311725",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -937,7 +1021,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-08T06:41:49.252434",
+      "fetched_at": "2026-12-09T04:35:54.311855",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1048,7 +1132,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-08T06:41:49.057221",
+      "fetched_at": "2026-12-09T04:35:54.272498",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -1076,7 +1160,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-08T06:41:48.741416",
+      "fetched_at": "2026-12-09T04:35:54.044306",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -1130,7 +1214,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-08T06:41:49.095340",
+      "fetched_at": "2026-12-09T04:35:54.411833",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1158,7 +1242,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:47:15.831072",
+      "fetched_at": "2026-12-09T04:35:53.630912",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1266,7 +1350,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-08T06:41:48.431079",
+      "fetched_at": "2026-12-09T04:35:53.630319",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1322,7 +1406,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-08T06:41:48.431546",
+      "fetched_at": "2026-12-09T04:35:53.630806",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1409,62 +1493,6 @@
         "publisher": "基督日報"
       },
       "content_zh": ""
-    },
-    {
-      "title": "Between culture and religion: explanatory models of mental health conditions amongst Muslims in Cape Town, South Africa",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaGF1MzlvZ3RWVmp2cVdiWXNsRmtQS0U2ZG9QeWVuS19mYTUwcWFhb2VncU53eEJwczh4bWFGRVE3djNSdG1TREh1dVQ3bjBPcElzVDNWZGwtQ2hfQThDRXRJZllnQ1dUdW10aEVEZW9EYjM1WGpxaFVuUmhEdG82Mms2NEZYdFlma25PdkN4dEFudw?oc=5",
-      "category": "mission",
-      "source": "Frontiers 伊斯兰宣教",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-09-09",
-      "summary": "Between culture and religion: explanatory models of mental health conditions amongst Muslims in Cape Town, South Africa Frontiers",
-      "summary_zh": "文化与宗教:南非开普敦穆斯林心理健康状况解释模型",
-      "title_zh": "文化与宗教之间：南非开普敦穆斯林心理健康状况的解释模型",
-      "content": "",
-      "content_zh": "",
-      "author": "Frontiers",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-11-17T02:50:07.511949",
-      "extra": {
-        "provider": "google_news",
-        "query": "Frontiers Islamic world",
-        "publisher": "Frontiers"
-      },
-      "id": "02e446a85818d3b3"
-    },
-    {
-      "title": "Our Steadfast Christian Mission",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV3J6SGlONTZFalAzZEV2OC1VR2cySWJqV203bzhoMUR5Z3NJOU9nRDVOTGY5ZFZwYnFaNS1lMmNjNWptU1ZJRktGbFNMLW5USmNnVTg0SGFURFRuQ2FINGxiZmJSUU0ySVlaR1AtTk1sQlVFdTk2UHhneVZfTHlRSmpLQ1p4UQ?oc=5",
-      "category": "mission",
-      "source": "非洲宣教",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-09-09",
-      "summary": "Our Steadfast Christian Mission Baylor Magazine",
-      "summary_zh": "我们坚定的基督教使命贝勒大学杂志",
-      "title_zh": "我们坚定的基督教使命",
-      "content": "",
-      "content_zh": "",
-      "author": "Baylor Magazine",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "非洲",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-07T01:47:17.013090",
-      "extra": {
-        "provider": "google_news",
-        "query": "Christian mission",
-        "publisher": "Baylor Magazine"
-      },
-      "id": "f7a60dbf06f59a8e"
     }
   ]
 }
