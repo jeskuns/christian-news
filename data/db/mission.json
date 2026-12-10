@@ -1,8 +1,8 @@
 {
   "category": "mission",
   "label": "宣教运动",
-  "count": 53,
-  "updated_at": "2026-12-09T12:43:34.608492+08:00",
+  "count": 57,
+  "updated_at": "2026-12-10T16:55:48.430753+08:00",
   "articles": [
     {
       "title": "Tyler man retires after 36 years with Wycliffe Bible Translators",
@@ -10,7 +10,7 @@
       "category": "mission",
       "source": "Wycliffe Bible Translators",
       "source_url": "https://news.google.com/rss/search",
-      "published": "2026-12-08",
+      "published": "2026-12-09",
       "summary": "Tyler man retires after 36 years with Wycliffe Bible Translators KLTV.com",
       "summary_zh": "Tyler man在Wycliffe圣经翻译 KLTV.com公司工作36年后退休.",
       "title_zh": "Tyler man与Wycliffe圣经翻译公司共事36年后退休",
@@ -24,13 +24,41 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-09T04:35:53.630085",
+      "fetched_at": "2026-12-10T08:46:24.563730",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
         "publisher": "KLTV.com"
       },
       "id": "8963784f5134d98a"
+    },
+    {
+      "title": "把追星文化變成福音契機！韓國「耶穌生日咖啡館」創意佈道首設香港站，平安夜開幕",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHI1TWVmZ25UQXhYcmtDYVdBWHBHRkRzLUZQMkN6cUZ2TkhnUzY2SHA5Mk1ObWVpUTYtVEFJbVpKR1hrSXZoTkxLNTk1a0k3RzJxUjNJc2VpYkdYaXJXUkF3M0tHZjYtcDNDOXg4NTVNYmhKOFF0ZlNDQmhSdl9iaGlwaS1vQzNUbXpWejVkZ09XOXAtQ0lCZkw2MjQ?oc=5",
+      "category": "mission",
+      "source": "学园传道会",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-09",
+      "summary": "把追星文化變成福音契機！韓國「耶穌生日咖啡館」創意佈道首設香港站，平安夜開幕 基督教今日報",
+      "summary_zh": "",
+      "title_zh": "",
+      "content": "",
+      "content_zh": "",
+      "author": "基督教今日報",
+      "tags": [],
+      "language": "zh",
+      "country": "TW",
+      "region": "亚洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-10T08:46:24.856899",
+      "extra": {
+        "provider": "google_news",
+        "query": "学园传道会 校园 福音",
+        "publisher": "基督教今日報"
+      },
+      "id": "fc5855a69867523b"
     },
     {
       "title": "Tyler man retires after decades of Bible translation work",
@@ -52,7 +80,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-09T04:35:53.630205",
+      "fetched_at": "2026-12-10T08:46:24.563846",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -80,7 +108,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-09T04:35:53.630710",
+      "fetched_at": "2026-12-10T08:46:24.564800",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -285,6 +313,34 @@
       "id": "2669972e97649413"
     },
     {
+      "title": "David Platt Says There Are No “Innocent” People Who’ve Never Heard the Gospel",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeTJUU2pKWTFFOXBrbmxobFhSN3N6QlZwX3YtaV83V1h6bkoyWTl4Ny12TWoxcFpwbjkwR3dfcThad3hVQVhPYVNKSGtOd2w2QXVmN2l1T2w3aGEwRTMwZVhkdXl0M3hQcVFpcjU1bVpvMG9hcHpFeU51TmhqcVpMd0Z2dUtOMXIzdWpKcHpORVo5N1V3eXBBeWNoT2hrRmlwdE1fRUdvU3VnLUEza1c4V0hobjltUQ?oc=5",
+      "category": "mission",
+      "source": "未得之民",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-11-24",
+      "summary": "David Platt Says There Are No “Innocent” People Who’ve Never Heard the Gospel ChurchLeaders",
+      "summary_zh": "大卫·普拉特（David Platt）说，从来没有听过福音的人中没有“无辜”的人——教会领袖",
+      "title_zh": "大卫·普拉特（David Platt）说，没有“无辜”的人从未听过福音",
+      "content": "",
+      "content_zh": "",
+      "author": "ChurchLeaders",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-10T08:46:25.749443",
+      "extra": {
+        "provider": "google_news",
+        "query": "unreached people groups",
+        "publisher": "ChurchLeaders"
+      },
+      "id": "5362ecf64eab28fd"
+    },
+    {
       "title": "What is Africa’s Largest Religion?",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MYmFwRmMyR0Z5bk9uUmMyUWxIVHZGWnU0UW1sTHEwUkswV2FCUTZoQ2dWOEVqOFRfNHVOZndaVF9YZmF1S21BZXhHM0FGeVdCTTRGZWhCRmtMbHRPQUl5MkNOdjduU1pjMTRRRVVTVQ?oc=5",
       "category": "mission",
@@ -339,6 +395,34 @@
         "publisher": "Billy Graham Evangelistic Association"
       },
       "id": "cb79dd4705c0f3af"
+    },
+    {
+      "title": "\"The Bible is speaking in my language\": YWAM Singapore launches Singaporean Hokkien audio Bible to reach 200,000 in their heart language",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOR1FqVGVrckI1bnhUMkpEZmNtaE1KYm5VZm1XWUNkcnoxWW0ycGtSTmZKZ05zT0pSWjk2c2R5RmhIMmlxMTlJRFc2VTRLVGVqNUdFTkxUaG9tRzhmZmtWS0VsekJaQkhfTFdsbVVJeFhIaDhCRU8tY3RONElGcm05aXdLeTVMOU1BdnpVcy1JaFl1QUx0VTJTMlVGa2xHa0RaSDVBcFVpU0V4ZkgyeGgzSHhpanExWnZTeVVMNjZFX3cwRVBXZmpFcHNTTjFNR0FYcnNHd3VxOFVBN2ZYUDN1Vld5OFVvZVhkY2EteU5lc09NaU1m?oc=5",
+      "category": "mission",
+      "source": "青年使命团 YWAM",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-11-16",
+      "summary": "\"The Bible is speaking in my language\": YWAM Singapore launches Singaporean Hokkien audio Bible to reach 200,000 in their heart language Salt&Light",
+      "summary_zh": "“圣经用我的语言说话”：YWAM 新加坡推出新加坡闽南语音频圣经，以他们的母语 Salt&Light 覆盖 200,000 人",
+      "title_zh": "“圣经用我的语言说话”：新加坡校园团契推出新加坡闽南语圣经音频，以期用他们的母语触及20万人",
+      "content": "",
+      "content_zh": "",
+      "author": "Salt&Light",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-10T08:46:25.895292",
+      "extra": {
+        "provider": "google_news",
+        "query": "Youth With A Mission",
+        "publisher": "Salt&Light"
+      },
+      "id": "43b487745dd2a70b"
     },
     {
       "title": "Who was the first Augustinian missionary in Peru?",
@@ -500,7 +584,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-09T04:35:54.044182",
+      "fetched_at": "2026-12-10T08:46:25.173357",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -993,7 +1077,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-09T04:35:54.311725",
+      "fetched_at": "2026-12-10T08:46:25.303268",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1021,7 +1105,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-09T04:35:54.311855",
+      "fetched_at": "2026-12-10T08:46:25.303355",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1132,10 +1216,10 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-09T04:35:54.272498",
+      "fetched_at": "2026-12-10T08:46:25.749521",
       "extra": {
         "provider": "google_news",
-        "query": "unreached people groups mission",
+        "query": "unreached people groups",
         "publisher": "Adventist Review"
       },
       "id": "ecf1a3bfb4adfb40"
@@ -1160,7 +1244,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-09T04:35:54.044306",
+      "fetched_at": "2026-12-10T08:46:25.173469",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -1214,7 +1298,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-09T04:35:54.411833",
+      "fetched_at": "2026-12-10T08:46:25.331828",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1242,7 +1326,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-09T04:35:53.630912",
+      "fetched_at": "2026-12-10T08:46:24.564630",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1277,6 +1361,34 @@
         "publisher": "Ministry of Foreign Affairs Malaysia"
       },
       "id": "a17ffec1049a7011"
+    },
+    {
+      "title": "The Unreached People Next Door",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rcG0yN3FhbzZXS3BTc3FmN0hRSHZjVzZmbmhYTWN5Y2Z0VS1GY1U3M1pjQTE3R1RoUFVSVW5lNXNydkdWeV9mNFJEVi1xYUtQdy1ONnJIWXpmSVZxNENkRVpOQjZzUm1TTDA5dkU5Smx2NE9rdFV1Z2FfUQ?oc=5",
+      "category": "mission",
+      "source": "未得之民",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-10-06",
+      "summary": "The Unreached People Next Door Samaritan's Purse",
+      "summary_zh": "隔壁未得之民 撒玛利亚人的钱包",
+      "title_zh": "邻近的福音未及族群",
+      "content": "",
+      "content_zh": "",
+      "author": "Samaritan's Purse",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-10T08:46:25.749596",
+      "extra": {
+        "provider": "google_news",
+        "query": "unreached people groups",
+        "publisher": "Samaritan's Purse"
+      },
+      "id": "a8b7657156f968c1"
     },
     {
       "title": "Illinois Guard Soldiers Mobilize for Southern Command Mission",
@@ -1350,13 +1462,41 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-09T04:35:53.630319",
+      "fetched_at": "2026-12-10T08:46:24.563974",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
         "publisher": "www.christiantoday.com"
       },
       "id": "0773a85cca9adc9d"
+    },
+    {
+      "title": "Mission YUVA empowers 32,156 youth with Rs 1,769 cr credit",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR1ZHbjJqX0JDTlEzM3dmWGZoa2ZZTDdTdU1aX2VIUWxRd1lxbGxmMEViY0ZFR3I1a09aVjF0aXRyS3lmczJkaHc0NEZ2RUVJOF9wVUVBTmp6MXd0a3BYc0lUNEg2NGd5Sm94Sm53YXNYX240bEhzdWl5VW4zMVcyNll4TlpTclhaY2QxbTk4ZVAxWHFiNUMyamF0djlhV0VKR0hGc1Z3?oc=5",
+      "category": "mission",
+      "source": "青年使命团 YWAM",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-09-30",
+      "summary": "Mission YUVA empowers 32,156 youth with Rs 1,769 cr credit Rising Kashmir",
+      "summary_zh": "YUVA 使命为 32,156 名青年提供 1,769 卢比的信贷 Rising Kashmir",
+      "title_zh": "YUVA计划为32,156名青年提供176.9亿卢比的信贷支持",
+      "content": "",
+      "content_zh": "",
+      "author": "Rising Kashmir",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-10T08:46:25.895570",
+      "extra": {
+        "provider": "google_news",
+        "query": "Youth With A Mission",
+        "publisher": "Rising Kashmir"
+      },
+      "id": "f4627a4216507800"
     },
     {
       "title": "Richard and Valérie teach mission workers and Christians to walk in spiritual authority",
@@ -1406,7 +1546,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-09T04:35:53.630806",
+      "fetched_at": "2026-12-10T08:46:24.564320",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1469,30 +1609,6 @@
         "publisher": "基督教論壇報"
       },
       "id": "42342fa7cac68dcd"
-    },
-    {
-      "title": "人工智能輔助教會 韓國專家：AI無法完全理解文化和人類情感",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tZGhVcmxoYjQzNi0xY0xNVXMzWEZ5em1ZN1RBQXcyQ2Z1N0ZBVk9XRW84NEdZcVplNkpDSzgzMjZ0UWI4NDdyMzBOOW1FYVBvbmxEZXdUSlRteE5xU0pKMUFFYWo2clN0LUFlbXRnRQ?oc=5",
-      "category": "mission",
-      "source": "宣教运动（中文）",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-09-10",
-      "summary": "人工智能輔助教會 韓國專家：AI無法完全理解文化和人類情感 基督日報",
-      "summary_zh": "",
-      "title_zh": "",
-      "content": "",
-      "author": "基督日報",
-      "tags": [],
-      "language": "zh",
-      "country": "CN",
-      "region": "",
-      "fetched_at": "2026-10-29T02:00:10.512554",
-      "extra": {
-        "provider": "google_news",
-        "query": "基督教 宣教 宣教士",
-        "publisher": "基督日報"
-      },
-      "content_zh": ""
     }
   ]
 }

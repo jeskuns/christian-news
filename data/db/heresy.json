@@ -1,9 +1,65 @@
 {
   "category": "heresy",
   "label": "异端辨析",
-  "count": 77,
-  "updated_at": "2026-12-09T12:43:34.610137+08:00",
+  "count": 80,
+  "updated_at": "2026-12-10T16:55:48.428583+08:00",
   "articles": [
+    {
+      "title": "LDS leader warns Mormons: 'Don't ask AI whether to believe Jesus'",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBVVlHQlZQN1d2YURpbDJubzZVWUtWam5NQ1dyQkl2ZWFBdGg3Y3UwemZvT3J5Yi1RVnRoN2lXaGF0VXJJc2NYbmJfYUpKYlpxYjRJODZEX1lTUExMYUpjOW9GZHZUZmotMDAwQ2N3?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-10",
+      "summary": "LDS leader warns Mormons: 'Don't ask AI whether to believe Jesus' Mashable",
+      "summary_zh": "LDS 领袖警告摩门教徒：“不要问人工智能是否相信耶稣” Mashable",
+      "title_zh": "耶稣基督后期圣徒教会领袖警告摩门教徒：“不要问人工智能是否相信耶稣”",
+      "content": "",
+      "content_zh": "",
+      "author": "Mashable",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-10T08:46:31.638541",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "Mashable"
+      },
+      "id": "d6feaf5e75051759"
+    },
+    {
+      "title": "Currents: What Early Church Leaders Look Like Today?, How Utah Names Babies",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd0VqbzFoS041eDBzaXVtaUNzU1ZHdFhzcHFMUmllY0tvQTNJZmlfSDVXUmhUcWpnSzlVRjVTOUlRT3I4dUZZMmdwTG9ZMVllUUR0di1Xa3NVQjFVOWlGMC1nZTVNdzhRWG9fMXJYZGRqSllfMU5jNGJYLUQzSXlYSDdwVDNkRTUtRFhDYmZna0ZfWklHYkZEeHZwa0Y4dW1ibVhDOHd3?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-09",
+      "summary": "Currents: What Early Church Leaders Look Like Today?, How Utah Names Babies Meridian Magazine",
+      "summary_zh": "潮流：早期教会领袖如今是什么样子？犹他州如何给婴儿命名 Meridian 杂志",
+      "title_zh": "《思潮》：早期教会领袖在今天看来是什么样子？，犹他州如何给宝宝取名",
+      "content": "",
+      "content_zh": "",
+      "author": "Meridian Magazine",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-10T08:46:31.639268",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "Meridian Magazine"
+      },
+      "id": "36b0412a4b7392c8"
+    },
     {
       "title": "Striking while ‘iron is hot’? LDS Church announces 16 new missions.",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BMGJYMldERzBUZHdPZlRsRk9CamlsbklRY3czR0Jta2dzZm5qaDk5TkxBNWlyUjNxWjVhMWhHd3dzRlBNUWZzZ25laXN4bWdrcmM5clZXNGpTdXBUZjFYREhYU1YtT2JwbWVfdTlzTEdtVk5XODc2Q2tB?oc=5",
@@ -54,7 +110,7 @@
         "堕胎"
       ],
       "priority": 2,
-      "fetched_at": "2026-12-09T04:35:57.706933",
+      "fetched_at": "2026-12-10T08:46:31.639190",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -138,7 +194,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-09T04:35:57.390285",
+      "fetched_at": "2026-12-10T08:46:31.395564",
       "extra": {
         "provider": "google_news",
         "query": "Jehovah's Witnesses cult Christianity",
@@ -166,7 +222,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-09T04:35:57.706724",
+      "fetched_at": "2026-12-10T08:46:31.638946",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -201,6 +257,34 @@
         "publisher": "Mormon Stories"
       },
       "id": "ab661912b8775487"
+    },
+    {
+      "title": "A new data center could be coming to LDS Church property — this time in the faith’s home state",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCTkVfa3RTNHlBajhBWWY4Vkd1YVhzREg1OVBhLUtyOVFzNzZuMkpLd0YtRWl4ZlpfY1lSb1pWNldIZXhXWUlSODIyZzNRZWZCMTZ4X04tQjBiMXRvaGRWWnFmZnRaOWRobElVMGxYU3FQTEtfcVEtT0dn?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-04",
+      "summary": "A new data center could be coming to LDS Church property — this time in the faith’s home state The Salt Lake Tribune",
+      "summary_zh": "一个新的数据中心可能会落户摩门教徒教会的财产——这次是在该信仰的家乡州盐湖论坛报",
+      "title_zh": "LDS教会的地产上可能将新建一座数据中心——这次是在该教会的发源地所在州",
+      "content": "",
+      "content_zh": "",
+      "author": "The Salt Lake Tribune",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-10T08:46:31.638667",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "The Salt Lake Tribune"
+      },
+      "id": "61d8e828ba773ec4"
     },
     {
       "title": "Latest from Mormon Land: Oaks remembers those hurting at Christmas; Temple Square gets last statue",
@@ -278,7 +362,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-09T04:35:57.706494",
+      "fetched_at": "2026-12-10T08:46:31.638762",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -502,7 +586,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-09T04:35:57.707029",
+      "fetched_at": "2026-12-10T08:46:31.639031",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
