@@ -1,37 +1,9 @@
 {
   "category": "mission",
   "label": "宣教运动",
-  "count": 57,
-  "updated_at": "2026-12-10T16:55:48.430753+08:00",
+  "count": 58,
+  "updated_at": "2026-12-11T18:13:30.335051+08:00",
   "articles": [
-    {
-      "title": "Tyler man retires after 36 years with Wycliffe Bible Translators",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcmVzTEJ2b3pnOV9PWGhKdENKZ1VlcGNTX1VmZWNSTEN3ZUhnanNEVFFwUWFHc05fV0laUDVjbFdRalJtSFRFUGVhOU5UUVJLTVlSQV9BcTE4VnpPLU1XWkdUcUxKTURYWGR4SUhqNERidFozZG5JOXVBUVYwanZkZXBtdEJ4NUZNdFNZWlRBSlZMRmdXQjB0YkI5SUhkU1JPWW8xRE1n?oc=5",
-      "category": "mission",
-      "source": "Wycliffe Bible Translators",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-12-09",
-      "summary": "Tyler man retires after 36 years with Wycliffe Bible Translators KLTV.com",
-      "summary_zh": "Tyler man在Wycliffe圣经翻译 KLTV.com公司工作36年后退休.",
-      "title_zh": "Tyler man与Wycliffe圣经翻译公司共事36年后退休",
-      "content": "",
-      "content_zh": "",
-      "author": "KLTV.com",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-10T08:46:24.563730",
-      "extra": {
-        "provider": "google_news",
-        "query": "Wycliffe Bible translators",
-        "publisher": "KLTV.com"
-      },
-      "id": "8963784f5134d98a"
-    },
     {
       "title": "把追星文化變成福音契機！韓國「耶穌生日咖啡館」創意佈道首設香港站，平安夜開幕",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHI1TWVmZ25UQXhYcmtDYVdBWHBHRkRzLUZQMkN6cUZ2TkhnUzY2SHA5Mk1ObWVpUTYtVEFJbVpKR1hrSXZoTkxLNTk1a0k3RzJxUjNJc2VpYkdYaXJXUkF3M0tHZjYtcDNDOXg4NTVNYmhKOFF0ZlNDQmhSdl9iaGlwaS1vQzNUbXpWejVkZ09XOXAtQ0lCZkw2MjQ?oc=5",
@@ -61,6 +33,34 @@
       "id": "fc5855a69867523b"
     },
     {
+      "title": "Tyler man retires after 36 years with Wycliffe Bible Translators",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcmVzTEJ2b3pnOV9PWGhKdENKZ1VlcGNTX1VmZWNSTEN3ZUhnanNEVFFwUWFHc05fV0laUDVjbFdRalJtSFRFUGVhOU5UUVJLTVlSQV9BcTE4VnpPLU1XWkdUcUxKTURYWGR4SUhqNERidFozZG5JOXVBUVYwanZkZXBtdEJ4NUZNdFNZWlRBSlZMRmdXQjB0YkI5SUhkU1JPWW8xRE1n?oc=5",
+      "category": "mission",
+      "source": "Wycliffe Bible Translators",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-08",
+      "summary": "Tyler man retires after 36 years with Wycliffe Bible Translators KLTV.com",
+      "summary_zh": "Tyler man在Wycliffe圣经翻译 KLTV.com公司工作36年后退休.",
+      "title_zh": "Tyler man与Wycliffe圣经翻译公司共事36年后退休",
+      "content": "",
+      "content_zh": "",
+      "author": "KLTV.com",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-11T10:01:25.437932",
+      "extra": {
+        "provider": "google_news",
+        "query": "Wycliffe Bible translators",
+        "publisher": "KLTV.com"
+      },
+      "id": "8963784f5134d98a"
+    },
+    {
       "title": "Tyler man retires after decades of Bible translation work",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV0I3S0RKYnlWZ1U2T19TWW90bzM4bUpoeWtNTjdFemhaZmRiQ1VweW1rN1c2QWNrU3pmM25RU0xKbVY2bnJZZHVDLVZVUDBKc1o4WXhiRzNjNkFZVG13QzN0ZVVxSXg4WFhtaWVKSnlkaE9ZU3VDakVDLUp2UUVsdmdtV1JZMkdhOVBVNG5oc1VFNFNRUEZjYVpfYUhXZ9IBsgFBVV95cUxNejlCOUhRLTlJc2stbTNMUjJwZ2laQWhNaGdCZ2lnQmF4RWRFc0dKdkJzWTVvY1FzNk9zVFBKWjUtTXNOQWxwdlF4d1V1d1JEZmwtQjU1Q2RQMHdwT2VrTFJMWXhzcDNJampxdUtKYUY2dmtEemhqLUxraHZwNHU3RU9uWW9nUjNLRjdZNjR6dkZ6VHJKcTk4R0VDRmUyYUlNY1hZSGtpVVZzeE5QN2pTRGln?oc=5",
       "category": "mission",
@@ -80,7 +80,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-10T08:46:24.563846",
+      "fetched_at": "2026-12-11T10:01:25.438191",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -115,6 +115,34 @@
         "publisher": "KLTV.com"
       },
       "id": "8c496e81f3d23a3a"
+    },
+    {
+      "title": "Church of Jesus Christ creates 16 new missions",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVVQ4R3I0SHlKdXl2a3VyWUg3eWNsM2VsYWNiSEFTWTVmZEpObU5feGtPTmNsQnRIZ3RETGVpVzBLbm5XQS1vLUg4bG1IYmV2YlNlTTJ5WXdQZXJPNE1hc2pTeHoyZThlZW01bkJ0RUtCSTVWVjdZWnZ4VUctTDRVVjVIMVh6dGZlU1hHMzBaall5Zw?oc=5",
+      "category": "mission",
+      "source": "非洲宣教",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-07",
+      "summary": "Church of Jesus Christ creates 16 new missions Deseret News",
+      "summary_zh": "耶稣基督的教会创建 16 个新宣教区 Deseret News",
+      "title_zh": "耶稣基督教会设立16个新传道部",
+      "content": "",
+      "content_zh": "",
+      "author": "Deseret News",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "非洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-11T10:01:26.417128",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian mission Africa",
+        "publisher": "Deseret News"
+      },
+      "id": "34ab255cebf04147"
     },
     {
       "title": "Cardinal Ferrão Calls on Christians to Take Up Missionary Responsibility",
@@ -556,7 +584,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-09T04:35:54.272294",
+      "fetched_at": "2026-12-11T10:01:26.330874",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -612,7 +640,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-27T02:42:25.901031",
+      "fetched_at": "2026-12-11T10:01:25.677268",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -1077,7 +1105,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-10T08:46:25.303268",
+      "fetched_at": "2026-12-11T10:01:26.417260",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1105,7 +1133,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-10T08:46:25.303355",
+      "fetched_at": "2026-12-11T10:01:26.417369",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1216,10 +1244,10 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-10T08:46:25.749521",
+      "fetched_at": "2026-12-11T10:01:26.330980",
       "extra": {
         "provider": "google_news",
-        "query": "unreached people groups",
+        "query": "unreached people groups mission",
         "publisher": "Adventist Review"
       },
       "id": "ecf1a3bfb4adfb40"
@@ -1244,7 +1272,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-10T08:46:25.173469",
+      "fetched_at": "2026-12-11T10:01:25.677399",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -1298,7 +1326,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-10T08:46:25.331828",
+      "fetched_at": "2026-12-11T10:01:26.242029",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1326,7 +1354,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-10T08:46:24.564630",
+      "fetched_at": "2026-12-11T10:01:25.438684",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1462,7 +1490,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-10T08:46:24.563974",
+      "fetched_at": "2026-12-11T10:01:25.438077",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1546,7 +1574,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-10T08:46:24.564320",
+      "fetched_at": "2026-12-11T10:01:25.438588",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",

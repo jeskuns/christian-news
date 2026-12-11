@@ -1,8 +1,8 @@
 {
   "category": "heresy",
   "label": "异端辨析",
-  "count": 80,
-  "updated_at": "2026-12-10T16:55:48.428583+08:00",
+  "count": 82,
+  "updated_at": "2026-12-11T18:13:30.332689+08:00",
   "articles": [
     {
       "title": "LDS leader warns Mormons: 'Don't ask AI whether to believe Jesus'",
@@ -707,6 +707,34 @@
       "id": "12f64f56155f1f31"
     },
     {
+      "title": "MP who was taught politics was ‘Satanic’ calls for cult control laws",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbkwyaW5WeExmUlllTDRKRndCMXB6TkRPN1Rvb1Nmdng2TGYxcFg1N3lTcEc1a1VmZEZkM3ozNEhoMHE1THVMdGdaN2NzeTdjajRSMUhhMm5na3FOSi0wREV6MG42UWx4ZGh2Y3Bod0hFZS1MdlhsTUsxczFKQ0dldnJ5eGJUaGJfbm5Dclc3M3BmS0Q5ZGxhU3V3TU10WjkxcVpJ?oc=5",
+      "category": "heresy",
+      "source": "耶和华见证人",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-11-20",
+      "summary": "MP who was taught politics was ‘Satanic’ calls for cult control laws The Times",
+      "summary_zh": "接受过政治教育的议员是“撒旦”，呼吁制定邪教控制法",
+      "title_zh": "曾被教导政治是“邪恶”的议员呼吁制定邪教管控法",
+      "content": "",
+      "content_zh": "",
+      "author": "The Times",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-11T10:01:34.231230",
+      "extra": {
+        "provider": "google_news",
+        "query": "Jehovah's Witnesses cult",
+        "publisher": "The Times"
+      },
+      "id": "39e457a506009c68"
+    },
+    {
       "title": "Latest from Mormon Land: Maybe blue-streaking LDS voters should opt for CTL rings",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLUotVF9tTUpUVE5LNEs3ZDdWMzBWRVRKRjNuUjE1anp3cTcxUUJaS1R1VWJoaVczTmh3amhRU3pLUFJOaU56akMwMjUyOVZjdDlqTXJqLXZXUDFTS3QtVUpjS1ZPdm5XQmVDdkxWTWdsY2R6QldMWXUtREZPUVNsdnljQQ?oc=5",
       "category": "heresy",
@@ -761,6 +789,34 @@
         "publisher": "Them"
       },
       "id": "9fd09a159ac2483e"
+    },
+    {
+      "title": "MPs call for action on cults and high control religious groups",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQREx5NkVBOVBXT25GWXNxTTI4eDFrWE44Yi1hNFQya2pHQzJMRzh6Rkg1aWFmaXFMZVBWZC1TWlRZZmVCd1VISktKNjRnM2htbEJlajZFQjlzZURFZmdkNlBzaEhtMGItNjZkb1o3WEpySW10OGt6Ym8yZjRlREx5cU1BamkwYzJfcnc0MjVGTGF0Q2hnMWFpN1V1dkYyRXY3dGtEYXJzT2Y?oc=5",
+      "category": "heresy",
+      "source": "耶和华见证人",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-11-19",
+      "summary": "MPs call for action on cults and high control religious groups National Secular Society",
+      "summary_zh": "国会议员呼吁对邪教和高度控制的宗教团体采取行动",
+      "title_zh": "议员呼吁对邪教和高控制宗教团体采取行动",
+      "content": "",
+      "content_zh": "",
+      "author": "National Secular Society",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-11T10:01:34.231891",
+      "extra": {
+        "provider": "google_news",
+        "query": "Jehovah's Witnesses cult",
+        "publisher": "National Secular Society"
+      },
+      "id": "2e861ffb2dba2af4"
     },
     {
       "title": "96MW data center planned on rural Texas ranch owned by Mormon Church",
