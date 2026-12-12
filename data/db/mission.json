@@ -1,8 +1,8 @@
 {
   "category": "mission",
   "label": "宣教运动",
-  "count": 58,
-  "updated_at": "2026-12-11T18:13:30.335051+08:00",
+  "count": 59,
+  "updated_at": "2026-12-12T18:36:57.892335+08:00",
   "articles": [
     {
       "title": "把追星文化變成福音契機！韓國「耶穌生日咖啡館」創意佈道首設香港站，平安夜開幕",
@@ -52,7 +52,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-11T10:01:25.437932",
+      "fetched_at": "2026-12-12T10:28:01.839236",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -80,7 +80,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-11T10:01:25.438191",
+      "fetched_at": "2026-12-12T10:28:01.839347",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -136,7 +136,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-11T10:01:26.417128",
+      "fetched_at": "2026-12-12T10:28:02.580002",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -584,7 +584,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-11T10:01:26.330874",
+      "fetched_at": "2026-12-12T10:28:02.441037",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -640,7 +640,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-11T10:01:25.677268",
+      "fetched_at": "2026-12-12T10:28:02.054456",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -1105,7 +1105,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-11T10:01:26.417260",
+      "fetched_at": "2026-12-12T10:28:02.580123",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1133,7 +1133,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-11T10:01:26.417369",
+      "fetched_at": "2026-12-12T10:28:02.580311",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1244,13 +1244,41 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-11T10:01:26.330980",
+      "fetched_at": "2026-12-12T10:28:02.441141",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
         "publisher": "Adventist Review"
       },
       "id": "ecf1a3bfb4adfb40"
+    },
+    {
+      "title": "CHIMP SPORT: UFL Expands to 31 Universities",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9laE1pdWc2VFlSSnZJUEZFUWNhTWItX0drTWNwZWZuYWlrNElkRF9FMUlHMXA1dXpmYVQwY045RENlSHJLeFpvNWVVWUhzUmtHZHNVT2F5a2xZcWVnaUpvU2NTNmliVHJzZk4zZ0NVaUljOXhxZWJr?oc=5",
+      "category": "mission",
+      "source": "Frontiers 伊斯兰宣教",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-10-17",
+      "summary": "CHIMP SPORT: UFL Expands to 31 Universities ChimpReports",
+      "summary_zh": "CHIMP SPORT：UFL 扩展至 31 所大学 ChimpReports",
+      "title_zh": "CHIMP SPORT：UFL 扩展至 31 所大学",
+      "content": "",
+      "content_zh": "",
+      "author": "ChimpReports",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-12T10:28:02.130468",
+      "extra": {
+        "provider": "google_news",
+        "query": "Frontiers Islamic world mission",
+        "publisher": "ChimpReports"
+      },
+      "id": "be266e17e5b3db1b"
     },
     {
       "title": "New York Guard Mobilizes for Southern Border Mission",
@@ -1272,7 +1300,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-11T10:01:25.677399",
+      "fetched_at": "2026-12-12T10:28:02.054569",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -1326,7 +1354,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-11T10:01:26.242029",
+      "fetched_at": "2026-12-12T10:28:02.553471",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1354,7 +1382,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-11T10:01:25.438684",
+      "fetched_at": "2026-12-12T10:28:01.839725",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1490,7 +1518,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-11T10:01:25.438077",
+      "fetched_at": "2026-12-12T10:28:01.839452",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1574,7 +1602,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-11T10:01:25.438588",
+      "fetched_at": "2026-12-12T10:28:01.839640",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",

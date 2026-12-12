@@ -1,9 +1,37 @@
 {
   "category": "heresy",
   "label": "异端辨析",
-  "count": 82,
-  "updated_at": "2026-12-11T18:13:30.332689+08:00",
+  "count": 85,
+  "updated_at": "2026-12-12T18:36:57.890510+08:00",
   "articles": [
+    {
+      "title": "The Mormon Church property on Valentine is back in play",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13RTBjeUozQnI4Ny04UW5XdUc0M3pvMFo4TFFraGhiSW81bkJIOFdzbktpV0VEQ1NGWTZac0pnR0RIZWY5UTFIZ1N4VDRVbEZJMGVPRVFTdENhNlpfSkstOGpTd1JLWnlSdVg0SmJaeUxGdFRmQ1pnRXpyX0RrZw?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-11",
+      "summary": "The Mormon Church property on Valentine is back in play Sebastopol Times",
+      "summary_zh": "情人节的摩门教财产又回来了 Sebastopol Times",
+      "title_zh": "摩门教会位于瓦伦丁岛的房产再次被提上议程",
+      "content": "",
+      "content_zh": "",
+      "author": "Sebastopol Times",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-12T10:28:06.155979",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "Sebastopol Times"
+      },
+      "id": "bde45a82ac2df01e"
+    },
     {
       "title": "LDS leader warns Mormons: 'Don't ask AI whether to believe Jesus'",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBVVlHQlZQN1d2YURpbDJubzZVWUtWam5NQ1dyQkl2ZWFBdGg3Y3UwemZvT3J5Yi1RVnRoN2lXaGF0VXJJc2NYbmJfYUpKYlpxYjRJODZEX1lTUExMYUpjOW9GZHZUZmotMDAwQ2N3?oc=5",
@@ -24,7 +52,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-10T08:46:31.638541",
+      "fetched_at": "2026-12-12T10:28:06.156101",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -59,6 +87,34 @@
         "publisher": "Meridian Magazine"
       },
       "id": "36b0412a4b7392c8"
+    },
+    {
+      "title": "The Church of Jesus Christ of Latter-day Saints will create 16 new missions in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPQWZ4bmQta3BLSHhncDFtbEVyQkVBS29kWTQyWVR5YlNtX21uRDFDaGRpQTk3YVVUMDdvMHVDUHRaN1MtSGFWVmFUeWZIYjM4ellFVXBzVmZtbDZ2Ymo3UF9CMTJ5RGRKSHdxNU51cWF3MGxmazZRTVZ3R1ROTmh2c1Z5TWRjdzBhVXh4QllrdU85SnNwMkFXaDlZNmhWTS1VcHZUeHY1YmVVYS1wTWFuVjV4Q0Q1S1NUQmdETkgwZHZKM2UyVzZCLUt6alhwVkNYN2hqQl9HajN4VjNFSmI4VjJsNC1HenhMWm42MzlTd0p6amRYZUhiaEYzbkNkQl9Sd1E?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-09",
+      "summary": "The Church of Jesus Christ of Latter-day Saints will create 16 new missions in 2027 Rexburg Standard Journal",
+      "summary_zh": "耶稣基督后期圣徒教会将在 2027 年创建 16 个新传教区 Rexburg Standard Journal",
+      "title_zh": "耶稣基督后期圣徒教会将于2027年设立16个新传道部",
+      "content": "",
+      "content_zh": "",
+      "author": "Rexburg Standard Journal",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-12T10:28:06.156733",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "Rexburg Standard Journal"
+      },
+      "id": "96612042508ba5c4"
     },
     {
       "title": "Striking while ‘iron is hot’? LDS Church announces 16 new missions.",
@@ -194,7 +250,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-10T08:46:31.395564",
+      "fetched_at": "2026-12-12T10:28:05.749478",
       "extra": {
         "provider": "google_news",
         "query": "Jehovah's Witnesses cult Christianity",
@@ -343,6 +399,34 @@
       "id": "9b933fcf373b9a20"
     },
     {
+      "title": "Festival of Lights Begins at Washington D.C. Temple",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMlJfVWNpMHhUTER0c0k5eU5FVlVnRU01Q3dtQ3ZUVFN4eG9faG9xOG9EZUEyV0VodHRyaTVQdGxST1R5dWtwQm5kWVZHM0xVUlM0eHh5QUxTUW9FVHZVbUh1czZGZXBoNTVUT3Z3aFBXNDhYaE9yZWdKQV9wUVk4UTlNN1U3ZHpBajJYVFZyMzJEdnViRlFsUjlwTlEwYmtUWEE?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-03",
+      "summary": "Festival of Lights Begins at Washington D.C. Temple newsroom.churchofjesuschrist.org",
+      "summary_zh": "华盛顿特区圣殿灯节开始 newsroom.churchofjesuschrist.org",
+      "title_zh": "华盛顿特区圣殿的灯光节拉开帷幕",
+      "content": "",
+      "content_zh": "",
+      "author": "newsroom.churchofjesuschrist.org",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-12T10:28:06.156652",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "newsroom.churchofjesuschrist.org"
+      },
+      "id": "1056b16a8a1cea73"
+    },
+    {
       "title": "Did the church really forbid members from saying ‘Mormon’?",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd0pYbnVRVEVvenMyZ2FMZEhfTkNqcGhoWG9vR1hQTnB6MjBvaHZWelFwQUNxMExjZWFMOFZQdlZnbUJJNUJwR1VLcjRrUjVrTHB0TnBBcnphWUZGd2gzOFFwWTl0WVNqQXV6ejhYaU1GbmpIdTNqYVRYY3hNc29OSVRlTXJEemduZGU4?oc=5",
       "category": "heresy",
@@ -362,7 +446,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-10T08:46:31.638762",
+      "fetched_at": "2026-12-12T10:28:06.156306",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -530,7 +614,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-09T04:35:57.706620",
+      "fetched_at": "2026-12-12T10:28:06.156214",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -586,7 +670,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-10T08:46:31.639031",
+      "fetched_at": "2026-12-12T10:28:06.156569",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
