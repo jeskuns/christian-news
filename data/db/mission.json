@@ -2,7 +2,7 @@
   "category": "mission",
   "label": "宣教运动",
   "count": 59,
-  "updated_at": "2026-12-12T18:36:57.892335+08:00",
+  "updated_at": "2026-12-13T16:32:44.048885+08:00",
   "articles": [
     {
       "title": "把追星文化變成福音契機！韓國「耶穌生日咖啡館」創意佈道首設香港站，平安夜開幕",
@@ -52,7 +52,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-12T10:28:01.839236",
+      "fetched_at": "2026-12-13T08:25:28.164933",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -80,7 +80,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-12T10:28:01.839347",
+      "fetched_at": "2026-12-13T08:25:28.165122",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -136,7 +136,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-12T10:28:02.580002",
+      "fetched_at": "2026-12-13T08:25:28.857040",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -332,7 +332,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-28T02:32:17.527822",
+      "fetched_at": "2026-12-13T08:25:28.745465",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -584,7 +584,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-12T10:28:02.441037",
+      "fetched_at": "2026-12-13T08:25:28.745296",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -640,7 +640,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-12T10:28:02.054456",
+      "fetched_at": "2026-12-13T08:25:28.318662",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -1105,7 +1105,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-12T10:28:02.580123",
+      "fetched_at": "2026-12-13T08:25:28.857442",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1133,7 +1133,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-12T10:28:02.580311",
+      "fetched_at": "2026-12-13T08:25:28.857760",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1244,7 +1244,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-12T10:28:02.441141",
+      "fetched_at": "2026-12-13T08:25:28.745617",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -1272,7 +1272,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-12T10:28:02.130468",
+      "fetched_at": "2026-12-13T08:25:28.346055",
       "extra": {
         "provider": "google_news",
         "query": "Frontiers Islamic world mission",
@@ -1300,7 +1300,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-12T10:28:02.054569",
+      "fetched_at": "2026-12-13T08:25:28.319053",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -1354,7 +1354,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-12T10:28:02.553471",
+      "fetched_at": "2026-12-13T08:25:28.803632",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1382,7 +1382,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-12T10:28:01.839725",
+      "fetched_at": "2026-12-13T08:25:28.165808",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1518,7 +1518,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-12T10:28:01.839452",
+      "fetched_at": "2026-12-13T08:25:28.165324",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1602,7 +1602,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-12T10:28:01.839640",
+      "fetched_at": "2026-12-13T08:25:28.165498",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
