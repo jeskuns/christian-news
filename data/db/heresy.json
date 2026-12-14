@@ -2,7 +2,7 @@
   "category": "heresy",
   "label": "异端辨析",
   "count": 85,
-  "updated_at": "2026-12-13T16:32:44.046109+08:00",
+  "updated_at": "2026-12-14T17:03:14.567246+08:00",
   "articles": [
     {
       "title": "The Mormon Church property on Valentine is back in play",
@@ -38,7 +38,7 @@
       "category": "heresy",
       "source": "摩门教 LDS",
       "source_url": "https://news.google.com/rss/search",
-      "published": "2026-12-11",
+      "published": "2026-12-10",
       "summary": "LDS leader warns Mormons: 'Don't ask AI whether to believe Jesus' Mashable",
       "summary_zh": "LDS 领袖警告摩门教徒：“不要问人工智能是否相信耶稣” Mashable",
       "title_zh": "耶稣基督后期圣徒教会领袖警告摩门教徒：“不要问人工智能是否相信耶稣”",
@@ -52,7 +52,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-13T08:25:32.491029",
+      "fetched_at": "2026-12-14T08:56:33.229451",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -278,7 +278,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-10T08:46:31.638946",
+      "fetched_at": "2026-12-14T08:56:33.228916",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -418,7 +418,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-13T08:25:32.490878",
+      "fetched_at": "2026-12-14T08:56:33.229942",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -446,7 +446,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-13T08:25:32.490199",
+      "fetched_at": "2026-12-14T08:56:33.229287",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -614,7 +614,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-13T08:25:32.490397",
+      "fetched_at": "2026-12-14T08:56:33.229118",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -670,7 +670,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-13T08:25:32.491212",
+      "fetched_at": "2026-12-14T08:56:33.230105",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
