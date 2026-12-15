@@ -1,8 +1,8 @@
 {
   "category": "mission",
   "label": "宣教运动",
-  "count": 59,
-  "updated_at": "2026-12-14T17:03:14.570010+08:00",
+  "count": 61,
+  "updated_at": "2026-12-15T23:06:08.813013+08:00",
   "articles": [
     {
       "title": "把追星文化變成福音契機！韓國「耶穌生日咖啡館」創意佈道首設香港站，平安夜開幕",
@@ -52,7 +52,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-14T08:56:28.811733",
+      "fetched_at": "2026-12-15T14:56:28.367760",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -80,7 +80,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-14T08:56:28.811955",
+      "fetched_at": "2026-12-15T14:56:28.367500",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -136,7 +136,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-14T08:56:29.377589",
+      "fetched_at": "2026-12-15T14:56:29.299971",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -332,7 +332,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-14T08:56:29.276192",
+      "fetched_at": "2026-12-15T14:56:28.769679",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -584,7 +584,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-14T08:56:29.275491",
+      "fetched_at": "2026-12-15T14:56:28.769539",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -640,7 +640,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-14T08:56:28.932593",
+      "fetched_at": "2026-12-15T14:56:28.679184",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -844,6 +844,34 @@
         "publisher": "Britannica"
       },
       "id": "70579d4f3f87d830"
+    },
+    {
+      "title": "Nepal arrests foreign Christians amid crackdown on missionary activities",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMXRCZmtLVHZRd0c3V0lnNDZfeWpjVUJOanhLMVVpdXFvNHZZMTVHN0hLQnY2dVNTNUZQNzNyeHBmMExCWDlDYnVyY2ExWjUyZEk0OTEtUmxaOVJYdkJFZURFWWU5Nm5COFBER09XUWR0ZkZwMDRRWTktX19NcjF1VXlobUctQkNQdHB0eWNSMS00aGdHVzRTZWFkY0x6bmxDMVJweg?oc=5",
+      "category": "mission",
+      "source": "伊斯兰宣教",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-11-02",
+      "summary": "Nepal arrests foreign Christians amid crackdown on missionary activities Muslim Network TV",
+      "summary_zh": "尼泊尔在镇压传教活动中逮捕外国基督徒 穆斯林网络电视台",
+      "title_zh": "尼泊尔在打击传教活动之际逮捕外国基督徒",
+      "content": "",
+      "content_zh": "",
+      "author": "Muslim Network TV",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-15T14:56:29.004593",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian mission to Muslims",
+        "publisher": "Muslim Network TV"
+      },
+      "id": "23bdf37c609e63f2"
     },
     {
       "title": "God’s comfort",
@@ -1105,7 +1133,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-14T08:56:29.377792",
+      "fetched_at": "2026-12-15T14:56:29.300137",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1133,7 +1161,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-14T08:56:29.378129",
+      "fetched_at": "2026-12-15T14:56:29.300276",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1244,7 +1272,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-14T08:56:29.276370",
+      "fetched_at": "2026-12-15T14:56:28.769800",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -1272,7 +1300,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-14T08:56:28.850866",
+      "fetched_at": "2026-12-15T14:56:28.670141",
       "extra": {
         "provider": "google_news",
         "query": "Frontiers Islamic world mission",
@@ -1300,7 +1328,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-14T08:56:28.932969",
+      "fetched_at": "2026-12-15T14:56:28.679527",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -1354,7 +1382,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-14T08:56:29.327250",
+      "fetched_at": "2026-12-15T14:56:29.004429",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1475,6 +1503,34 @@
       "id": "5bf5ea3cb30d1b34"
     },
     {
+      "title": "「為什麼我們要宣教？」蔡頌輝牧師從《創世記》談起",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11bHgycmg1M18tVjhGNDNsUXVUZEloNl9qV0dQV3ZwOTZRNV9KbU5XUG1VTnNwYUNRZ2lma0ZGZi1FZV9fekZqOEc3cEdfNUtCZ0R4em1KZE5uWWdqeU96UC1TcWF5MERnUEx4TUNoSQ?oc=5",
+      "category": "mission",
+      "source": "宣教运动（中文）",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-10-03",
+      "summary": "「為什麼我們要宣教？」蔡頌輝牧師從《創世記》談起 基督日報",
+      "summary_zh": "",
+      "title_zh": "",
+      "content": "",
+      "content_zh": "",
+      "author": "基督日報",
+      "tags": [],
+      "language": "zh",
+      "country": "CN",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-15T14:56:28.240131",
+      "extra": {
+        "provider": "google_news",
+        "query": "基督教 宣教 宣教士 差会",
+        "publisher": "基督日報"
+      },
+      "id": "bc5381d5b2cbaa40"
+    },
+    {
       "title": "Bible Translation Year in Review: Dozens of Languages Receive New Testament",
       "url": "https://example.org/news/bible-translation",
       "category": "mission",
@@ -1518,7 +1574,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-14T08:56:28.812144",
+      "fetched_at": "2026-12-15T14:56:28.368000",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1602,7 +1658,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-14T08:56:28.812488",
+      "fetched_at": "2026-12-15T14:56:28.368631",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",

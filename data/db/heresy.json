@@ -1,9 +1,37 @@
 {
   "category": "heresy",
   "label": "异端辨析",
-  "count": 85,
-  "updated_at": "2026-12-14T17:03:14.567246+08:00",
+  "count": 86,
+  "updated_at": "2026-12-15T23:06:08.810226+08:00",
   "articles": [
+    {
+      "title": "Mormon church picks West El Paso for 10th temple in Texas",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORzdmUjlETlZXaDg4UGlHSlNDSUFJZFRTektWWWJsMHFvbGxncjBiMmNfclNkS2swNW5kbVhleEJvQ29zQk1Va2FNZGgtUjc0R1VnTG5salFaLXVBdGtBekE5U0lkVzVVZlhNb1NQRGxoQS13R2V5a1FlU0otaXFrakVLQXBLakVCdUdQRDNBd3BDQkd0SlNDT2dtNVdaNjhBRWEtTUFpQW55TWIweFdTX056YzhTOUFNSWZOaktnLThzSWQ3ZnlpczNsS1o4dTlJUUtvYW05VnBmS1lkVnJFMmR2eWNCblJDMDV3dm9nc2g?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-15",
+      "summary": "Mormon church picks West El Paso for 10th temple in Texas El Paso Times",
+      "summary_zh": "摩门教教会选择西埃尔帕索作为德克萨斯州的第十座圣殿 El Paso Times",
+      "title_zh": "摩门教会选定西埃尔帕索作为德克萨斯州的第10座圣殿",
+      "content": "",
+      "content_zh": "",
+      "author": "El Paso Times",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-15T14:56:33.087144",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "El Paso Times"
+      },
+      "id": "c7f82a70efb98957"
+    },
     {
       "title": "The Mormon Church property on Valentine is back in play",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13RTBjeUozQnI4Ny04UW5XdUc0M3pvMFo4TFFraGhiSW81bkJIOFdzbktpV0VEQ1NGWTZac0pnR0RIZWY5UTFIZ1N4VDRVbEZJMGVPRVFTdENhNlpfSkstOGpTd1JLWnlSdVg0SmJaeUxGdFRmQ1pnRXpyX0RrZw?oc=5",
@@ -52,7 +80,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-14T08:56:33.229451",
+      "fetched_at": "2026-12-15T14:56:33.087885",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -222,7 +250,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-09T04:35:57.707209",
+      "fetched_at": "2026-12-15T14:56:33.088006",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -278,41 +306,13 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-14T08:56:33.228916",
+      "fetched_at": "2026-12-15T14:56:33.087315",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
         "publisher": "Lawsuit Information Center"
       },
       "id": "d498e77196151468"
-    },
-    {
-      "title": "Mormon Church’s Attorney Admits Prophet Failed? – Mormon News Lawsuit Update – Ep. 2242",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObDZlZDd3RUh5YXV1Yl9WcTZmeDRCNEI2S096eGtQY0FaMDhtSE8yWFZqVEtTbkgxYndXc1B1ZnBQUVVrMFFsanFaaThKVWdGNHd3NU5YSDhrTkFRNzlKV0UwTTNXTjNFUkRvYmFJTjFIX1dDMTkwRGpLclRqdkwzQ2hB?oc=5",
-      "category": "heresy",
-      "source": "摩门教 LDS",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-12-04",
-      "summary": "Mormon Church’s Attorney Admits Prophet Failed? – Mormon News Lawsuit Update – Ep. 2242 Mormon Stories",
-      "summary_zh": "摩门教律师承认先知失败了？ – 摩门教新闻诉讼更新 – Ep.第2242章 摩门教故事",
-      "title_zh": "摩门教会律师承认先知失败？– 摩门新闻诉讼最新消息 – 第2242集",
-      "content": "",
-      "content_zh": "",
-      "author": "Mormon Stories",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-05T02:19:16.483281",
-      "extra": {
-        "provider": "google_news",
-        "query": "Mormon LDS church",
-        "publisher": "Mormon Stories"
-      },
-      "id": "ab661912b8775487"
     },
     {
       "title": "A new data center could be coming to LDS Church property — this time in the faith’s home state",
@@ -341,6 +341,34 @@
         "publisher": "The Salt Lake Tribune"
       },
       "id": "61d8e828ba773ec4"
+    },
+    {
+      "title": "Mormon Church’s Attorney Admits Prophet Failed? – Mormon News Lawsuit Update – Ep. 2242",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObDZlZDd3RUh5YXV1Yl9WcTZmeDRCNEI2S096eGtQY0FaMDhtSE8yWFZqVEtTbkgxYndXc1B1ZnBQUVVrMFFsanFaaThKVWdGNHd3NU5YSDhrTkFRNzlKV0UwTTNXTjNFUkRvYmFJTjFIX1dDMTkwRGpLclRqdkwzQ2hB?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-03",
+      "summary": "Mormon Church’s Attorney Admits Prophet Failed? – Mormon News Lawsuit Update – Ep. 2242 Mormon Stories",
+      "summary_zh": "摩门教律师承认先知失败了？ – 摩门教新闻诉讼更新 – Ep.第2242章 摩门教故事",
+      "title_zh": "摩门教会律师承认先知失败？– 摩门新闻诉讼最新消息 – 第2242集",
+      "content": "",
+      "content_zh": "",
+      "author": "Mormon Stories",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-15T14:56:33.088143",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "Mormon Stories"
+      },
+      "id": "ab661912b8775487"
     },
     {
       "title": "Latest from Mormon Land: Oaks remembers those hurting at Christmas; Temple Square gets last statue",
@@ -446,13 +474,41 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-14T08:56:33.229287",
+      "fetched_at": "2026-12-15T14:56:33.088387",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
         "publisher": "Deseret News"
       },
       "id": "53708834046c602b"
+    },
+    {
+      "title": "‘Mormon Land’: Should you confess your sins to A.I.? Some Latter-day Saints say yes.",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMnFOQkhVUUE3cGZIWTZ1YlhmNkdGbWlVd29kV205V0JYWERmNUNMVVVrdllpMlZVOEVTTHM5M2VTeHM1Q01iRWdIZlRMZ1BoQ1pjOTE5anVjVld6S3J3aEw0R0Z5RnZPR2lteUZ1UTcwNWw2NEhoZmVqTzJDd2NjaQ?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-01",
+      "summary": "‘Mormon Land’: Should you confess your sins to A.I.? Some Latter-day Saints say yes. The Salt Lake Tribune",
+      "summary_zh": "“摩门教之地”：你应该向人工智能认罪吗？一些后期圣徒说是的。盐湖论坛报",
+      "title_zh": "“摩门之地”：你应该向人工智能坦白自己的罪过吗？一些后期圣徒的回答是肯定的。",
+      "content": "",
+      "content_zh": "",
+      "author": "The Salt Lake Tribune",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-15T14:56:33.087495",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "The Salt Lake Tribune"
+      },
+      "id": "38ea2991ef26c9a7"
     },
     {
       "title": "Mormon church to hold 5th annual Nativity Festival",
@@ -621,34 +677,6 @@
         "publisher": "The Salt Lake Tribune"
       },
       "id": "6fa81daf8882c271"
-    },
-    {
-      "title": "‘Mormon Land’: Should you confess your sins to A.I.? Some Latter-day Saints say yes.",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMnFOQkhVUUE3cGZIWTZ1YlhmNkdGbWlVd29kV205V0JYWERmNUNMVVVrdllpMlZVOEVTTHM5M2VTeHM1Q01iRWdIZlRMZ1BoQ1pjOTE5anVjVld6S3J3aEw0R0Z5RnZPR2lteUZ1UTcwNWw2NEhoZmVqTzJDd2NjaQ?oc=5",
-      "category": "heresy",
-      "source": "摩门教 LDS",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-11-25",
-      "summary": "‘Mormon Land’: Should you confess your sins to A.I.? Some Latter-day Saints say yes. The Salt Lake Tribune",
-      "summary_zh": "“摩门教之地”：你应该向人工智能认罪吗？一些后期圣徒说是的。盐湖论坛报",
-      "title_zh": "“摩门之地”：你应该向人工智能坦白自己的罪过吗？一些后期圣徒的回答是肯定的。",
-      "content": "",
-      "content_zh": "",
-      "author": "The Salt Lake Tribune",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-11-29T01:05:08.011149",
-      "extra": {
-        "provider": "google_news",
-        "query": "Mormon LDS church",
-        "publisher": "The Salt Lake Tribune"
-      },
-      "id": "38ea2991ef26c9a7"
     },
     {
       "title": "‘Mormon’ Trademark Case Pits Church Against Critical Podcaster",
