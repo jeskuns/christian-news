@@ -1,8 +1,8 @@
 {
   "category": "heresy",
   "label": "异端辨析",
-  "count": 86,
-  "updated_at": "2026-12-15T23:06:08.810226+08:00",
+  "count": 88,
+  "updated_at": "2026-12-16T17:15:42.895962+08:00",
   "articles": [
     {
       "title": "Mormon church picks West El Paso for 10th temple in Texas",
@@ -24,13 +24,69 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:33.087144",
+      "fetched_at": "2026-12-16T09:09:25.720388",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
         "publisher": "El Paso Times"
       },
       "id": "c7f82a70efb98957"
+    },
+    {
+      "title": "El Paso Getting Mormon Temple",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUFVkUW1VVGFzOXBldW83Tjg2TVpjRkg0OVVDN2ZrZGJpN0VRUEFSNnY3clVpQk1qMm15NFNuenRrQnpFb0ZpaG5qZHpGT3BYdXJabmlYUjkxMU0tNHBTSE5FUHlLNVV0al9uX19XSkN3X1NBLUpGY09Fc2xiejYwM25yTTBYTlZQeGhCMzRxWVRKVVlCMlN4VnZJcG1SaDlUTFFYNXpTVDVkODhPRloybDE4NWZLb0RPUkVXYnkyVS1yT2VTNm9nbk9MSXFCLXhqZkRDSm4tbjVpam9OdWRBVw?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-15",
+      "summary": "El Paso Getting Mormon Temple El Paso Times",
+      "summary_zh": "埃尔帕索获得摩门教寺庙",
+      "title_zh": "埃尔帕索 前往摩门教圣殿",
+      "content": "",
+      "content_zh": "",
+      "author": "El Paso Times",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-16T09:09:25.719377",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "El Paso Times"
+      },
+      "id": "5737c5dde73c9e9b"
+    },
+    {
+      "title": "Mormon Church plans 10th Texas temple as state presence grows",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSlUyN3dTU3V0ZmVYRFpzMDJlLWdLYk9OR2xuMGlpWXhYWUIycXowRWNyRmhWWDZrcVdXUUx5UnNvdUl2TTI4R3hHdnFCeXl5Qm5ET09JLUpabHFrNzZEa0pVa0hWMjhlRXBUVElPVjRadjdzTVdlUVZJMkFraVZwMlBsQ2l6cU9sSWs0cQ?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-15",
+      "summary": "Mormon Church plans 10th Texas temple as state presence grows Yahoo",
+      "summary_zh": "随着德克萨斯州影响力的增加，摩门教教堂计划在德克萨斯州建造第十座圣殿 雅虎",
+      "title_zh": "随着州影响力的增加，摩门教计划在德克萨斯州建造第十座圣殿",
+      "content": "",
+      "content_zh": "",
+      "author": "Yahoo",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-16T09:09:25.719512",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "Yahoo"
+      },
+      "id": "f5e4135097c22c87"
     },
     {
       "title": "The Mormon Church property on Valentine is back in play",
@@ -250,7 +306,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:33.088006",
+      "fetched_at": "2026-12-16T09:09:25.720274",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -474,7 +530,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:33.088387",
+      "fetched_at": "2026-12-16T09:09:25.720058",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -502,7 +558,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:33.087495",
+      "fetched_at": "2026-12-16T09:09:25.719643",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -537,6 +593,34 @@
         "publisher": "New Bern Sun Journal"
       },
       "id": "5f3b013d87b67eae"
+    },
+    {
+      "title": "The Late Senator Bennett, Islam, And The Book Of Mormon",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaHJUZ2ZydmYwc3pSRm9rVndhOG5qRF94N2l6OXozT0hrSm9NcVFpRGQwa3lWWTUtaFBENjNEeGFCSE5xdVNDMFZnSGJ5VDVFUlE1NVFiUHBlenU0R1VZS0VfYXhOc0daZkx1dnZLdjZGa0JrYVp4QlFIbGtYT1A0M3hmMHU3WnZoM3lKU1gwS042Y3p4NHRzckRzNVhETl9uRzF1clZvWjR3bVhu?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-11-30",
+      "summary": "The Late Senator Bennett, Islam, And The Book Of Mormon Patheos",
+      "summary_zh": "已故参议员贝内特、伊斯兰教和摩门教路径之书",
+      "title_zh": "已故参议员贝内特、伊斯兰教和摩门教之书",
+      "content": "",
+      "content_zh": "",
+      "author": "Patheos",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-16T09:09:25.719954",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "Patheos"
+      },
+      "id": "2a9d4f974723c23f"
     },
     {
       "title": "Missionaries to the Jobless",
@@ -2381,34 +2465,6 @@
         "publisher": "By Common Consent"
       },
       "id": "5390d6eecd70d965"
-    },
-    {
-      "title": "印度媒体刊文揭批“全能神”邪教“假基督”谬论",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TbXNlemZqbDYxMmhueXFWVTNrSXhhSFlzLUQ5OU93bHNrdmwwZ2ZOUTdQeVFERDM0ZkZPMTFZaFYzUzNiX1ZISU9JSThlRjY0ckFF?oc=5",
-      "category": "heresy",
-      "source": "东方闪电",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-09-16",
-      "summary": "印度媒体刊文揭批“全能神”邪教“假基督”谬论 Sohu",
-      "summary_zh": "",
-      "title_zh": "",
-      "content": "",
-      "content_zh": "",
-      "author": "Sohu",
-      "tags": [],
-      "language": "zh",
-      "country": "CN",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-01T09:18:19.179983",
-      "extra": {
-        "provider": "google_news",
-        "query": "东方闪电 全能神",
-        "publisher": "Sohu"
-      },
-      "id": "3a2c5388c137defa"
     }
   ]
 }

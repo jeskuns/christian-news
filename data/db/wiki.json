@@ -2,7 +2,7 @@
   "category": "wiki",
   "label": "百科背景",
   "count": 66,
-  "updated_at": "2026-12-15T23:06:08.704778+08:00",
+  "updated_at": "2026-12-16T17:15:42.820520+08:00",
   "articles": [
     {
       "title": "Reformed Christianity",
@@ -10,7 +10,7 @@
       "category": "wiki",
       "source": "Wikipedia (en)",
       "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-12-15",
+      "published": "2026-12-16",
       "summary": "Reformed Christianity, also called Calvinism, is a major branch of Protestantism that began during the 16th-century Reformation. In the modern day, it",
       "summary_zh": "改革宗基督教，也称为加尔文主义，是新教的一个主要分支，始于 16 世纪宗教改革时期。在现代，它",
       "title_zh": "改革宗基督教",
@@ -24,7 +24,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:32.628327",
+      "fetched_at": "2026-12-16T09:09:25.313240",
       "extra": {
         "wordcount": 13115
       },
@@ -36,7 +36,7 @@
       "category": "wiki",
       "source": "Wikipedia (en)",
       "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-12-15",
+      "published": "2026-12-16",
       "summary": "The Catholic Church (Latin: Ecclesia Catholica), also called the Roman Catholic Church (Latin: Ecclesia Catholica Romana), is the largest Christian denomination",
       "summary_zh": "天主教会(拉丁語:Ecclessia Catholiana)也叫罗马天主教会(拉丁語:Ecclessia Catholiana Romana),是基督教中最大的教派.",
       "title_zh": "天主教教会",
@@ -50,7 +50,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:33.199494",
+      "fetched_at": "2026-12-16T09:09:25.770199",
       "extra": {
         "wordcount": 25630
       },
@@ -62,7 +62,7 @@
       "category": "wiki",
       "source": "Wikipedia (en)",
       "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-12-15",
+      "published": "2026-12-16",
       "summary": "The Eastern Catholic Churches or Oriental Catholic Churches, also known as the Eastern-Rite Catholic Churches, Eastern Rite Catholicism, or simply the",
       "summary_zh": "东方天主教会或东方天主教会，也称为东方礼天主教会、东方礼天主教，或简称为东方礼天主教会。",
       "title_zh": "东方天主教堂",
@@ -76,7 +76,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:33.199517",
+      "fetched_at": "2026-12-16T09:09:25.770225",
       "extra": {
         "wordcount": 9256
       },
@@ -88,7 +88,7 @@
       "category": "wiki",
       "source": "Wikipedia (en)",
       "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-12-15",
+      "published": "2026-12-16",
       "summary": "The Eastern Orthodox Church, officially the Orthodox Catholic Church and also known as the Greek Orthodox Church, is the second-largest Christian body",
       "summary_zh": "东方正教会,正式为东正教天主教会,又称希腊正教会,是基督教第二大团体.",
       "title_zh": "东正教",
@@ -102,7 +102,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:33.595367",
+      "fetched_at": "2026-12-16T09:09:26.001271",
       "extra": {
         "wordcount": 27006
       },
@@ -114,7 +114,7 @@
       "category": "wiki",
       "source": "Wikipedia (en)",
       "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-12-15",
+      "published": "2026-12-16",
       "summary": "The Eastern Orthodox Church, officially the Orthodox Catholic Church and commonly known simply as the Orthodox Church, is a communion composed of up to",
       "summary_zh": "东正教，正式名称为东正教天主教会，通常简称为东正教，是一个由最多",
       "title_zh": "东正教会组织",
@@ -128,7 +128,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:33.595390",
+      "fetched_at": "2026-12-16T09:09:26.001289",
       "extra": {
         "wordcount": 3170
       },
@@ -140,7 +140,7 @@
       "category": "wiki",
       "source": "Wikipedia (en)",
       "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-12-15",
+      "published": "2026-12-16",
       "summary": "The Bible is an anthology of religious texts that are central to Judaism and Christianity, and important in other Abrahamic religions such as Islam. The",
       "summary_zh": "圣经是犹太教和基督教的核心宗教文本选集，在伊斯兰教等其他亚伯拉罕宗教中也很重要。这",
       "title_zh": "圣经",
@@ -154,7 +154,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:33.847285",
+      "fetched_at": "2026-12-16T09:09:26.155266",
       "extra": {
         "wordcount": 23215
       },
@@ -166,7 +166,7 @@
       "category": "wiki",
       "source": "Wikipedia (en)",
       "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-12-15",
+      "published": "2026-12-16",
       "summary": "The hierarchy of the Catholic Church consists of its bishops, priests, and deacons. In the ecclesiological sense of the term, hierarchy strictly means",
       "summary_zh": "天主教会的等级制度由主教、神父和执事组成。从教会学的意义上来说，等级制度严格意味着",
       "title_zh": "天主教会的等级制度",
@@ -180,7 +180,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:33.199533",
+      "fetched_at": "2026-12-16T09:09:25.770240",
       "extra": {
         "wordcount": 8724
       },
@@ -192,7 +192,7 @@
       "category": "wiki",
       "source": "Wikipedia (en)",
       "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-12-15",
+      "published": "2026-12-16",
       "summary": "Christianity is an Abrahamic, monotheistic religion based on the Bible and the teachings of Jesus. The Gospels state that Jesus is the Son of God and rose",
       "summary_zh": "基督教是基于圣经和耶稣教义的亚伯拉罕一神论宗教。福音书说耶稣是神的儿子并且复活了",
       "title_zh": "基督教",
@@ -206,7 +206,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:32.628307",
+      "fetched_at": "2026-12-16T09:09:25.313224",
       "extra": {
         "wordcount": 33734
       },
@@ -218,7 +218,7 @@
       "category": "wiki",
       "source": "Wikipedia (en)",
       "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-12-15",
+      "published": "2026-12-16",
       "summary": "usually refers to evangelical Protestant churches, and therefore to a certain part of Protestantism rather than to Protestantism as a whole. The English word",
       "summary_zh": "通常指福音派新教教会，因此指新教的某一部分，而不是整个新教。英语单词",
       "title_zh": "新教",
@@ -232,7 +232,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:32.827996",
+      "fetched_at": "2026-12-16T09:09:25.531652",
       "extra": {
         "wordcount": 30134
       },
@@ -244,7 +244,7 @@
       "category": "wiki",
       "source": "Wikipedia (en)",
       "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-12-15",
+      "published": "2026-12-16",
       "summary": "Look up Bible or bible in Wiktionary, the free dictionary. The Bible is a canonical collection of texts treated as religious scripture in Judaism, Christianity",
       "summary_zh": "在免费词典维基词典中查找《圣经》或《圣经》。圣经是犹太教、基督教中被视为宗教经典的经典文本集",
       "title_zh": "圣经",
@@ -258,7 +258,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:33.847352",
+      "fetched_at": "2026-12-16T09:09:26.155313",
       "extra": {
         "wordcount": 348
       },
@@ -270,7 +270,7 @@
       "category": "wiki",
       "source": "Wikipedia (en)",
       "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-12-15",
+      "published": "2026-12-16",
       "summary": "Eastern Orthodox Church is the formation, events, and transformation of the Eastern Orthodox Church through time. According to the Eastern Orthodox tradition",
       "summary_zh": "东正教是东正教随时间的形成、事件和转变。根据东正教传统",
       "title_zh": "东正教历史",
@@ -284,7 +284,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:33.595439",
+      "fetched_at": "2026-12-16T09:09:26.001304",
       "extra": {
         "wordcount": 12390
       },
@@ -296,7 +296,7 @@
       "category": "wiki",
       "source": "Wikipedia (en)",
       "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-12-15",
+      "published": "2026-12-16",
       "summary": "The Hebrew Bible, Jewish Bible, or Tanakh (US: /tɑːˈnɑːx/, UK: /tæˈnæx/ or /təˈnæx/; Hebrew: תַּנַ״ךְ, romanized: tanaḵ; תָּנָ״ךְ, tānāḵ; or תְּנַ״ךְ",
       "summary_zh": "希伯来圣经、犹太圣经或塔纳赫（美国：/tɑːˈnɑːx/，英国：/tæˈnæx/ 或 /təˈnæx/；希伯来语：תַּנַ״ךְ，罗马化：tanaḵ；תָּנָ״ךְ，tānāḵ；或תְּנַ״ךְ",
       "title_zh": "希伯来圣经",
@@ -310,7 +310,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:33.847312",
+      "fetched_at": "2026-12-16T09:09:26.155287",
       "extra": {
         "wordcount": 8122
       },
@@ -322,7 +322,7 @@
       "category": "wiki",
       "source": "Wikipedia (en)",
       "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-12-15",
+      "published": "2026-12-16",
       "summary": "largest Protestant minority. Protestantism is growing in Africa, Asia, Latin America while declining in North America and Europe. In France, Protestantism was",
       "summary_zh": "最大的新教少数群体。新教在非洲、亚洲、拉丁美洲正在增长，而在北美和欧洲却在衰落。在法国，新教是",
       "title_zh": "按国家/地区划分的新教",
@@ -336,7 +336,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:32.828017",
+      "fetched_at": "2026-12-16T09:09:25.531666",
       "extra": {
         "wordcount": 3117
       },
@@ -348,7 +348,7 @@
       "category": "wiki",
       "source": "Wikipedia (en)",
       "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-12-15",
+      "published": "2026-12-16",
       "summary": "up Bible study in Wiktionary, the free dictionary. Bible study or Biblical study may refer to: Bible study (Christianity), the study of the Bible by people",
       "summary_zh": "在免费词典维基词典中进行圣经学习。圣经研究或圣经研究可以指：圣经研究（基督教），人们对圣经的研究",
       "title_zh": "圣经研究",
@@ -362,7 +362,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:33.847371",
+      "fetched_at": "2026-12-16T09:09:26.155326",
       "extra": {
         "wordcount": 252
       },
@@ -374,7 +374,7 @@
       "category": "wiki",
       "source": "Wikipedia (en)",
       "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-12-15",
+      "published": "2026-12-16",
       "summary": "A Christian denomination is a distinct religious group within Christianity that comprises all church congregations of the same kind, identifiable by traits",
       "summary_zh": "基督教教派是基督教内的一个独特的宗教团体，由所有同类教会会众组成，可通过特征来识别",
       "title_zh": "基督教派系",
@@ -388,7 +388,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:32.628344",
+      "fetched_at": "2026-12-16T09:09:25.313253",
       "extra": {
         "wordcount": 9224
       },
@@ -400,7 +400,7 @@
       "category": "wiki",
       "source": "Wikipedia (en)",
       "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-12-15",
+      "published": "2026-12-16",
       "summary": "for the Orthodox Rum'), is an autocephalous Eastern Orthodox church in full communion with the other autocephalous Eastern Orthodox churches and originates",
       "summary_zh": "为东正教朗姆酒'），是一个独立的东正教教堂，与其他独立的东正教教堂完全共融，起源于",
       "title_zh": "安提阿希腊东正教牧首辖区",
@@ -414,9 +414,9 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:33.595419",
+      "fetched_at": "2026-12-16T09:09:26.001326",
       "extra": {
-        "wordcount": 7680
+        "wordcount": 7677
       },
       "id": "88d2de0fe143cc46"
     },
@@ -426,7 +426,7 @@
       "category": "wiki",
       "source": "Wikipedia (en)",
       "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-12-15",
+      "published": "2026-12-16",
       "summary": "justification. Protestantism also introduced new ecclesiology. The general points of theological agreement by the different Protestant groups have been",
       "summary_zh": "理由。新教还引入了新的教会学。不同新教团体的神学共识的一般要点是",
       "title_zh": "宗教改革 Reformation",
@@ -440,11 +440,89 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:32.828031",
+      "fetched_at": "2026-12-16T09:09:25.531677",
       "extra": {
         "wordcount": 31252
       },
       "id": "d9cf4345642a7c7b"
+    },
+    {
+      "title": "Cardinal (Catholic Church)",
+      "url": "https://en.wikipedia.org/wiki/Cardinal_%28Catholic_Church%29",
+      "category": "wiki",
+      "source": "Wikipedia (en)",
+      "source_url": "https://en.wikipedia.org/w/api.php",
+      "published": "2026-12-16",
+      "summary": "A cardinal is a senior member of the clergy of the Catholic Church. As titular members of the clergy of the Diocese of Rome, they serve as advisors to",
+      "summary_zh": "一位主教是天主教会神职人员的高级成员. 作为罗马教区的神职人员 他们担任顾问",
+      "title_zh": "枢机主教(天主教会)",
+      "content": "",
+      "content_zh": "",
+      "author": "",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-16T09:09:25.770271",
+      "extra": {
+        "wordcount": 9939
+      },
+      "id": "b27b10e2a18fa6cc"
+    },
+    {
+      "title": "Mainline Protestant",
+      "url": "https://en.wikipedia.org/wiki/Mainline_Protestant",
+      "category": "wiki",
+      "source": "Wikipedia (en)",
+      "source_url": "https://en.wikipedia.org/w/api.php",
+      "published": "2026-12-16",
+      "summary": "ecumenical Protestantism (especially outside the United States). While in 1970 the Mainline Protestant churches claimed most Protestants and more than",
+      "summary_zh": "普世新教(特别是美国境外). 1970年,Mainline新教教堂宣称大多数新教徒和超过",
+      "title_zh": "主流新教徒",
+      "content": "",
+      "content_zh": "",
+      "author": "",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-16T09:09:25.531688",
+      "extra": {
+        "wordcount": 9425
+      },
+      "id": "564747f9f22eb605"
+    },
+    {
+      "title": "Jewish Christianity",
+      "url": "https://en.wikipedia.org/wiki/Jewish_Christianity",
+      "category": "wiki",
+      "source": "Wikipedia (en)",
+      "source_url": "https://en.wikipedia.org/w/api.php",
+      "published": "2026-12-16",
+      "summary": "Jewish Christianity is the historical foundation of Early Christianity, which later developed into Nicene Christianity (which comprises the Catholic,",
+      "summary_zh": "犹太基督教是早期基督教的历史基础，后来发展成为尼西亚基督教（包括天主教，",
+      "title_zh": "犹太基督教",
+      "content": "",
+      "content_zh": "",
+      "author": "",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-16T09:09:25.313265",
+      "extra": {
+        "wordcount": 16601
+      },
+      "id": "e544cf152334a6ab"
     },
     {
       "title": "Early Christianity",
@@ -551,32 +629,6 @@
       "id": "bcf3626112e992d6"
     },
     {
-      "title": "Cardinal (Catholic Church)",
-      "url": "https://en.wikipedia.org/wiki/Cardinal_%28Catholic_Church%29",
-      "category": "wiki",
-      "source": "Wikipedia (en)",
-      "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-12-14",
-      "summary": "A cardinal is a senior member of the clergy of the Catholic Church. As titular members of the clergy of the Diocese of Rome, they serve as advisors to",
-      "summary_zh": "一位主教是天主教会神职人员的高级成员. 作为罗马教区的神职人员 他们担任顾问",
-      "title_zh": "枢机主教(天主教会)",
-      "content": "",
-      "content_zh": "",
-      "author": "",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-14T08:56:33.540119",
-      "extra": {
-        "wordcount": 9939
-      },
-      "id": "b27b10e2a18fa6cc"
-    },
-    {
       "title": "Crypto-Christianity",
       "url": "https://en.wikipedia.org/wiki/Crypto-Christianity",
       "category": "wiki",
@@ -629,32 +681,6 @@
       "id": "59546cf3f02aa15f"
     },
     {
-      "title": "Mainline Protestant",
-      "url": "https://en.wikipedia.org/wiki/Mainline_Protestant",
-      "category": "wiki",
-      "source": "Wikipedia (en)",
-      "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-12-13",
-      "summary": "ecumenical Protestantism (especially outside the United States). While in 1970 the Mainline Protestant churches claimed most Protestants and more than",
-      "summary_zh": "普世新教(特别是美国境外). 1970年,Mainline新教教堂宣称大多数新教徒和超过",
-      "title_zh": "主流新教徒",
-      "content": "",
-      "content_zh": "",
-      "author": "",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-13T08:25:32.376658",
-      "extra": {
-        "wordcount": 9425
-      },
-      "id": "564747f9f22eb605"
-    },
-    {
       "title": "Russian Orthodox Church",
       "url": "https://en.wikipedia.org/wiki/Russian_Orthodox_Church",
       "category": "wiki",
@@ -679,32 +705,6 @@
         "wordcount": 17463
       },
       "id": "344b4d4d381da3f9"
-    },
-    {
-      "title": "Jewish Christianity",
-      "url": "https://en.wikipedia.org/wiki/Jewish_Christianity",
-      "category": "wiki",
-      "source": "Wikipedia (en)",
-      "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-12-12",
-      "summary": "Jewish Christianity is the historical foundation of Early Christianity, which later developed into Nicene Christianity (which comprises the Catholic,",
-      "summary_zh": "犹太基督教是早期基督教的历史基础，后来发展成为尼西亚基督教（包括天主教，",
-      "title_zh": "犹太基督教",
-      "content": "",
-      "content_zh": "",
-      "author": "",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-12T10:28:05.781225",
-      "extra": {
-        "wordcount": 16601
-      },
-      "id": "e544cf152334a6ab"
     },
     {
       "title": "Western Christianity",

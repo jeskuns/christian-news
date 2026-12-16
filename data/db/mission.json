@@ -1,9 +1,37 @@
 {
   "category": "mission",
   "label": "宣教运动",
-  "count": 61,
-  "updated_at": "2026-12-15T23:06:08.813013+08:00",
+  "count": 63,
+  "updated_at": "2026-12-16T17:15:42.897937+08:00",
   "articles": [
+    {
+      "title": "Glenn Smith",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QMWktMjN6UldVSEhJRjJ6cVQ2V1diWFZQVERWdTRlZFVxS1ZWcERHMWxaSHN0VTdmWlFCVGJCb2NTSXRGQi11MnQwM2hKMG80UnNCRUdGVkFOQlYxeHh4b2NneEU5NEpsTllMNjBYMHltd2xv?oc=5",
+      "category": "mission",
+      "source": "Wycliffe Bible Translators",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-15",
+      "summary": "Glenn Smith Tribute Archive",
+      "summary_zh": "格伦·史密斯致敬档案",
+      "title_zh": "格伦·史密斯",
+      "content": "",
+      "content_zh": "",
+      "author": "Tribute Archive",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-16T09:09:21.392566",
+      "extra": {
+        "provider": "google_news",
+        "query": "Wycliffe Bible translators",
+        "publisher": "Tribute Archive"
+      },
+      "id": "e96e3496b8e47ed2"
+    },
     {
       "title": "把追星文化變成福音契機！韓國「耶穌生日咖啡館」創意佈道首設香港站，平安夜開幕",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHI1TWVmZ25UQXhYcmtDYVdBWHBHRkRzLUZQMkN6cUZ2TkhnUzY2SHA5Mk1ObWVpUTYtVEFJbVpKR1hrSXZoTkxLNTk1a0k3RzJxUjNJc2VpYkdYaXJXUkF3M0tHZjYtcDNDOXg4NTVNYmhKOFF0ZlNDQmhSdl9iaGlwaS1vQzNUbXpWejVkZ09XOXAtQ0lCZkw2MjQ?oc=5",
@@ -52,7 +80,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:28.367760",
+      "fetched_at": "2026-12-16T09:09:21.392005",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -80,7 +108,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:28.367500",
+      "fetched_at": "2026-12-16T09:09:21.392377",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -136,7 +164,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:29.299971",
+      "fetched_at": "2026-12-16T09:09:22.390650",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -332,7 +360,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:28.769679",
+      "fetched_at": "2026-12-16T09:09:22.281926",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -584,13 +612,41 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:28.769539",
+      "fetched_at": "2026-12-16T09:09:22.281733",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
         "publisher": "Mission Network News"
       },
       "id": "b61f68fe912a071b"
+    },
+    {
+      "title": "Shakahola Massacre in Kenya: Cultic Christianity, mass starvation and the question of tribal genocide in Africa",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWDFtSkF4V1lpdUNidVFPQ1N6ZmF0Wm0tZVlXTkw5SnRRc3FtU0hkR0Z2WUFuZHpyZ2h5MjlGc0syVmVVeGlwa0IybHZpTnZWM3JpT0lOZ3A4dnpXb2k0SUtOekVKamRGQ3FOekNGUXJVempBNjJ6RzdQVmNUQVpzR0EtMEhFcVFMVEhjVDhiSFZSdFFpcm1zcHdHam5nbHM0T2RXMlpwRi1fdVFIWVNTeHVRTEljMFdmLTYwdks2RU5Vd28yTXVMWUZVMzZobXdKVEFySHdHQkRNTTlHMFA5Z2d0c044VnEtM2ZMLVRQTk8zdWtQZjJF0gH8AUFVX3lxTE5jaGwxVUhfS2RudXE0NUlPenlNdGZERXJ5SXl4R1l2YnhMaFdOY3psU3dxS2p1VmlVR0lmcUl5c1F0Tm1VNmtqcUJXTVFGZkk1bFVwSjUtQWRTNEY1TkxEaDdScE9VNUt5VWIxS3dWRnlsUmZVTU5zYVdEOVRfa0w4OFBndy0zdUQzZ1hBMnZaVXNGUjFyS3JuWUpiYWN2LVBfa0QteHRXTzVXS056NGRHQjlNVTJ6TzlaR3JmNEc1aEhyMkFOV3l2cGgxZzYzb3E4Z1Z5ZlJaWTNENG0wRkZyMGRNalFmVmJZaTd1RzNlQ0dVZXhkdDZES0JCag?oc=5",
+      "category": "mission",
+      "source": "非洲宣教",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-11-09",
+      "summary": "Shakahola Massacre in Kenya: Cultic Christianity, mass starvation and the question of tribal genocide in Africa Organiser",
+      "summary_zh": "肯尼亚沙卡霍拉大屠杀：非洲邪教、大规模饥饿和部落种族灭绝问题",
+      "title_zh": "肯尼亚沙卡霍拉大屠杀：邪教基督教、大规模饥饿和非洲部落种族灭绝问题",
+      "content": "",
+      "content_zh": "",
+      "author": "Organiser",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "非洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-16T09:09:22.391279",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian mission Africa",
+        "publisher": "Organiser"
+      },
+      "id": "2659e7cccef3298f"
     },
     {
       "title": "FAITH LIFT: Relationship trumps religion",
@@ -640,7 +696,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:28.679184",
+      "fetched_at": "2026-12-16T09:09:21.956866",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -865,7 +921,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:29.004593",
+      "fetched_at": "2026-12-16T09:09:22.327531",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1133,7 +1189,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:29.300137",
+      "fetched_at": "2026-12-16T09:09:22.390772",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1161,7 +1217,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:29.300276",
+      "fetched_at": "2026-12-16T09:09:22.390878",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1272,7 +1328,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:28.769800",
+      "fetched_at": "2026-12-16T09:09:22.281827",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -1300,7 +1356,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:28.670141",
+      "fetched_at": "2026-12-16T09:09:21.904146",
       "extra": {
         "provider": "google_news",
         "query": "Frontiers Islamic world mission",
@@ -1328,7 +1384,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:28.679527",
+      "fetched_at": "2026-12-16T09:09:21.957103",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -1382,7 +1438,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:29.004429",
+      "fetched_at": "2026-12-16T09:09:22.327421",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1574,7 +1630,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:28.368000",
+      "fetched_at": "2026-12-16T09:09:21.392163",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1658,7 +1714,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:28.368631",
+      "fetched_at": "2026-12-16T09:09:21.392765",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
