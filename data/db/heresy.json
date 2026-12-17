@@ -1,9 +1,65 @@
 {
   "category": "heresy",
   "label": "异端辨析",
-  "count": 93,
-  "updated_at": "2026-12-17T09:29:38.895036+08:00",
+  "count": 95,
+  "updated_at": "2026-12-18T07:30:41.667097+08:00",
   "articles": [
+    {
+      "title": "Gordon Monson: Nutjobs? Love and respect you, Elder Bednar, but, c’mon, choose a better word.",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTGZDOUY4VmIxX3pVZ2JuYTc0SjVMS2xMbDIyNVdFSFFYUW9mNVNMcTFFZTEwcGNyVGZaaXlicnlkTUYwQmdobWNCc1ZZb3FRYTh0U21hT1NUd2RMQzdVMDJ1ZXRlS3lOVFRCQ205RGdWT1pJR2NJbUxlOURwQmpMUEl6VQ?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-17",
+      "summary": "Gordon Monson: Nutjobs? Love and respect you, Elder Bednar, but, c’mon, choose a better word. The Salt Lake Tribune",
+      "summary_zh": "戈登·蒙森：疯子？贝德纳尔长老，爱你并尊重你，但是，来吧，选择一个更好的词。盐湖论坛报",
+      "title_zh": "戈登·门森：疯子？贝纳长老，我爱您、尊重您，但拜托，换个更好的词吧。",
+      "content": "",
+      "content_zh": "",
+      "author": "The Salt Lake Tribune",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T23:24:52.083740",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "The Salt Lake Tribune"
+      },
+      "id": "ac232c2a21e9acf5"
+    },
+    {
+      "title": "Why Does the Mormon Church Own $305 Million of Palantir?",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY2t3SWtTLWRrSDg4UTAxSGJYQVJrTU9rWTY1a1dTUGxySjF3cjUzNHZDMEdEN2dpazJRdmNVS212R2g3X2dPOGxkRE40QVRHcTV1Y1N5eFJoWFY3MldSbkRwMWpUbFNkQnBqYkZzRmpSbkN0TUxmZDVoMkgxQXRTeFh0aU1kLUE?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-17",
+      "summary": "Why Does the Mormon Church Own $305 Million of Palantir? Disruption Banking",
+      "summary_zh": "为什么摩门教教会拥有 3.05 亿美元的 Palantir？颠覆银行业",
+      "title_zh": "为什么摩门教会持有价值3.05亿美元的Palantir股票？",
+      "content": "",
+      "content_zh": "",
+      "author": "Disruption Banking",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T23:24:52.084194",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "Disruption Banking"
+      },
+      "id": "4db7454bdab6b20f"
+    },
     {
       "title": "LDS Church announces plans for its 10th Texas temple—here's where",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWWMzSmNBcTdaUERveWpGRjIzMlN5dmM2bVRaUmtjNUQ0QnZQbEVfUnVsc3JaaGNOc19OTndsTGZUSUNvWjU1Zmw0SmpKSHBYdWRGRjh6RC0xLVYyQU5laXBWSGFvTmZTcVJnblpPWGdMLUh3V2hmdzhkX2ZfTGhIM25oNmI?oc=5",
@@ -24,7 +80,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:13.720929",
+      "fetched_at": "2026-12-17T23:24:52.083875",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -108,7 +164,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:13.721416",
+      "fetched_at": "2026-12-17T23:24:52.083987",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -136,7 +192,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-16T09:09:25.719512",
+      "fetched_at": "2026-12-17T23:24:52.084478",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -192,7 +248,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:13.721572",
+      "fetched_at": "2026-12-17T23:24:52.084091",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",

@@ -1,8 +1,8 @@
 {
   "category": "mission",
   "label": "宣教运动",
-  "count": 64,
-  "updated_at": "2026-12-17T09:29:38.897990+08:00",
+  "count": 66,
+  "updated_at": "2026-12-18T07:30:41.669873+08:00",
   "articles": [
     {
       "title": "Glenn Smith",
@@ -24,7 +24,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:08.945701",
+      "fetched_at": "2026-12-17T23:24:47.777811",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -80,7 +80,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:08.945303",
+      "fetched_at": "2026-12-17T23:24:47.778000",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -108,7 +108,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:08.944724",
+      "fetched_at": "2026-12-17T23:24:47.777443",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -164,7 +164,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:09.694336",
+      "fetched_at": "2026-12-17T23:24:48.333873",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -612,7 +612,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:09.734171",
+      "fetched_at": "2026-12-17T23:24:48.269261",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -696,7 +696,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:09.351182",
+      "fetched_at": "2026-12-17T23:24:47.919942",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -921,7 +921,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:09.646992",
+      "fetched_at": "2026-12-17T23:24:48.303906",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1189,7 +1189,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:09.699740",
+      "fetched_at": "2026-12-17T23:24:48.334001",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1217,7 +1217,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:09.699900",
+      "fetched_at": "2026-12-17T23:24:48.334108",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1279,6 +1279,34 @@
         "publisher": "《時代論壇》Christian Times"
       },
       "content_zh": ""
+    },
+    {
+      "title": "Adventist Mission Launches New Website",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRUNFQXdSemNXN05xcWkxVF9NQVphZzFUdTJpaktwX2NoRmswblNCeW1iVmxtb1QyQUJyYXV1YS04Z0xURjdsb2FGTDJKdzFRSUFXUnF5T1Bsb3k0LW1jbnhDWW1MZVgyTVFCNnl0Y0xURU1uWld3RDlScjFCZlN2Vg?oc=5",
+      "category": "mission",
+      "source": "未得之民",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-10-20",
+      "summary": "Adventist Mission Launches New Website Adventist Review",
+      "summary_zh": "基督复临会传道部推出新网站《基督复临会评论》",
+      "title_zh": "基督复临会传道部推出新网站",
+      "content": "",
+      "content_zh": "",
+      "author": "Adventist Review",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T23:24:48.269854",
+      "extra": {
+        "provider": "google_news",
+        "query": "unreached people groups mission",
+        "publisher": "Adventist Review"
+      },
+      "id": "a9eeab2956b9b473"
     },
     {
       "title": "2013 MAMEIS Annual Conference “Frontiers and Peripheries in the Islamic World”",
@@ -1384,7 +1412,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:09.351533",
+      "fetched_at": "2026-12-17T23:24:47.920172",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -1438,7 +1466,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:09.646833",
+      "fetched_at": "2026-12-17T23:24:48.303799",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1466,7 +1494,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:09.393574",
+      "fetched_at": "2026-12-17T23:24:48.129499",
       "extra": {
         "provider": "google_news",
         "query": "SIM mission Africa",
@@ -1501,6 +1529,34 @@
         "publisher": "Premier Christianity Magazine"
       },
       "id": "6a7b14ffb8ad33bb"
+    },
+    {
+      "title": "Christian Group Lauds Renewal of UN Mission in Sudan Amid Ongoing Conflict",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQalBlOXl5WlR5cXhBLS1PZXVYeGRBWXJNQ1N3WDUyWFVnVkYwUVJOeTdpdzViZkdveUNGQW1WczM0VmNJMzR1YUV0aUZaOWZqemZ6OTBvZXlZeVU2REQtSWRsWmZZc1V3cUJpRHExQ0Nic1doSlJ4OFV0THllNC1SZG45SU1VV0VxWDhwY1VqZndTb2lBV3JvaEQwZXVsLVJDRVk2Zmd6TzBoeHdaNFBGYtIBtgFBVV95cUxQeGJLNjVuWWRIaEVRNUs5bjF0d3ZmUXBfS1hBWlU3LVV0T0J1eVJ5cnV6Q1p5QS1YdllBRzBDY0Nudmx1bmNaSXd1aEpfd2dZZzQzUlpsQ2ZyR2prbFNXbl9RU3hOblVsY0tqbkFMWmdhT0ttcjJDUHBqNWVudmt2NnhvTUVMZ3lQY25SekExbGdydE9zLWRfdlUtOF9vVmNmS2JuN2FXWjRoRkMtVmFfNk40eGNqUQ?oc=5",
+      "category": "mission",
+      "source": "非洲宣教",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-10-08",
+      "summary": "Christian Group Lauds Renewal of UN Mission in Sudan Amid Ongoing Conflict ACI Africa",
+      "summary_zh": "基督教团体赞扬联合国在苏丹冲突持续之际延长驻苏丹特派团的任务期限 ACI Africa",
+      "title_zh": "基督教团体赞扬联合国在持续冲突中延长苏丹特派团的任务期限",
+      "content": "",
+      "content_zh": "",
+      "author": "ACI Africa",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "非洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T23:24:48.334485",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian mission Africa",
+        "publisher": "ACI Africa"
+      },
+      "id": "da5d35278ae9f14d"
     },
     {
       "title": "Tehran",
@@ -1658,7 +1714,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:08.944900",
+      "fetched_at": "2026-12-17T23:24:47.777584",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1742,7 +1798,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:08.945580",
+      "fetched_at": "2026-12-17T23:24:47.778099",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",

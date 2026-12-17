@@ -1,8 +1,8 @@
 {
   "category": "theology",
   "label": "神学与合一",
-  "count": 196,
-  "updated_at": "2026-12-17T09:29:38.787213+08:00",
+  "count": 204,
+  "updated_at": "2026-12-18T07:30:41.547469+08:00",
   "articles": [
     {
       "title": "Global Prayer for Peace in Ukraine",
@@ -24,7 +24,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:11.729994",
+      "fetched_at": "2026-12-17T23:24:50.009681",
       "extra": {
         "feed_type": "rss20"
       },
@@ -50,7 +50,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:11.734278",
+      "fetched_at": "2026-12-17T23:24:50.012041",
       "extra": {
         "feed_type": "rss20"
       },
@@ -76,7 +76,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:11.736770",
+      "fetched_at": "2026-12-17T23:24:50.014532",
       "extra": {
         "feed_type": "rss20"
       },
@@ -102,7 +102,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:11.745626",
+      "fetched_at": "2026-12-17T23:24:50.020183",
       "extra": {
         "feed_type": "rss20"
       },
@@ -128,7 +128,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:11.724263",
+      "fetched_at": "2026-12-17T23:24:50.007293",
       "extra": {
         "feed_type": "rss20"
       },
@@ -154,7 +154,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:11.748237",
+      "fetched_at": "2026-12-17T23:24:50.032268",
       "extra": {
         "feed_type": "rss20"
       },
@@ -167,8 +167,8 @@
       "source": "World Council of Churches",
       "source_url": "https://www.oikoumene.org/rss.xml",
       "published": "2026-12-17",
-      "summary": "WCC embarks on major organisational restructuring for 2027    msc   Wed, 12/16/2026 - 14:06     World Council of Churches (WCC) general secretary Rev. Prof. Dr Jerry Pillay offers an update on the new WCC office structure, which is scheduled to be implemented on 1 January 2027. The most recent meeting with the executive committee in November in Manila, Philippines, approved the direction to implement WCC three departments instead of five.           Image             WCC general secretary Rev. Pr",
-      "summary_zh": "WCC 开始进行 2027 年 MSC 的重大组织重组 2026 年 12 月 16 日星期三 - 14:06 世界基督教协进会 (WCC) 秘书长杰瑞·皮莱牧师教授博士提供了有关新 WCC 办公室结构的最新信息，该结构计划于 2027 年 1 月 1 日实施。最近一次于 11 月在菲律宾马尼拉举行的执行委员会会议批准了将 WCC 实施为三个部门而不是五个部门的方向。           图片 WCC 秘书长 Rev. Pr",
+      "summary": "WCC embarks on major organisational restructuring for 2027    msc   Thu, 12/17/2026 - 18:00     World Council of Churches (WCC) general secretary Rev. Prof. Dr Jerry Pillay offers an update on the new WCC office structure, which is scheduled to be implemented on 1 January 2027. The most recent meeting with the executive committee in November in Manila, Philippines, approved the direction to implement WCC three departments instead of five.           Image             WCC general secretary Rev. Pr",
+      "summary_zh": "WCC 着手进行 2027 年 MSC 重大组织重组 2026 年 12 月 17 日星期四 - 18:00 世界基督教协进会 (WCC) 秘书长杰瑞·皮莱 (Jerry Pillay) 秘书长牧师教授杰里·皮莱 (Jerry Pillay) 博士介绍了新的 WCC 办公室结构的最新情况，该结构计划于 2027 年 1 月 1 日实施。执行委员会于 11 月在菲律宾马尼拉举行的最近一次会议批准了将 WCC 实施为三个部门而不是五个部门的方向。           图片 WCC 秘书长 Rev. Pr",
       "title_zh": "世界基督教协进会着手进行2027年的重大组织重组",
       "content": "",
       "content_zh": "",
@@ -180,7 +180,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:11.754768",
+      "fetched_at": "2026-12-17T23:24:50.024934",
       "extra": {
         "feed_type": "rss20"
       },
@@ -206,7 +206,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:11.760272",
+      "fetched_at": "2026-12-17T23:24:50.035234",
       "extra": {
         "feed_type": "rss20"
       },
@@ -263,6 +263,114 @@
         "feed_type": "rss20"
       },
       "id": "74dec961041bf281"
+    },
+    {
+      "title": "The 1700th anniversary of the Council of Nicaea in 2025 is commemorated ecumenically in Finland",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWnhDeXFFa3hnVWhNUEh3U2VOUUQwM3gwWFJQTUdpWk1KYnUyNWNUa0x2aGF2ZFdNVTFvMk9RRVBiZ0pDMjVZRU9uOXNodGgzSFhGc0RGUC01NXVFaXN1SncxZE90LVk2NS1Ea1JCNUoxZUwtb3BNOE44SmdwOHhlLWJoSVdEYjh0d0lrRTRPcWVfVTdwVmx5dUNVU284d3JCbU5kYUVBTGprWEd4a0ZYQWMtVnZyQWttWkpYYUtGMFE5SURHaTNyMA?oc=5",
+      "category": "theology",
+      "source": "合一运动（国际）",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-17",
+      "summary": "The 1700th anniversary of the Council of Nicaea in 2025 is commemorated ecumenically in Finland Evl.fi",
+      "summary_zh": "芬兰将在 2025 年举行普世纪念尼西亚会议 1700 周年 Evl.fi",
+      "title_zh": "2025年尼西亚公会议1700周年纪念活动将在芬兰举行普世庆祝",
+      "content": "",
+      "content_zh": "",
+      "author": "Evl.fi",
+      "tags": [],
+      "language": "en",
+      "country": "CH",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T23:24:49.835135",
+      "extra": {
+        "provider": "google_news",
+        "query": "ecumenical council theology",
+        "publisher": "Evl.fi"
+      },
+      "id": "93d30df81044dee0"
+    },
+    {
+      "title": "WCC presses UN Water Conference for lasting community voice",
+      "url": "https://www.oikoumene.org/news/wcc-presses-un-water-conference-for-lasting-community-voice",
+      "category": "theology",
+      "source": "World Council of Churches",
+      "source_url": "https://www.oikoumene.org/rss.xml",
+      "published": "2026-12-17",
+      "summary": "WCC presses UN Water Conference for lasting community voice   valter   Thu, 12/17/2026 - 17:16     The World Council of Churches (WCC) used the 2026 United Nations (UN) Water Conference in Abu Dhabi, from 8 to 10 December, to press for a lasting say for the communities most affected by the water crisis. Through its Ecumenical Water Network, which advocates for water as a human right and a public good, the WCC helped draft a joint declaration to that end. It also cohosted a panel and spoke in a c",
+      "summary_zh": "WCC 敦促联合国水务会议发出持久的社区声音 2026 年 12 月 17 日星期四 - 17:16 世界基督教协进会 (WCC) 利用 12 月 8 日至 10 日在阿布扎比举行的 2026 年联合国 (UN) 水务会议，敦促受水危机影响最严重的社区获得持久的发言权。 WCC 通过其普世水网络倡导将水视为一项人权和公共利益，为此帮助起草了一份联合宣言。它还联合主办了一个小组并在 c 中发言",
+      "title_zh": "世界基督教协进会敦促联合国水事会议长期听取社区的声音",
+      "content": "",
+      "content_zh": "",
+      "author": "",
+      "tags": [],
+      "language": "en",
+      "country": "CH",
+      "region": "",
+      "stance": "mainline",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T23:24:50.028308",
+      "extra": {
+        "feed_type": "rss20"
+      },
+      "id": "0d59605c612363fc"
+    },
+    {
+      "title": "Faiths’ role on statelessness amplified, as they are asked to do more",
+      "url": "https://www.oikoumene.org/news/faiths-role-on-statelessness-amplified-as-they-are-asked-to-do-more",
+      "category": "theology",
+      "source": "World Council of Churches",
+      "source_url": "https://www.oikoumene.org/rss.xml",
+      "published": "2026-12-17",
+      "summary": "Faiths’ role on statelessness amplified, as they are asked to do more    iku   Thu, 12/17/2026 - 11:06     As the UNHCR 75th anniversary of the 1951 Refugee Convention refocused attention on migrants, the invisible, but significant condition of statelessness was also coming into the spotlight.           Image             A boy lines up before class in a school in the Ajuong Thok Refugee Camp in South Sudan. Situated in northern Unity State, the camp hosts thousands of refugees from the Nuba Moun",
+      "summary_zh": "信仰在无国籍问题上的作用被放大，因为他们被要求做更多 iku 周四，2026 年 12 月 17 日 - 11:06 随着联合国难民署 1951 年《难民公约》成立 75 周年纪念活动重新将注意力集中在移民上，无形但重要的无国籍状况也成为人们关注的焦点。           在南苏丹 Ajuong Thok 难民营的一所学校里，一名男孩在上课前排队。该难民营位于联合州北部，收容了数千名来自努巴山的难民",
+      "title_zh": "随着宗教团体被要求承担更多责任，它们在无国籍问题上的作用也随之增强",
+      "content": "",
+      "content_zh": "",
+      "author": "",
+      "tags": [],
+      "language": "en",
+      "country": "CH",
+      "region": "",
+      "stance": "mainline",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T23:24:50.030347",
+      "extra": {
+        "feed_type": "rss20"
+      },
+      "id": "8be61379966d2d2c"
+    },
+    {
+      "title": "How did differences in religion and culture contribute to tensions between northern and southern Sudan?",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSU9OMGNET1J5SklYdm5EMjZDQkotaVhxLUVydjRUMjBWMFZiRVJYanJ3T0xFYUxlZGNrTEFIdV9pRWd2OTUxaDlxa2NrdjZjMGRvR09LbHk4S1owRXNLdGxIS2JwZWhaNHlMZGNIa1JWUGFjRnBVeDU4aHJqaDIyVmowd0pVRjgtUjRHc1JTbUV2MUF0cUp3X2JLZGJtcDNEVE8xV2dhTWRaUWgtTEp1V2pnWkNjdlpSNDg1LW1ISXpOZ0l2SFY0YUQzY0lqbHBr?oc=5",
+      "category": "theology",
+      "source": "神学与文化",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-17",
+      "summary": "How did differences in religion and culture contribute to tensions between northern and southern Sudan? Britannica",
+      "summary_zh": "宗教和文化差异如何导致苏丹北部和南部之间的紧张局势？大英百科全书",
+      "title_zh": "宗教和文化差异如何加剧了苏丹北部和南部之间的紧张关系？",
+      "content": "",
+      "content_zh": "",
+      "author": "Britannica",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T23:24:50.881116",
+      "extra": {
+        "provider": "google_news",
+        "query": "theology and culture Christianity",
+        "publisher": "Britannica"
+      },
+      "id": "f7ab6485d4a1d261"
     },
     {
       "title": "WCC extends condolences to churches and people of Serbia in wake of factory explosion",
@@ -676,7 +784,7 @@
       "stance": "academic",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-16T09:09:23.952713",
+      "fetched_at": "2026-12-17T23:24:50.091459",
       "extra": {
         "provider": "google_news",
         "query": "First Things Christianity",
@@ -892,7 +1000,7 @@
       "stance": "academic",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:11.616097",
+      "fetched_at": "2026-12-17T23:24:50.152322",
       "extra": {
         "provider": "google_news",
         "query": "Modern Reformation magazine",
@@ -1239,6 +1347,62 @@
         "feed_type": "rss20"
       },
       "id": "bd8f01795f049521"
+    },
+    {
+      "title": "Thomism and Protestantism. So apparently close, so really far away",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORndOQWVKTzVaLTd4ZGc2WnFZampFY1NjSVY4MExmWFI0alhIYm00bVNmM1RIRkNtU2QyR3VuaDJnbDdBbjFtY3BXbDJCZTR1VkNmdDZyZk9zRmVZY2dsb0FSOWRjc3cwRkk0elc4LVZQZzdFTy1IV3FkMldEZEJ4NUIxblFTZFdiM205Mm9TdGlhSi1jdlpfVGJTX1pBTW82Wl8yNFBhRVdwd25fcDgyZktZbw?oc=5",
+      "category": "theology",
+      "source": "福音派神学",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-07",
+      "summary": "Thomism and Protestantism. So apparently close, so really far away Evangelical Focus",
+      "summary_zh": "托马斯主义与新教。表面上如此接近，实际上却如此遥远《福音焦点》",
+      "title_zh": "托马斯主义与新教。表面上如此接近，实际上却相距甚远。",
+      "content": "",
+      "content_zh": "",
+      "author": "Evangelical Focus",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T23:24:50.718003",
+      "extra": {
+        "provider": "google_news",
+        "query": "evangelical theology",
+        "publisher": "Evangelical Focus"
+      },
+      "id": "61789f82a41f7715"
+    },
+    {
+      "title": "WCC mourns Metropolitan Georges Khodr, pioneering Orthodox theologian and ecumenist",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSVpmUmtRQ3BfYmlrRzRNTGI1OUhYRG9ITXU4M2pjSG00OElBbjZOZU1rNXdYeUM3dDdYbmJidktQREEtb3QzeGxfQk1Ua204eGxhWjRnRXRnbHFQODdWdDZEdjdJM2NiMUZreFhWakZXSmczUnE2UEVxcnNMSUJMMG8tUmpJblBJUGI5eFhvNXE4TUVKQ0hyaTU1SjkxRENWV0F4V2JCZXlFT25DRFMtU2cxSQ?oc=5",
+      "category": "theology",
+      "source": "合一运动（国际）",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-07",
+      "summary": "WCC mourns Metropolitan Georges Khodr, pioneering Orthodox theologian and ecumenist World Council of Churches",
+      "summary_zh": "世界基督教协进会悼念正教会先驱神学家兼普世主义者乔治·霍德尔大主教",
+      "title_zh": "世界基督教协进会悼念正教神学家和普世主义先驱乔治·霍德尔大主教",
+      "content": "",
+      "content_zh": "",
+      "author": "World Council of Churches",
+      "tags": [],
+      "language": "en",
+      "country": "CH",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T23:24:49.835262",
+      "extra": {
+        "provider": "google_news",
+        "query": "ecumenical council theology",
+        "publisher": "World Council of Churches"
+      },
+      "id": "93c75282c85ccb6c"
     },
     {
       "title": "My Top 10 Theology Stories of 2026",
@@ -2054,7 +2218,7 @@
       "stance": "academic",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:11.645576",
+      "fetched_at": "2026-12-17T23:24:50.276513",
       "extra": {
         "provider": "google_news",
         "query": "Journal Evangelical Theological Society",
@@ -2562,7 +2726,7 @@
       "stance": "academic",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:11.547597",
+      "fetched_at": "2026-12-17T23:24:50.091710",
       "extra": {
         "provider": "google_news",
         "query": "First Things Christianity",
@@ -2748,7 +2912,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:12.345227",
+      "fetched_at": "2026-12-17T23:24:50.881251",
       "extra": {
         "provider": "google_news",
         "query": "theology and culture Christianity",
@@ -3156,7 +3320,7 @@
       "stance": "academic",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:11.645871",
+      "fetched_at": "2026-12-17T23:24:50.276811",
       "extra": {
         "provider": "google_news",
         "query": "Journal Evangelical Theological Society",
@@ -3236,7 +3400,7 @@
       "stance": "academic",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-12T10:28:04.155699",
+      "fetched_at": "2026-12-17T23:24:50.092112",
       "extra": {
         "provider": "google_news",
         "query": "First Things Christianity",
@@ -3452,7 +3616,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-16T09:09:24.606126",
+      "fetched_at": "2026-12-17T23:24:50.881363",
       "extra": {
         "provider": "google_news",
         "query": "theology and culture Christianity",
@@ -3638,7 +3802,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:12.345696",
+      "fetched_at": "2026-12-17T23:24:50.881647",
       "extra": {
         "provider": "google_news",
         "query": "theology and culture Christianity",
@@ -3796,7 +3960,7 @@
       "stance": "academic",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:11.614583",
+      "fetched_at": "2026-12-17T23:24:50.152554",
       "extra": {
         "provider": "google_news",
         "query": "Modern Reformation magazine",
@@ -4244,7 +4408,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:12.300526",
+      "fetched_at": "2026-12-17T23:24:50.718452",
       "extra": {
         "provider": "google_news",
         "query": "evangelical theology",
@@ -4711,7 +4875,7 @@
       "stance": "academic",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:11.547453",
+      "fetched_at": "2026-12-17T23:24:50.091586",
       "extra": {
         "provider": "google_news",
         "query": "First Things Christianity",
@@ -4767,7 +4931,7 @@
       "stance": "academic",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:11.614385",
+      "fetched_at": "2026-12-17T23:24:50.152191",
       "extra": {
         "provider": "google_news",
         "query": "Modern Reformation magazine",
@@ -4822,7 +4986,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:11.417254",
+      "fetched_at": "2026-12-17T23:24:49.835823",
       "extra": {
         "provider": "google_news",
         "query": "ecumenical council theology",
@@ -4906,7 +5070,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-16T09:09:23.740033",
+      "fetched_at": "2026-12-17T23:24:49.835491",
       "extra": {
         "provider": "google_news",
         "query": "ecumenical council theology",
@@ -5055,6 +5219,34 @@
       "id": "7441cb5d71a8822b"
     },
     {
+      "title": "總會高等教育委員會成立小組 促進神學四校合作",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uVnZ4bHp5MTcyNEVLQVhfYkJ3WnltMU1MOVZYdXk1Sy1DVElpandzMjl1REt2dlJSU25uaWJtQldUSUtZNC1KUUFzSQ?oc=5",
+      "category": "theology",
+      "source": "台港澳神學與神學院",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-10-12",
+      "summary": "總會高等教育委員會成立小組 促進神學四校合作 台灣教會公報新聞網",
+      "summary_zh": "",
+      "title_zh": "",
+      "content": "",
+      "content_zh": "",
+      "author": "台灣教會公報新聞網",
+      "tags": [],
+      "language": "zh",
+      "country": "TW",
+      "region": "亚洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T23:24:46.792789",
+      "extra": {
+        "provider": "google_news",
+        "query": "神學院 神學 台灣 OR 香港 OR 華神 OR 建道",
+        "publisher": "台灣教會公報新聞網"
+      },
+      "id": "0e5417b9235196c9"
+    },
+    {
       "title": "彭盛有教授介紹新書《神學美學》：十字架重新定義了「美」",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Sb1VxeC0wRFp5VHhkZUdnZkNKUXltU3ZoclNTZy0xSWxRZ3VjN0tnR3RkMDg0VWx0c0RJbmllbFJyUEpCeWwyblJOSDd4VnVFYmM5U2VLUEhMUQ?oc=5",
       "category": "theology",
@@ -5186,7 +5378,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-03T20:28:29.515667",
+      "fetched_at": "2026-12-17T23:24:50.718921",
       "extra": {
         "provider": "google_news",
         "query": "evangelical theology",
@@ -5220,6 +5412,34 @@
         "publisher": "万维读者网"
       },
       "content_zh": ""
+    },
+    {
+      "title": "高等教育委員會赴竹聖座談 討論神學教育永續與資源整合",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlTHREV1ptWHRKdmd4YUxmUFIyM2ZPZFdXOWc0X2pOTHZQLWpPa2QyVlNscmp2aXdkQU5zZEhuMXRselJNVk5LLTRKaw?oc=5",
+      "category": "theology",
+      "source": "台港澳神學與神學院",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-09-23",
+      "summary": "高等教育委員會赴竹聖座談 討論神學教育永續與資源整合 台灣教會公報新聞網",
+      "summary_zh": "",
+      "title_zh": "",
+      "content": "",
+      "content_zh": "",
+      "author": "台灣教會公報新聞網",
+      "tags": [],
+      "language": "zh",
+      "country": "TW",
+      "region": "亚洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T23:24:46.792705",
+      "extra": {
+        "provider": "google_news",
+        "query": "神學院 神學 台灣 OR 香港 OR 華神 OR 建道",
+        "publisher": "台灣教會公報新聞網"
+      },
+      "id": "e01619e7f920c036"
     }
   ]
 }

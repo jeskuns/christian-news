@@ -2,7 +2,7 @@
   "category": "wiki",
   "label": "百科背景",
   "count": 66,
-  "updated_at": "2026-12-17T09:29:38.793748+08:00",
+  "updated_at": "2026-12-18T07:30:41.553979+08:00",
   "articles": [
     {
       "title": "Reformed Christianity",
@@ -24,7 +24,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:13.417322",
+      "fetched_at": "2026-12-17T23:24:51.823735",
       "extra": {
         "wordcount": 13115
       },
@@ -50,7 +50,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:13.973423",
+      "fetched_at": "2026-12-17T23:24:52.529479",
       "extra": {
         "wordcount": 25630
       },
@@ -76,7 +76,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:13.973445",
+      "fetched_at": "2026-12-17T23:24:52.529496",
       "extra": {
         "wordcount": 9256
       },
@@ -102,7 +102,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:14.262946",
+      "fetched_at": "2026-12-17T23:24:52.913743",
       "extra": {
         "wordcount": 27014
       },
@@ -128,7 +128,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:14.262969",
+      "fetched_at": "2026-12-17T23:24:52.913761",
       "extra": {
         "wordcount": 3170
       },
@@ -154,7 +154,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:14.452574",
+      "fetched_at": "2026-12-17T23:24:53.169252",
       "extra": {
         "wordcount": 23215
       },
@@ -180,7 +180,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:13.973460",
+      "fetched_at": "2026-12-17T23:24:52.529510",
       "extra": {
         "wordcount": 8724
       },
@@ -206,9 +206,9 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:13.417301",
+      "fetched_at": "2026-12-17T23:24:51.823718",
       "extra": {
-        "wordcount": 34047
+        "wordcount": 34009
       },
       "id": "4b20f93c0ec0a0bc"
     },
@@ -219,8 +219,8 @@
       "source": "Wikipedia (en)",
       "source_url": "https://en.wikipedia.org/w/api.php",
       "published": "2026-12-17",
-      "summary": "usually refers to evangelical Protestant churches, and therefore to a certain part of Protestantism rather than to Protestantism as a whole. The English word",
-      "summary_zh": "通常指福音派新教教会，因此指新教的某一部分，而不是整个新教。英语单词",
+      "summary": "Protestantism is a form of Christianity that originated in the Protestant Reformation. It emphasizes justification of sinners through faith alone, the",
+      "summary_zh": "新教是基督教的一种形式，起源于新教宗教改革。它强调罪人仅通过信仰称义，",
       "title_zh": "新教",
       "content": "",
       "content_zh": "",
@@ -232,9 +232,9 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:13.617355",
+      "fetched_at": "2026-12-17T23:24:52.113194",
       "extra": {
-        "wordcount": 30134
+        "wordcount": 24817
       },
       "id": "0c574737ac2fd6d6"
     },
@@ -258,7 +258,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:14.452634",
+      "fetched_at": "2026-12-17T23:24:53.169301",
       "extra": {
         "wordcount": 348
       },
@@ -284,7 +284,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:14.262989",
+      "fetched_at": "2026-12-17T23:24:52.913778",
       "extra": {
         "wordcount": 12390
       },
@@ -310,7 +310,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:14.452599",
+      "fetched_at": "2026-12-17T23:24:53.169273",
       "extra": {
         "wordcount": 8122
       },
@@ -336,7 +336,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:13.617414",
+      "fetched_at": "2026-12-17T23:24:52.113211",
       "extra": {
         "wordcount": 3117
       },
@@ -388,7 +388,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:13.417338",
+      "fetched_at": "2026-12-17T23:24:51.823748",
       "extra": {
         "wordcount": 9224
       },
@@ -414,7 +414,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:14.263016",
+      "fetched_at": "2026-12-17T23:24:52.913799",
       "extra": {
         "wordcount": 7677
       },
@@ -440,7 +440,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:13.617448",
+      "fetched_at": "2026-12-17T23:24:52.113223",
       "extra": {
         "wordcount": 31252
       },
@@ -518,7 +518,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:13.417356",
+      "fetched_at": "2026-12-17T23:24:51.823761",
       "extra": {
         "wordcount": 2466
       },
@@ -530,7 +530,7 @@
       "category": "wiki",
       "source": "Wikipedia (en)",
       "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-12-16",
+      "published": "2026-12-17",
       "summary": "A cardinal is a senior member of the clergy of the Catholic Church. As titular members of the clergy of the Diocese of Rome, they serve as advisors to",
       "summary_zh": "一位主教是天主教会神职人员的高级成员. 作为罗马教区的神职人员 他们担任顾问",
       "title_zh": "枢机主教(天主教会)",
@@ -544,11 +544,63 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-16T09:09:25.770271",
+      "fetched_at": "2026-12-17T23:24:52.529535",
       "extra": {
         "wordcount": 9939
       },
       "id": "b27b10e2a18fa6cc"
+    },
+    {
+      "title": "Evangelicalism",
+      "url": "https://en.wikipedia.org/wiki/Evangelicalism",
+      "category": "wiki",
+      "source": "Wikipedia (en)",
+      "source_url": "https://en.wikipedia.org/w/api.php",
+      "published": "2026-12-17",
+      "summary": "evangelical Christianity or evangelical Protestantism, is a worldwide, interdenominational movement within Protestant Christianity that emphasizes evangelism",
+      "summary_zh": "福音派基督教或福音派新教是新教基督教内强调传福音的世界性跨教派运动",
+      "title_zh": "福音神學",
+      "content": "",
+      "content_zh": "",
+      "author": "",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T23:24:52.113234",
+      "extra": {
+        "wordcount": 19666
+      },
+      "id": "30540a537212a3f8"
+    },
+    {
+      "title": "Biblical canon",
+      "url": "https://en.wikipedia.org/wiki/Biblical_canon",
+      "category": "wiki",
+      "source": "Wikipedia (en)",
+      "source_url": "https://en.wikipedia.org/w/api.php",
+      "published": "2026-12-17",
+      "summary": "particular Jewish or Christian religious community regards as part of the Bible. The English word canon comes from the Greek κανών kanōn, meaning 'rule'",
+      "summary_zh": "特定的犹太教或基督教宗教团体将其视为圣经的一部分。英语单词 canon 来自希腊语 κανών kanōn，意思是“规则”",
+      "title_zh": "圣经正典",
+      "content": "",
+      "content_zh": "",
+      "author": "",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T23:24:53.169322",
+      "extra": {
+        "wordcount": 12359
+      },
+      "id": "e995476b9a3f9f72"
     },
     {
       "title": "Jewish Christianity",
@@ -601,32 +653,6 @@
         "wordcount": 15231
       },
       "id": "b3180cd32748ed5b"
-    },
-    {
-      "title": "Evangelicalism",
-      "url": "https://en.wikipedia.org/wiki/Evangelicalism",
-      "category": "wiki",
-      "source": "Wikipedia (en)",
-      "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-12-15",
-      "summary": "evangelical Christianity or evangelical Protestantism, is a worldwide, interdenominational movement within Protestant Christianity that emphasizes evangelism",
-      "summary_zh": "福音派基督教或福音派新教是新教基督教内强调传福音的世界性跨教派运动",
-      "title_zh": "福音神學",
-      "content": "",
-      "content_zh": "",
-      "author": "",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-15T14:56:32.828046",
-      "extra": {
-        "wordcount": 19669
-      },
-      "id": "30540a537212a3f8"
     },
     {
       "title": "Catholic Church sexual abuse cases",
@@ -757,32 +783,6 @@
         "wordcount": 3060
       },
       "id": "8607c107ab7b48ed"
-    },
-    {
-      "title": "Biblical canon",
-      "url": "https://en.wikipedia.org/wiki/Biblical_canon",
-      "category": "wiki",
-      "source": "Wikipedia (en)",
-      "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-12-09",
-      "summary": "particular Jewish or Christian religious community regards as part of the Bible. The English word canon comes from the Greek κανών kanōn, meaning 'rule'",
-      "summary_zh": "特定的犹太教或基督教宗教团体将其视为圣经的一部分。英语单词 canon 来自希腊语 κανών kanōn，意思是“规则”",
-      "title_zh": "圣经正典",
-      "content": "",
-      "content_zh": "",
-      "author": "",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-09T04:35:58.369078",
-      "extra": {
-        "wordcount": 12359
-      },
-      "id": "e995476b9a3f9f72"
     },
     {
       "title": "天主教会主教",
