@@ -1,8 +1,8 @@
 {
   "category": "mission",
   "label": "宣教运动",
-  "count": 63,
-  "updated_at": "2026-12-16T17:15:42.897937+08:00",
+  "count": 64,
+  "updated_at": "2026-12-17T09:29:38.897990+08:00",
   "articles": [
     {
       "title": "Glenn Smith",
@@ -24,7 +24,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-16T09:09:21.392566",
+      "fetched_at": "2026-12-17T01:20:08.945701",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -80,7 +80,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-16T09:09:21.392005",
+      "fetched_at": "2026-12-17T01:20:08.945303",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -108,7 +108,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-16T09:09:21.392377",
+      "fetched_at": "2026-12-17T01:20:08.944724",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -164,7 +164,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-16T09:09:22.390650",
+      "fetched_at": "2026-12-17T01:20:09.694336",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -360,7 +360,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-16T09:09:22.281926",
+      "fetched_at": "2026-12-17T01:20:09.734306",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -612,7 +612,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-16T09:09:22.281733",
+      "fetched_at": "2026-12-17T01:20:09.734171",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -696,7 +696,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-16T09:09:21.956866",
+      "fetched_at": "2026-12-17T01:20:09.351182",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -921,7 +921,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-16T09:09:22.327531",
+      "fetched_at": "2026-12-17T01:20:09.646992",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1189,7 +1189,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-16T09:09:22.390772",
+      "fetched_at": "2026-12-17T01:20:09.699740",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1217,7 +1217,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-16T09:09:22.390878",
+      "fetched_at": "2026-12-17T01:20:09.699900",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1384,7 +1384,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-16T09:09:21.957103",
+      "fetched_at": "2026-12-17T01:20:09.351533",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -1438,13 +1438,41 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-16T09:09:22.327421",
+      "fetched_at": "2026-12-17T01:20:09.646833",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
         "publisher": "ACI Africa"
       },
       "id": "97d7d73b7f71fc28"
+    },
+    {
+      "title": "Welcome to the Middle East and North Africa",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfVW1iTXpWejRtbEdZLUhEc0J6YXhQdGhiUWpIWU13VDBEaHB5QVA0MUtYZE5nRFplRk42T2tyam9RbTVzUGQ0a0ZURXJ5NXdYZ1pSbmFxZw?oc=5",
+      "category": "mission",
+      "source": "SIM 宣教",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-10-13",
+      "summary": "Welcome to the Middle East and North Africa Serving in Mission",
+      "summary_zh": "欢迎来到中东和北非Serving in Mission",
+      "title_zh": "中东和北非",
+      "content": "",
+      "content_zh": "",
+      "author": "Serving in Mission",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-17T01:20:09.393574",
+      "extra": {
+        "provider": "google_news",
+        "query": "SIM mission Africa",
+        "publisher": "Serving in Mission"
+      },
+      "id": "05dffac4eb51cda0"
     },
     {
       "title": "Chasing zero",
@@ -1630,7 +1658,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-16T09:09:21.392163",
+      "fetched_at": "2026-12-17T01:20:08.944900",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1714,7 +1742,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-16T09:09:21.392765",
+      "fetched_at": "2026-12-17T01:20:08.945580",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
