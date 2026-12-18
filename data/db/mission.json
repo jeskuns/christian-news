@@ -2,7 +2,7 @@
   "category": "mission",
   "label": "宣教运动",
   "count": 66,
-  "updated_at": "2026-12-18T07:30:41.669873+08:00",
+  "updated_at": "2026-12-19T07:30:32.271375+08:00",
   "articles": [
     {
       "title": "Glenn Smith",
@@ -24,13 +24,41 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T23:24:47.777811",
+      "fetched_at": "2026-12-18T23:24:57.807529",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
         "publisher": "Tribute Archive"
       },
       "id": "e96e3496b8e47ed2"
+    },
+    {
+      "title": "Christianity - Missions, SE Asia, Pacific",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbFhWTmQ5VTNVYXJFUDlkQURaOGo2elJRWWxrN2E2SEVvWVJDdXFVbFVSTC1vOERQb190VVpjS21kX2hTOUZFTWdhWjlTQkdpWjBteUd0djk5ai1CZ3pVSlROZEtCMVJ4UmNEdkk5QkJ6dkxiUEFyY1ZZU002NVZfb2ZNZF9DZDNEaVRxWjh1VXBJWVE?oc=5",
+      "category": "mission",
+      "source": "非洲宣教",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-15",
+      "summary": "Christianity - Missions, SE Asia, Pacific Britannica",
+      "summary_zh": "基督教 - 宣教、东南亚、太平洋 大英百科全书",
+      "title_zh": "基督教-宣教，东南亚，太平洋",
+      "content": "",
+      "content_zh": "",
+      "author": "Britannica",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "非洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-18T23:24:58.407330",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian mission Africa",
+        "publisher": "Britannica"
+      },
+      "id": "70579d4f3f87d830"
     },
     {
       "title": "把追星文化變成福音契機！韓國「耶穌生日咖啡館」創意佈道首設香港站，平安夜開幕",
@@ -80,7 +108,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T23:24:47.778000",
+      "fetched_at": "2026-12-18T23:24:57.807368",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -108,7 +136,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T23:24:47.777443",
+      "fetched_at": "2026-12-18T23:24:57.807001",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -164,7 +192,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T23:24:48.333873",
+      "fetched_at": "2026-12-18T23:24:58.407444",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -696,7 +724,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T23:24:47.919942",
+      "fetched_at": "2026-12-18T23:24:57.947793",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -874,34 +902,6 @@
       "id": "170aaefed4d834cc"
     },
     {
-      "title": "Christianity - Missions, SE Asia, Pacific",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbFhWTmQ5VTNVYXJFUDlkQURaOGo2elJRWWxrN2E2SEVvWVJDdXFVbFVSTC1vOERQb190VVpjS21kX2hTOUZFTWdhWjlTQkdpWjBteUd0djk5ai1CZ3pVSlROZEtCMVJ4UmNEdkk5QkJ6dkxiUEFyY1ZZU002NVZfb2ZNZF9DZDNEaVRxWjh1VXBJWVE?oc=5",
-      "category": "mission",
-      "source": "非洲宣教",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-11-03",
-      "summary": "Christianity - Missions, SE Asia, Pacific Britannica",
-      "summary_zh": "基督教 - 宣教、东南亚、太平洋 大英百科全书",
-      "title_zh": "基督教-宣教，东南亚，太平洋",
-      "content": "",
-      "content_zh": "",
-      "author": "Britannica",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "非洲",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-11-05T00:47:09.730889",
-      "extra": {
-        "provider": "google_news",
-        "query": "Christian mission Africa",
-        "publisher": "Britannica"
-      },
-      "id": "70579d4f3f87d830"
-    },
-    {
       "title": "Nepal arrests foreign Christians amid crackdown on missionary activities",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMXRCZmtLVHZRd0c3V0lnNDZfeWpjVUJOanhLMVVpdXFvNHZZMTVHN0hLQnY2dVNTNUZQNzNyeHBmMExCWDlDYnVyY2ExWjUyZEk0OTEtUmxaOVJYdkJFZURFWWU5Nm5COFBER09XUWR0ZkZwMDRRWTktX19NcjF1VXlobUctQkNQdHB0eWNSMS00aGdHVzRTZWFkY0x6bmxDMVJweg?oc=5",
       "category": "mission",
@@ -921,7 +921,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T23:24:48.303906",
+      "fetched_at": "2026-12-18T23:24:58.277064",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1189,7 +1189,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T23:24:48.334001",
+      "fetched_at": "2026-12-18T23:24:58.407628",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1217,7 +1217,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T23:24:48.334108",
+      "fetched_at": "2026-12-18T23:24:58.407533",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1300,7 +1300,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T23:24:48.269854",
+      "fetched_at": "2026-12-18T23:24:58.303172",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -1412,7 +1412,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T23:24:47.920172",
+      "fetched_at": "2026-12-18T23:24:57.947986",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -1466,7 +1466,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T23:24:48.303799",
+      "fetched_at": "2026-12-18T23:24:58.276869",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1494,7 +1494,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T23:24:48.129499",
+      "fetched_at": "2026-12-18T23:24:58.139482",
       "extra": {
         "provider": "google_news",
         "query": "SIM mission Africa",
@@ -1714,7 +1714,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T23:24:47.777584",
+      "fetched_at": "2026-12-18T23:24:57.807115",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1798,7 +1798,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T23:24:47.778099",
+      "fetched_at": "2026-12-18T23:24:57.807453",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",

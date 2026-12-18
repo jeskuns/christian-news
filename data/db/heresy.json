@@ -1,9 +1,37 @@
 {
   "category": "heresy",
   "label": "异端辨析",
-  "count": 95,
-  "updated_at": "2026-12-18T07:30:41.667097+08:00",
+  "count": 96,
+  "updated_at": "2026-12-19T07:30:32.268887+08:00",
   "articles": [
+    {
+      "title": "Taming a Peculiar People: How the Mormons Became American",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE45SmVyYU5aWDIzakFpOS1ubzlBRXhPWjc4bnRUeTlPTGdVQ0M3cTBWVVJBQWYtdUJ5eHk4?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-18",
+      "summary": "Taming a Peculiar People: How the Mormons Became American Howl.link",
+      "summary_zh": "驯服一个特殊的民族：摩门教徒如何成为美国的 Howl.link",
+      "title_zh": "驯服一群与众不同的人：摩门教徒是如何成为美国人的",
+      "content": "",
+      "content_zh": "",
+      "author": "Howl.link",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-18T23:25:01.688975",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "Howl.link"
+      },
+      "id": "2248380800d4ebd5"
+    },
     {
       "title": "Gordon Monson: Nutjobs? Love and respect you, Elder Bednar, but, c’mon, choose a better word.",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTGZDOUY4VmIxX3pVZ2JuYTc0SjVMS2xMbDIyNVdFSFFYUW9mNVNMcTFFZTEwcGNyVGZaaXlicnlkTUYwQmdobWNCc1ZZb3FRYTh0U21hT1NUd2RMQzdVMDJ1ZXRlS3lOVFRCQ205RGdWT1pJR2NJbUxlOURwQmpMUEl6VQ?oc=5",
@@ -24,7 +52,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T23:24:52.083740",
+      "fetched_at": "2026-12-18T23:25:01.688495",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -164,7 +192,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T23:24:52.083987",
+      "fetched_at": "2026-12-18T23:25:01.688724",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -255,6 +283,34 @@
         "publisher": "Mormon Stories"
       },
       "id": "aadb9404198f16cc"
+    },
+    {
+      "title": "Mormon Church plans 10th Texas temple as state presence grows",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdjRyclF5S0dHWk1HWUhQOUw1bktzaEg5cEptd0ZkdzJpOTIzQjk2Ym9Pc0Z5SmZqT3k2cGhId0xLQlJEN1NuWlVJVFhTMUE2MnE4OEVpOHEtMkxhRU13bkV1ZDMxaGh2aHRmMGdhSlQycjN5ZzRESGdQdTJRY0JkNzA2VURrdWhzcEl2djdNc2ZMaHFWR2RkMUdTOVJrcjJoc080VklvbEpsS3pTTTF6RXkxeHlyQQ?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-15",
+      "summary": "Mormon Church plans 10th Texas temple as state presence grows USA Today",
+      "summary_zh": "随着州影响力的增加，摩门教计划在德克萨斯州建造第十座圣殿 《今日美国》",
+      "title_zh": "随着州影响力的增加，摩门教计划在德克萨斯州建造第十座圣殿",
+      "content": "",
+      "content_zh": "",
+      "author": "USA Today",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-18T23:25:01.688629",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "USA Today"
+      },
+      "id": "6b52ab59cf57d499"
     },
     {
       "title": "The Mormon Church property on Valentine is back in play",
@@ -474,7 +530,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-16T09:09:25.720274",
+      "fetched_at": "2026-12-18T23:25:01.689321",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -698,7 +754,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-16T09:09:25.720058",
+      "fetched_at": "2026-12-18T23:25:01.689156",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -2631,36 +2687,6 @@
         "publisher": "EL PAÍS English"
       },
       "id": "ef9fa3f230f396e7"
-    },
-    {
-      "title": "The Church, Idaho, and Abortion",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIc3RDUFhOU0doWmFJeTNZU2JabThZdGxYTjlCRk5RT0xOd3c2ejZYUktfXzNucEJDcnBUdVRzdUszR3kwblNVS2FmNTZodURzQUpHRl9acUlEVExEcnZwZ2lDNksteVlwV05ZQzlPQi02WmJSWk8zVg?oc=5",
-      "category": "heresy",
-      "source": "摩门教 LDS",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-09-18",
-      "summary": "The Church, Idaho, and Abortion By Common Consent",
-      "summary_zh": "教会、爱达荷州和共同同意堕胎",
-      "title_zh": "教会、爱达荷州和堕胎",
-      "content": "",
-      "content_zh": "",
-      "author": "By Common Consent",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [
-        "堕胎"
-      ],
-      "priority": 2,
-      "fetched_at": "2026-12-02T15:59:34.029198",
-      "extra": {
-        "provider": "google_news",
-        "query": "Mormon LDS church",
-        "publisher": "By Common Consent"
-      },
-      "id": "5390d6eecd70d965"
     }
   ]
 }
