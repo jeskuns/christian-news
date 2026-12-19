@@ -2,7 +2,7 @@
   "category": "heresy",
   "label": "异端辨析",
   "count": 96,
-  "updated_at": "2026-12-19T07:30:32.268887+08:00",
+  "updated_at": "2026-12-20T06:54:22.506063+08:00",
   "articles": [
     {
       "title": "Taming a Peculiar People: How the Mormons Became American",
@@ -52,7 +52,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-18T23:25:01.688495",
+      "fetched_at": "2026-12-19T22:50:34.244521",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -108,7 +108,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T23:24:52.083875",
+      "fetched_at": "2026-12-19T22:50:34.244711",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -192,7 +192,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-18T23:25:01.688724",
+      "fetched_at": "2026-12-19T22:50:34.244877",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -276,7 +276,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T23:24:52.084091",
+      "fetched_at": "2026-12-19T22:50:34.245351",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -530,7 +530,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-18T23:25:01.689321",
+      "fetched_at": "2026-12-19T22:50:34.245998",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -754,7 +754,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-18T23:25:01.689156",
+      "fetched_at": "2026-12-19T22:50:34.245696",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
