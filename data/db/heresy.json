@@ -2,8 +2,36 @@
   "category": "heresy",
   "label": "异端辨析",
   "count": 96,
-  "updated_at": "2026-12-20T06:54:22.506063+08:00",
+  "updated_at": "2026-12-21T07:13:33.442901+08:00",
   "articles": [
+    {
+      "title": "Original Danish Book of Mormon republished for anniversary",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMURBeTg3bFV1N3QyMHBQOGNpVlAycWtSdDh5UW9HUVRxY3RsT3lOZHZYcHVycXdlcFRVYzUzaGIwdmZpYllqN2xiaVRURXc0T2o1M1JMbkk4amxxcWdaRnoxSlo2WTZhc3JGVFRlbGtUX1FkNzkxMkdTVUJDbFN1eW00clY2bUdtNzc1ZzFUUkY5a2NhOTctNnAyNl91MGZXZVNwNjhwWUxHNFVCSDlnVjFYZlgySzJZcHZmMzRQSTNGUjlzb0tCQkVubUVLSER3eEktZy1uZw?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-20",
+      "summary": "Original Danish Book of Mormon republished for anniversary Church News",
+      "summary_zh": "为纪念周年而重新出版的丹麦语《摩尔门经》原版《教会新闻》",
+      "title_zh": "丹麦语版《摩尔门经》原著为纪念周年而重新出版",
+      "content": "",
+      "content_zh": "",
+      "author": "Church News",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-20T23:09:27.876343",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "Church News"
+      },
+      "id": "17bb967e11b98169"
+    },
     {
       "title": "Taming a Peculiar People: How the Mormons Became American",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE45SmVyYU5aWDIzakFpOS1ubzlBRXhPWjc4bnRUeTlPTGdVQ0M3cTBWVVJBQWYtdUJ5eHk4?oc=5",
@@ -33,6 +61,34 @@
       "id": "2248380800d4ebd5"
     },
     {
+      "title": "The LDS Church Lawsuit Against Mormon Stories: Timeline, Court Filings & FAQ",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BUjdkRTFHeTgydTFnUU1vRHZDUlRaTU9lWC1zcUFnMlViTjIyQkxuRldlSWZrMV9ub21YenphRllHUE9CdTN6Yk50ZEdod3lrYU1xWUZsTnRyRWx6WGc?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-18",
+      "summary": "The LDS Church Lawsuit Against Mormon Stories: Timeline, Court Filings & FAQ Mormon Stories",
+      "summary_zh": "耶稣基督后期圣徒教会起诉“摩门故事”：时间线、法院诉讼文件和常见问题解答“摩门故事”",
+      "title_zh": "耶稣基督后期圣徒教会起诉《摩门故事》：时间线、法院诉讼文件和常见问题解答",
+      "content": "",
+      "content_zh": "",
+      "author": "Mormon Stories",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-20T23:09:27.875796",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "Mormon Stories"
+      },
+      "id": "bba1e2e3fca01a74"
+    },
+    {
       "title": "Gordon Monson: Nutjobs? Love and respect you, Elder Bednar, but, c’mon, choose a better word.",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTGZDOUY4VmIxX3pVZ2JuYTc0SjVMS2xMbDIyNVdFSFFYUW9mNVNMcTFFZTEwcGNyVGZaaXlicnlkTUYwQmdobWNCc1ZZb3FRYTh0U21hT1NUd2RMQzdVMDJ1ZXRlS3lOVFRCQ205RGdWT1pJR2NJbUxlOURwQmpMUEl6VQ?oc=5",
       "category": "heresy",
@@ -52,7 +108,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:34.244521",
+      "fetched_at": "2026-12-20T23:09:27.876497",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -192,7 +248,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:34.244877",
+      "fetched_at": "2026-12-20T23:09:27.876600",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -754,7 +810,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:34.245696",
+      "fetched_at": "2026-12-20T23:09:27.876979",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -2625,68 +2681,13 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:13.722229",
+      "fetched_at": "2026-12-20T23:09:27.877157",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
         "publisher": "Religion Unplugged"
       },
       "id": "3a005eeccf27d5b2"
-    },
-    {
-      "title": "韩国朴振英回应邪教质疑：教会里有新天地出身，不代表教会就是新天地",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14OGU4dXdsNkh1WHktb2NFczlTQU1OQ0pwbUJxZkJwdkY1ekpNbjZ5dDJQaEk3VzBqQzdaTldVSFpYS3E5QXlaNWc0RmJBZFJNdlI0VDVn?oc=5",
-      "category": "heresy",
-      "source": "统一教",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-09-20",
-      "summary": "韩国朴振英回应邪教质疑：教会里有新天地出身，不代表教会就是新天地 腾讯新闻",
-      "summary_zh": "",
-      "title_zh": "",
-      "content": "",
-      "author": "腾讯新闻",
-      "tags": [],
-      "language": "zh",
-      "country": "CN",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-10-29T06:14:00.430173",
-      "extra": {
-        "provider": "google_news",
-        "query": "统一教 异端 韩国",
-        "publisher": "腾讯新闻"
-      },
-      "content_zh": ""
-    },
-    {
-      "title": "The Mormon church is expanding its real-estate empire across the United States: ‘They’re opportunists in a very calculated way’",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTTR0YlZseElQcnVmRGFQd0gyZm5jM3BtVnRMNzlfdV80XzRscDR2SnVaLTB5cmlnUXkwRTQ2TUg1XzY5MUlCSzAtblBnblpQUmJaR2FOWG1vSnEwMHRTUDdJUk0telUzaGRRbl9ZampNZUZLNU9jWGQtckk5RFhZeVJyaEk0VGxQYUxLWFpxV1h3aGY1Z3pnX2lLckpRZ2tuTXZkN1RoYmlpRXhnYThDWnk5ckRIWEU4UV93UEtZZWNaU2NMYUl0VjluNFJkcDUyVVJHMWdPVkdJTDNxQThNR2FIM2xWXy10RXFIc1dfZS04SWFCRTBxU0VMQlRGbFnSAZMCQVVfeXFMTVh2SEE1UkMzdmhUSG0yUDhad3pNQUVnQ0ZyUUxBemVISWFsVEd6WWdPcFJaMG4yeXJpb3lpRXhkaXM2eHZGRGIxajF2dWZnbmR1OEpIajZ3aFcyd3FnV093LU5wSjVpczQzR1loMjVYNnNnZkxsTUthd2F5WG9DTVNDVndaNUlfM1diUGZjaVdscjBoU0NnYjZqQldQeHNza1RJc0Q3a3hXQk90eWRrbDhJYXRvQk83bk5rdmZ3QWhGcWNYT2dlYkZjTkNVTUt4eU5QWEE1VzlEZ3h2ZVg0MDk4QXpHOTU1ODh2RmpNYlpkS085Yk51YWlTSmZWNmpRZEVadENvaFljdVlQbTdUM21Tc2M?oc=5",
-      "category": "heresy",
-      "source": "摩门教 LDS",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-09-20",
-      "summary": "The Mormon church is expanding its real-estate empire across the United States: ‘They’re opportunists in a very calculated way’ EL PAÍS English",
-      "summary_zh": "摩门教正在全美扩张其房地产帝国：“他们是精心策划的机会主义者” EL PAÍS",
-      "title_zh": "摩门教会正在美国各地扩张其房地产帝国： “他们是非常有计划的机会主义者”",
-      "content": "",
-      "content_zh": "",
-      "author": "EL PAÍS English",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-11-14T00:44:21.783090",
-      "extra": {
-        "provider": "google_news",
-        "query": "Mormon LDS church",
-        "publisher": "EL PAÍS English"
-      },
-      "id": "ef9fa3f230f396e7"
     }
   ]
 }

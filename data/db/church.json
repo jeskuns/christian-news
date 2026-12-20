@@ -1,36 +1,64 @@
 {
   "category": "church",
   "label": "教会与机构",
-  "count": 1152,
-  "updated_at": "2026-12-20T06:54:22.477582+08:00",
+  "count": 1164,
+  "updated_at": "2026-12-21T07:13:33.420529+08:00",
   "articles": [
     {
-      "title": "Indiana SBC pastor resigns for engaging in ‘marital unfaithfulness’",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSFJRUnUtM0hSS3NiYnN4UEx6cERUbFgyRVJKcUhlZURoclNsUnlOUGJMX1hqNk9EZVFGRmpDYUlkNVVhSnhMWTNTQ0ZsT1lOV3B3OURMeXQxaVg5VFFJYlNLUHdzcV9lUHZFYVFzMUhnZ1RVMDRhemxWVXJtcVBtMWVJUVhFVjA0cUNIckhsdEYxT00?oc=5",
+      "title": "‘More than excellent’: Cookie walk features 60 different types of cookies",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQm0wRkhfTlFxMGVsNFJLbU1INnh1NG04WDJCWDU2ajhlaW1vY21fREYxNXlodTVGaVZDbDB3VG1HeTlnS1AwenpGVlNsZ3hnX2dRSW1scW1xV3NJMDFCMVNfUXBsbU4waVFveHowUkVTam5PeTI5UFpWR1JwNVhRMU5vY1J1aGd3NlJSekFRcWlXNVhIalhKaUNjVEhTaXdYRms5bktXb1ljZzZKTWc?oc=5",
       "category": "church",
-      "source": "美南浸信会 SBC",
+      "source": "卫理公会",
       "source_url": "https://news.google.com/rss/search",
-      "published": "2026-12-19",
-      "summary": "Indiana SBC pastor resigns for engaging in ‘marital unfaithfulness’ The Roys Report",
-      "summary_zh": "印第安纳州美南浸信会牧师因“婚内不忠”辞职《罗伊斯报告》",
-      "title_zh": "印第安纳州美南浸信会牧师因“婚内不忠”而辞职",
+      "published": "2026-12-20",
+      "summary": "‘More than excellent’: Cookie walk features 60 different types of cookies Delco Times",
+      "summary_zh": "“远超卓越”：饼干漫步活动展出60种不同类型的饼干《德尔科时报》",
+      "title_zh": "“超出优秀”：饼干漫步活动有60种不同类型的饼干",
       "content": "",
       "content_zh": "",
-      "author": "The Roys Report",
+      "author": "Delco Times",
       "tags": [],
       "language": "en",
       "country": "US",
       "region": "",
-      "stance": "evangelical",
+      "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.205593",
+      "fetched_at": "2026-12-20T23:09:25.234002",
       "extra": {
         "provider": "google_news",
-        "query": "Southern Baptist Convention SBC",
-        "publisher": "The Roys Report"
+        "query": "Methodist church news",
+        "publisher": "Delco Times"
       },
-      "id": "8d46a8b895812523"
+      "id": "bf15087d0fd06770"
+    },
+    {
+      "title": "Brodhead UMC launches free Community Spaghetti Luncheon",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdG5YRlhRdWRmRTRZcnZxXzM5d0ZlT2JISFVfUHZlT3gyay1GYnJmSV9fMVRhaWc2Q01Nd3FwLVNBX0dCRWJUNGJtOThZNWp2MVdxNVFHcVZBZUdaWlZhdnhiRFdudmo4Z0Q3OG5XYlJiSnRzWFBYMlV1Q1k4VWgxR2I0aEhhN3ZJZ3RLWXdMNndINXV6dHEzYg?oc=5",
+      "category": "church",
+      "source": "卫理公会",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-20",
+      "summary": "Brodhead UMC launches free Community Spaghetti Luncheon The Monroe Times",
+      "summary_zh": "Brodhead UMC推出免费社区意大利面午餐会《门罗时报》",
+      "title_zh": "Brodhead 联合卫理公会教堂推出免费社区意大利面午餐",
+      "content": "",
+      "content_zh": "",
+      "author": "The Monroe Times",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "mainline",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-20T23:09:25.234370",
+      "extra": {
+        "provider": "google_news",
+        "query": "Methodist church news",
+        "publisher": "The Monroe Times"
+      },
+      "id": "4fe9606391586995"
     },
     {
       "title": "Nativity Scene Tonight at May Methodist Church",
@@ -52,7 +80,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.249492",
+      "fetched_at": "2026-12-20T23:09:25.233797",
       "extra": {
         "provider": "google_news",
         "query": "Methodist church news",
@@ -136,7 +164,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.250024",
+      "fetched_at": "2026-12-20T23:09:25.233556",
       "extra": {
         "provider": "google_news",
         "query": "Methodist church news",
@@ -164,7 +192,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.250179",
+      "fetched_at": "2026-12-20T23:09:25.234475",
       "extra": {
         "provider": "google_news",
         "query": "Methodist church news",
@@ -201,6 +229,90 @@
       "id": "f8228eac6337daf7"
     },
     {
+      "title": "When did Peter Akinola retire as primate of the Church of Nigeria?",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcUhkWmJtZTcwSEdZTFlZMGdLSHg5bWVta3lIRFlONGU4VDlDM3NtLWtqYmN1bE0zSVNzRU5kbGJrc0FHR1d3VFMycjJEcHZqMFBkX0VHMnp4MkRYYnFVU3RRem5kUzhOYWZYaEk2MG9ETlBOUFNKX2YxeGVOd2NxckNGd0RZd3dtcG1QMTcxXzZwamlkOVB0clJna29xa3VtdXBTVQ?oc=5",
+      "category": "church",
+      "source": "圣公会 ACNA",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-19",
+      "summary": "When did Peter Akinola retire as primate of the Church of Nigeria? Britannica",
+      "summary_zh": "彼得·阿基诺拉（Peter Akinola）于何时卸任尼日利亚圣公会的首席主教？大英百科全书",
+      "title_zh": "彼得·阿基诺拉于何时卸任尼日利亚圣公会的首席主教？",
+      "content": "",
+      "content_zh": "",
+      "author": "Britannica",
+      "tags": [],
+      "language": "en",
+      "country": "GB",
+      "region": "",
+      "stance": "mainline",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-20T23:09:25.006197",
+      "extra": {
+        "provider": "google_news",
+        "query": "Anglican Communion ACNA",
+        "publisher": "Britannica"
+      },
+      "id": "64dbdf15752d00b7"
+    },
+    {
+      "title": "Mission Yearbook",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9oamlNdU40MlN3V2htLVJPX19JSVhKdXlZQ1dud3pWMlRfTTBRelZaRmRsenA1ZzhkbEp0UHNLTjFmdw?oc=5",
+      "category": "church",
+      "source": "长老会",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-19",
+      "summary": "Mission Yearbook Presbyterian Church (U.S.A.)",
+      "summary_zh": "长老会宣教年鉴（美国）",
+      "title_zh": "任务年鉴",
+      "content": "",
+      "content_zh": "",
+      "author": "Presbyterian Church (U.S.A.)",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-20T23:09:25.297722",
+      "extra": {
+        "provider": "google_news",
+        "query": "Presbyterian church mission",
+        "publisher": "Presbyterian Church (U.S.A.)"
+      },
+      "id": "ec88156e66f56d54"
+    },
+    {
+      "title": "125th Anniversary of Orthodox Christianity in Chicago",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqbE5YOW9xR1hHdVl6OW1NMC1SeWtiaEE5VHVUT1lXNkpvM0tnWTdFdHNtdy1jdnNzdGFZczA2WUVVMmZVWWRBNHVLX2JrWWdHSXlmTkZ5LUd5bUdfTUxUNXJRdHNQMVNPWXdpVElnTHhtdkNIbVlrUUhNNXU?oc=5",
+      "category": "church",
+      "source": "东正教",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-19",
+      "summary": "125th Anniversary of Orthodox Christianity in Chicago Српска Православна Црква",
+      "summary_zh": "芝加哥东正教125周年纪念Српска Православна Црква",
+      "title_zh": "芝加哥东正教125周年纪念",
+      "content": "",
+      "content_zh": "",
+      "author": "Српска Православна Црква",
+      "tags": [],
+      "language": "en",
+      "country": "GR",
+      "region": "欧洲",
+      "stance": "orthodox",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-20T23:09:25.512504",
+      "extra": {
+        "provider": "google_news",
+        "query": "Orthodox Christianity church",
+        "publisher": "Српска Православна Црква"
+      },
+      "id": "df3a645480edf8a6"
+    },
+    {
       "title": "Send Relief ministry centers spread Gospel, Christmas cheer this season",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRHRObTdWNmNqSzhjNHhYaWY1RVljSnNwdlFyRDIwYUhVa2ZLMjA2anV4U2E5OWdaUS0yTW94SXNRQlN2OGwzclpTRmkyYTN4WkE1QlFlTTF6dnZxZE9uQk1fWFVlaW5GS1NoZzVQWkltSlJUcFdSM19MMElpRzBYQkJBOHlIVFM5VUpFVzdPRDRaSlpqbjF5X2hDUmc4eFNEYjFQTWNnVWtzYm9iX2lIdVdFY0IzVTljWEFNUEllTQ?oc=5",
       "category": "church",
@@ -220,7 +332,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.218140",
+      "fetched_at": "2026-12-20T23:09:24.084102",
       "extra": {
         "provider": "google_news",
         "query": "Baptist Press",
@@ -248,7 +360,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.218311",
+      "fetched_at": "2026-12-20T23:09:24.084220",
       "extra": {
         "provider": "google_news",
         "query": "Baptist Press",
@@ -276,7 +388,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.219744",
+      "fetched_at": "2026-12-20T23:09:24.085127",
       "extra": {
         "provider": "google_news",
         "query": "Baptist Press",
@@ -332,7 +444,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-18T23:24:59.098092",
+      "fetched_at": "2026-12-20T23:09:24.785903",
       "extra": {
         "provider": "google_news",
         "query": "Southern Baptist Convention SBC",
@@ -388,7 +500,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.987710",
+      "fetched_at": "2026-12-20T23:09:24.884325",
       "extra": {
         "provider": "google_news",
         "query": "Lutheran World Federation",
@@ -472,7 +584,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-18T23:24:59.323585",
+      "fetched_at": "2026-12-20T23:09:25.233893",
       "extra": {
         "provider": "google_news",
         "query": "Methodist church news",
@@ -584,7 +696,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.812701",
+      "fetched_at": "2026-12-20T23:09:24.707089",
       "extra": {
         "provider": "google_news",
         "query": "Baptist News Global",
@@ -612,7 +724,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.812865",
+      "fetched_at": "2026-12-20T23:09:24.707383",
       "extra": {
         "provider": "google_news",
         "query": "Baptist News Global",
@@ -677,6 +789,90 @@
       "id": "5d222510520a5dc5"
     },
     {
+      "title": "No political party or leader deserves absolute power",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONnl1VWNCMkxWOGRoSVJXc3Q1eVpoUkR6ZG5zUlBSd1R6ZHZKZ1lSb0p1QjdybHB6bC00TTBaWUlDY2N0dVhWamJjUkdMYU5zU19KcmhobXJGLWhlUDd4TXZTNUNITnlwYjdVSTdQMWpoMHo5SjZCTzVIbmhqUVd1X3RfTk5XUnNyMUNDWHln?oc=5",
+      "category": "church",
+      "source": "Baptist News Global",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-18",
+      "summary": "No political party or leader deserves absolute power Baptist News Global",
+      "summary_zh": "没有哪个政党或领导人值得拥有绝对权力《浸信会新闻全球版》",
+      "title_zh": "任何政党或领导人都无权享有绝对的权力",
+      "content": "",
+      "content_zh": "",
+      "author": "Baptist News Global",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-20T23:09:24.707193",
+      "extra": {
+        "provider": "google_news",
+        "query": "Baptist News Global",
+        "publisher": "Baptist News Global"
+      },
+      "id": "d133caa2826e17e8"
+    },
+    {
+      "title": "The edges of the field",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtbjJ2Y1BRamU4Q0tvY0gyNG5RNDhkU1JMNVpBb3Y3T2VyRGNpcWpqdDNza0JJRlh2akZBbFJSeENFVUxRcHY2VnVNN3RDWWI3Y1FCSzJjeGxVVUp2MUh0RmQ2Rjc2dw?oc=5",
+      "category": "church",
+      "source": "Baptist News Global",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-18",
+      "summary": "The edges of the field Baptist News Global",
+      "summary_zh": "田野的边缘《浸信会新闻全球版》",
+      "title_zh": "田间的边缘",
+      "content": "",
+      "content_zh": "",
+      "author": "Baptist News Global",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-20T23:09:24.707289",
+      "extra": {
+        "provider": "google_news",
+        "query": "Baptist News Global",
+        "publisher": "Baptist News Global"
+      },
+      "id": "6e268bc13cf9751f"
+    },
+    {
+      "title": "Indiana SBC pastor resigns for engaging in ‘marital unfaithfulness’",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSFJRUnUtM0hSS3NiYnN4UEx6cERUbFgyRVJKcUhlZURoclNsUnlOUGJMX1hqNk9EZVFGRmpDYUlkNVVhSnhMWTNTQ0ZsT1lOV3B3OURMeXQxaVg5VFFJYlNLUHdzcV9lUHZFYVFzMUhnZ1RVMDRhemxWVXJtcVBtMWVJUVhFVjA0cUNIckhsdEYxT00?oc=5",
+      "category": "church",
+      "source": "美南浸信会 SBC",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-17",
+      "summary": "Indiana SBC pastor resigns for engaging in ‘marital unfaithfulness’ The Roys Report",
+      "summary_zh": "印第安纳州美南浸信会牧师因“婚内不忠”辞职《罗伊斯报告》",
+      "title_zh": "印第安纳州美南浸信会牧师因“婚内不忠”而辞职",
+      "content": "",
+      "content_zh": "",
+      "author": "The Roys Report",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-20T23:09:24.786501",
+      "extra": {
+        "provider": "google_news",
+        "query": "Southern Baptist Convention SBC",
+        "publisher": "The Roys Report"
+      },
+      "id": "8d46a8b895812523"
+    },
+    {
       "title": "Highland Park Methodist wants Texas Business Court to take church property case",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbnZkWXBHbWZOUlU0c2F6RWw1UTh0TXA1Z0h2aHQtbkhabVNlX0FnNWExT1R0QkV2Umpvd1Z5dG1aemx2RGZxWU9fbGtKOEZ4cFdQa0xZZGNFbUpyS05DeG1yRDFLWl84clVXR0t2am9CSnJObFp6dk5TbEVZQWU2bzlDNjhpT2xVc1diSk9XNjNwdmlKQUE?oc=5",
       "category": "church",
@@ -696,7 +892,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.250670",
+      "fetched_at": "2026-12-20T23:09:25.233691",
       "extra": {
         "provider": "google_news",
         "query": "Methodist church news",
@@ -752,7 +948,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.218645",
+      "fetched_at": "2026-12-20T23:09:24.084409",
       "extra": {
         "provider": "google_news",
         "query": "Baptist Press",
@@ -780,7 +976,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.218795",
+      "fetched_at": "2026-12-20T23:09:24.084517",
       "extra": {
         "provider": "google_news",
         "query": "Baptist Press",
@@ -838,7 +1034,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.902736",
+      "fetched_at": "2026-12-20T23:09:24.896145",
       "extra": {
         "provider": "google_news",
         "query": "Baptist World Alliance",
@@ -894,7 +1090,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.204725",
+      "fetched_at": "2026-12-20T23:09:24.785566",
       "extra": {
         "provider": "google_news",
         "query": "Southern Baptist Convention SBC",
@@ -950,7 +1146,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.205071",
+      "fetched_at": "2026-12-20T23:09:24.785804",
       "extra": {
         "provider": "google_news",
         "query": "Southern Baptist Convention SBC",
@@ -1034,7 +1230,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-18T23:24:59.324080",
+      "fetched_at": "2026-12-20T23:09:25.234282",
       "extra": {
         "provider": "google_news",
         "query": "Methodist church news",
@@ -1062,7 +1258,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.250965",
+      "fetched_at": "2026-12-20T23:09:25.234187",
       "extra": {
         "provider": "google_news",
         "query": "Methodist church news",
@@ -1260,7 +1456,7 @@
         "跨性别"
       ],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.812512",
+      "fetched_at": "2026-12-20T23:09:24.706951",
       "extra": {
         "provider": "google_news",
         "query": "Baptist News Global",
@@ -1353,6 +1549,34 @@
       "id": "61ceb66615921205"
     },
     {
+      "title": "Waterbury priest joins faith leaders in prayer after Milwaukee mosque attack",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSGRSeEt6dTlkUzd1VlhCLXV6bWN3Rkx3MUIwVjByNzZCT2E3SFZCTTJfNC1tWGVUUVh5QTB6V1VORi1xMHo1UmozMWJoS2RLZDFOTm9BZVpXclNPa1lCTEVnOTBYdmZQVEp2ZEI0dnlVdDhERzlUeFRfNXZqQk9Ra3BrZ29TUXdCNUlPS1A4TV9KSi1HdElocjl5Y1hRZ0VyNTNaQjBla0Rydw?oc=5",
+      "category": "church",
+      "source": "东正教",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-17",
+      "summary": "Waterbury priest joins faith leaders in prayer after Milwaukee mosque attack The Orthodox Observer",
+      "summary_zh": "沃特伯里神父在密尔沃基清真寺袭击事件后与宗教领袖一起祈祷《东正教观察家报》",
+      "title_zh": "沃特伯里牧师在密尔沃基清真寺袭击事件后与宗教领袖一起祈祷",
+      "content": "",
+      "content_zh": "",
+      "author": "The Orthodox Observer",
+      "tags": [],
+      "language": "en",
+      "country": "GR",
+      "region": "欧洲",
+      "stance": "orthodox",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-20T23:09:25.512749",
+      "extra": {
+        "provider": "google_news",
+        "query": "Orthodox Christianity church",
+        "publisher": "The Orthodox Observer"
+      },
+      "id": "cf6f0578e934af18"
+    },
+    {
       "title": "Think Jake Lang is an outlier? Not so fast",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4STZQbUNNTkx1YjVDU0J0X1A1c1lfakUtWTM3WHBkQi0zTVFmRFFqUlVCejhIWmV3UjZ6clNFeGo1cVh6eTRwZ1h1YThzajJBRUtFVllQRkY2ZF9YTXVZRUJxOTAwcGd5YkFZQVgxZm5kX1pLdm5ZajMwVnk5WEU?oc=5",
       "category": "church",
@@ -1372,7 +1596,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.813332",
+      "fetched_at": "2026-12-20T23:09:24.707585",
       "extra": {
         "provider": "google_news",
         "query": "Baptist News Global",
@@ -1456,7 +1680,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.219085",
+      "fetched_at": "2026-12-20T23:09:24.084605",
       "extra": {
         "provider": "google_news",
         "query": "Baptist Press",
@@ -1484,7 +1708,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:09.786895",
+      "fetched_at": "2026-12-20T23:09:24.084705",
       "extra": {
         "provider": "google_news",
         "query": "Baptist Press",
@@ -1512,7 +1736,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.217803",
+      "fetched_at": "2026-12-20T23:09:24.083973",
       "extra": {
         "provider": "google_news",
         "query": "Baptist Press",
@@ -1568,7 +1792,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T23:24:48.730565",
+      "fetched_at": "2026-12-20T23:09:24.085220",
       "extra": {
         "provider": "google_news",
         "query": "Baptist Press",
@@ -1596,7 +1820,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.219580",
+      "fetched_at": "2026-12-20T23:09:24.084798",
       "extra": {
         "provider": "google_news",
         "query": "Baptist Press",
@@ -1652,7 +1876,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.813509",
+      "fetched_at": "2026-12-20T23:09:24.707678",
       "extra": {
         "provider": "google_news",
         "query": "Baptist News Global",
@@ -1680,7 +1904,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.813181",
+      "fetched_at": "2026-12-20T23:09:24.707492",
       "extra": {
         "provider": "google_news",
         "query": "Baptist News Global",
@@ -1820,7 +2044,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.988862",
+      "fetched_at": "2026-12-20T23:09:24.884881",
       "extra": {
         "provider": "google_news",
         "query": "Lutheran World Federation",
@@ -2072,7 +2296,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.308772",
+      "fetched_at": "2026-12-20T23:09:25.006067",
       "extra": {
         "provider": "google_news",
         "query": "Anglican Communion ACNA",
@@ -2100,7 +2324,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.309105",
+      "fetched_at": "2026-12-20T23:09:25.006396",
       "extra": {
         "provider": "google_news",
         "query": "Anglican Communion ACNA",
@@ -2184,7 +2408,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.250820",
+      "fetched_at": "2026-12-20T23:09:25.234096",
       "extra": {
         "provider": "google_news",
         "query": "Methodist church news",
@@ -2240,7 +2464,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.204906",
+      "fetched_at": "2026-12-20T23:09:24.785699",
       "extra": {
         "provider": "google_news",
         "query": "Southern Baptist Convention SBC",
@@ -2324,7 +2548,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.813992",
+      "fetched_at": "2026-12-20T23:09:24.707862",
       "extra": {
         "provider": "google_news",
         "query": "Baptist News Global",
@@ -2632,7 +2856,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.205406",
+      "fetched_at": "2026-12-20T23:09:24.786189",
       "extra": {
         "provider": "google_news",
         "query": "Southern Baptist Convention SBC",
@@ -2716,7 +2940,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.813677",
+      "fetched_at": "2026-12-20T23:09:24.707774",
       "extra": {
         "provider": "google_news",
         "query": "Baptist News Global",
@@ -2947,6 +3171,34 @@
         "publisher": "Lifeway Newsroom"
       },
       "id": "7fc3a4c2c7a9781d"
+    },
+    {
+      "title": "Presbyterian Church of Ghana's New England District climaxes 12th session with historic band inauguration",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRDNmVDRkcWVMdndoM05mSktrZWwzdGRoejZxVEMyUHNXaXRNZUloYlo1SmxoVWVYb2RRdmVxeTd4ZFpaZF9sTnZnb095WUFvTElDNVVvUVdWM3RfTVJoUjZiN0dZWm1IbXZzSk5WZnFjaEdqc0FCYTRwQUo1OGpVTHlQTFJRUkROMU1scFBTV2xuSk9Fb0k1SkZfb9IBmgFBVV95cUxPaWNndjVyT0tzNzBHUlN1Nm53ZWNVd3pBblFqWm9PMVR5UkNKZ0dFYWFQcW1uN204VEpUeHRZOVZYVG9UTmljNUNLN1FCUXRyc2tGUVFXQUF1UTNOR1pvU1pFaEtlQVM0NnhxVkhrLV9lQmd2cEpJQWszSkZ6RDZpREE2R3I2WVFrV0hmSjV1V1ZjM1JfTlk1R0l3?oc=5",
+      "category": "church",
+      "source": "长老会",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-15",
+      "summary": "Presbyterian Church of Ghana's New England District climaxes 12th session with historic band inauguration Modern Ghana",
+      "summary_zh": "加纳长老会新英格兰区第12届会议圆满落幕，迎来历史性乐队成立仪式 Modern Ghana",
+      "title_zh": "加纳长老会新英格兰区第 12 届会议以历史性的乐队成立仪式圆满落幕",
+      "content": "",
+      "content_zh": "",
+      "author": "Modern Ghana",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-20T23:09:25.298187",
+      "extra": {
+        "provider": "google_news",
+        "query": "Presbyterian church mission",
+        "publisher": "Modern Ghana"
+      },
+      "id": "1787b4872429e09c"
     },
     {
       "title": "Huckabee blames falling support for Israel on social media ‘sewer’",
@@ -3192,7 +3444,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.219901",
+      "fetched_at": "2026-12-20T23:09:24.085331",
       "extra": {
         "provider": "google_news",
         "query": "Baptist Press",
@@ -3360,7 +3612,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.988280",
+      "fetched_at": "2026-12-20T23:09:24.884793",
       "extra": {
         "provider": "google_news",
         "query": "Lutheran World Federation",
@@ -3388,7 +3640,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.308945",
+      "fetched_at": "2026-12-20T23:09:25.006300",
       "extra": {
         "provider": "google_news",
         "query": "Anglican Communion ACNA",
@@ -3619,6 +3871,34 @@
         "publisher": "Missouri Synod"
       },
       "id": "fc864aafd4416963"
+    },
+    {
+      "title": "Orthodox Christian worshippers pray in Church of the Holy Sepulcher during Palm Sunday mass in Jerusalem.",
+      "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxOSkpfMXFDdGhqRlhLbjZ5WU10aGNCUndic2lVMVBtbWxDa0ZKVjNMVkZxY2ZSdHF1UUdFNGgtRUlQZHZlbGU0M29JTDZ4OVJBN2lHYzdKeXc3N0FWSWpUMldhM2ZyRE5NLXlteGJyNW5jelRBbF8xbGFfeDczY2VteGNnZDUxMDZYbGpoeTBOZHFjVnpOWTNmbm04LTJMTFBaVDlfb1pVRTZ6MW5OeW1CTzBENlVXYTNtaXpKdlNfT3RFS2VFc2ZtcV90dU54a1JhTi0zSkdNTGdfUEdzR3lySXR4ajl5eUYtWnVwTmVqMjRnbldYcV9ncVRIcFVZT1FzV2p6ekp0bzJwNlp2LUpReldoWXVmcGd2Q24yTEd6Y2pFTWdGZjBtbXhWRlB2SVBTbFY3a1Z4Y3NXVFNFTm4ycUItNHo1Z0ZNeTY2OUhTU0ZXSUpQXzBPS295cTIxQVJVc1VtQk9GdXNpdF85WDgxcURobzNuZHRJN29pdGJ4R2hsZUd5TG1B?oc=5",
+      "category": "church",
+      "source": "东正教",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-14",
+      "summary": "Orthodox Christian worshippers pray in Church of the Holy Sepulcher during Palm Sunday mass in Jerusalem. Reuters Connect",
+      "summary_zh": "东正教基督徒信众在耶路撒冷圣墓教堂的棕枝主日弥撒中祈祷。路透社Connect",
+      "title_zh": "东正教基督徒信众在耶路撒冷圣墓教堂的棕枝主日弥撒中祈祷。",
+      "content": "",
+      "content_zh": "",
+      "author": "Reuters Connect",
+      "tags": [],
+      "language": "en",
+      "country": "GR",
+      "region": "欧洲",
+      "stance": "orthodox",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-20T23:09:25.513038",
+      "extra": {
+        "provider": "google_news",
+        "query": "Orthodox Christianity church",
+        "publisher": "Reuters Connect"
+      },
+      "id": "0e25283454a26d0e"
     },
     {
       "title": "Coshocton churches plan Christmas Eve candlelight service",
@@ -4144,7 +4424,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.219245",
+      "fetched_at": "2026-12-20T23:09:24.084891",
       "extra": {
         "provider": "google_news",
         "query": "Baptist Press",
@@ -4284,7 +4564,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.219392",
+      "fetched_at": "2026-12-20T23:09:24.084981",
       "extra": {
         "provider": "google_news",
         "query": "Baptist Press",
@@ -4396,7 +4676,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.473133",
+      "fetched_at": "2026-12-20T23:09:25.297969",
       "extra": {
         "provider": "google_news",
         "query": "Presbyterian church mission",
@@ -5572,7 +5852,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.473980",
+      "fetched_at": "2026-12-20T23:09:25.298282",
       "extra": {
         "provider": "google_news",
         "query": "Presbyterian church mission",
@@ -5628,7 +5908,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.550234",
+      "fetched_at": "2026-12-20T23:09:24.630488",
       "extra": {
         "provider": "google_news",
         "query": "Middle East church Christians",
@@ -5656,7 +5936,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.309929",
+      "fetched_at": "2026-12-20T23:09:25.006777",
       "extra": {
         "provider": "google_news",
         "query": "Anglican Communion ACNA",
@@ -6496,7 +6776,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.309590",
+      "fetched_at": "2026-12-20T23:09:25.006599",
       "extra": {
         "provider": "google_news",
         "query": "Anglican Communion ACNA",
@@ -7308,7 +7588,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T01:20:09.787921",
+      "fetched_at": "2026-12-20T23:09:24.085421",
       "extra": {
         "provider": "google_news",
         "query": "Baptist Press",
@@ -7700,7 +7980,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.988456",
+      "fetched_at": "2026-12-20T23:09:24.884701",
       "extra": {
         "provider": "google_news",
         "query": "Lutheran World Federation",
@@ -8148,7 +8428,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.336802",
+      "fetched_at": "2026-12-20T23:09:24.235505",
       "extra": {
         "provider": "google_news",
         "query": "church growth planting",
@@ -8904,7 +9184,7 @@
       "stance": "orthodox",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.684509",
+      "fetched_at": "2026-12-20T23:09:25.512643",
       "extra": {
         "provider": "google_news",
         "query": "Orthodox Christianity church",
@@ -10080,7 +10360,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.309257",
+      "fetched_at": "2026-12-20T23:09:25.006505",
       "extra": {
         "provider": "google_news",
         "query": "Anglican Communion ACNA",
@@ -10388,7 +10668,7 @@
       "stance": "orthodox",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.685132",
+      "fetched_at": "2026-12-20T23:09:25.513132",
       "extra": {
         "provider": "google_news",
         "query": "Orthodox Christianity church",
@@ -10416,7 +10696,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.337124",
+      "fetched_at": "2026-12-20T23:09:24.235925",
       "extra": {
         "provider": "google_news",
         "query": "church growth planting",
@@ -11060,7 +11340,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.310077",
+      "fetched_at": "2026-12-20T23:09:25.006870",
       "extra": {
         "provider": "google_news",
         "query": "Anglican Communion ACNA",
@@ -11116,7 +11396,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T23:24:49.343591",
+      "fetched_at": "2026-12-20T23:09:25.006959",
       "extra": {
         "provider": "google_news",
         "query": "Anglican Communion ACNA",
@@ -11407,6 +11687,34 @@
       "id": "9bb07d78d30eef03"
     },
     {
+      "title": "‘Where does the Lord need us?’ California Latter-day Saints grow their faith and gather Israel",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWEpDUngyZW1jWmluWXJsU3ZNWHRRSmMwdFFhZDkyS3dOOGZPSW1iLUZsOEZVTWFEeEhNLXA3OVI5QVdxODZ5bHdBcnB6LU91NEpJQW5QRTJfRG9lQjdDejBCM296YUpGVXNXT3Y0NWY4aEVyWGlabDktN2poYm5mdVI3OEc5VXViNmFGRFItMkFLdDNtSWMzRjR6Zi1zYkJHVjN1NFRUOHkyWVZo?oc=5",
+      "category": "church",
+      "source": "教会增长（国际）",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-02",
+      "summary": "‘Where does the Lord need us?’ California Latter-day Saints grow their faith and gather Israel Church News",
+      "summary_zh": "“主在哪里需要我们？” 加利福尼亚州的后期圣徒增长信心并聚集以色列《教会新闻》",
+      "title_zh": "“主在哪里需要我们？” 加利福尼亚的后期圣徒增长信心，聚集以色列民",
+      "content": "",
+      "content_zh": "",
+      "author": "Church News",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-20T23:09:24.236032",
+      "extra": {
+        "provider": "google_news",
+        "query": "church growth planting",
+        "publisher": "Church News"
+      },
+      "id": "e9ad8fd783bd33d0"
+    },
+    {
       "title": "Israeli settlers set fire to church in Palestinian Christian village",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVHBpeERpY3FnbDY2RDFySVdtMld5UXVRT3FUcWxGU2VhNzFlQnYtcW5YM3JLcVN6V2NXWjNINEN6MGVMc3NLZFFEVUZfeXpocmM0MmtfdUo3b3V4SllUYzBJb1psVTlsejBfamRpZXRDTEo0Z2x0TTBLeExEaWFCRWhyTm9qZjVBUnJyQWcyVjdoVFdUbTQ1TmlZQno5MG9rTmNoMjRzYVdHNGE1WGZZNkV6dkIzV3pPWXZORTN2NEZfak5L0gHKAUFVX3lxTE1mdTRsNWR5ekdWVjhyalhHRk1XMGQ2alpxTWtNSEIxR0F4X2pBVWFoSjRnbkxhcjRzT0YtY2tZUzVBTUw5YUtGaFVWZWJaNTZXcmNjQjFjYk5rNVhXakVfWWhwTzVlaUZwbXp3QVVrbG5ybWR5cjN5ZVM0b2RiZFhLc0ozcFlBVTZpQnBvSDAtYjNVWlNjdnJQRURLQzNEY2YxOU83MldvT2xBZTFwNThLQS1tZ2VSYUMyc0pvaUd1cENmNFAxUW5Uc1E?oc=5",
       "category": "church",
@@ -11622,7 +11930,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T23:24:48.948513",
+      "fetched_at": "2026-12-20T23:09:24.631163",
       "extra": {
         "provider": "google_news",
         "query": "Middle East church Christians",
@@ -11650,7 +11958,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.551630",
+      "fetched_at": "2026-12-20T23:09:24.631250",
       "extra": {
         "provider": "google_news",
         "query": "Middle East church Christians",
@@ -11902,7 +12210,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.549874",
+      "fetched_at": "2026-12-20T23:09:24.630225",
       "extra": {
         "provider": "google_news",
         "query": "Middle East church Christians",
@@ -12042,7 +12350,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T23:24:49.231480",
+      "fetched_at": "2026-12-20T23:09:24.785999",
       "extra": {
         "provider": "google_news",
         "query": "Southern Baptist Convention SBC",
@@ -12294,7 +12602,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.551107",
+      "fetched_at": "2026-12-20T23:09:24.630880",
       "extra": {
         "provider": "google_news",
         "query": "Middle East church Christians",
@@ -12434,7 +12742,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.551274",
+      "fetched_at": "2026-12-20T23:09:24.630977",
       "extra": {
         "provider": "google_news",
         "query": "Middle East church Christians",
@@ -12462,7 +12770,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.550067",
+      "fetched_at": "2026-12-20T23:09:24.630366",
       "extra": {
         "provider": "google_news",
         "query": "Middle East church Christians",
@@ -12546,7 +12854,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.336967",
+      "fetched_at": "2026-12-20T23:09:24.235738",
       "extra": {
         "provider": "google_news",
         "query": "church growth planting",
@@ -12574,7 +12882,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.550406",
+      "fetched_at": "2026-12-20T23:09:24.630594",
       "extra": {
         "provider": "google_news",
         "query": "Middle East church Christians",
@@ -13442,7 +13750,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.989042",
+      "fetched_at": "2026-12-20T23:09:24.884970",
       "extra": {
         "provider": "google_news",
         "query": "Lutheran World Federation",
@@ -13750,7 +14058,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.472963",
+      "fetched_at": "2026-12-20T23:09:25.297861",
       "extra": {
         "provider": "google_news",
         "query": "Presbyterian church mission",
@@ -14366,7 +14674,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.473295",
+      "fetched_at": "2026-12-20T23:09:25.298082",
       "extra": {
         "provider": "google_news",
         "query": "Presbyterian church mission",
@@ -14597,6 +14905,34 @@
         "publisher": "Biblical Recorder"
       },
       "id": "3f1b9dfc39dd121a"
+    },
+    {
+      "title": "Co-Moderators announce their appointments to the commission reviewing the restructuring of World Mission",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMFEwNnpJNTQ5dmJmQzhpQjU5aHdZZklaTExDZVpONHZIVHRINENNdXgyXzNoY3JsY3VidWVtOWFoM3ViSUVkUEpjWmh4MEN3cWl5T0lweTVnUUhscmRrQzJPZkRHamNBYVN2R002UVQyUHFLT3dYQ2x5OXdTaFFYZi1zU09aTEE1Ykg1blc4TkNHSVIwVjJyYlRwbURMa21XOWVvRnkzU293bGlaVHo2NkNXVHgwSDVvdEhCRVFTaG5yLVY1VTNZZEptZ2dNejVVQ2F5Sg?oc=5",
+      "category": "church",
+      "source": "长老会",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-11-25",
+      "summary": "Co-Moderators announce their appointments to the commission reviewing the restructuring of World Mission The Presbyterian Outlook",
+      "summary_zh": "联合主席宣布其在负责审查世界宣教重组工作的委员会中的任命《长老会展望》（The Presbyterian Outlook）",
+      "title_zh": "共同主持人宣布其在世界宣教重组审查委员会的任命",
+      "content": "",
+      "content_zh": "",
+      "author": "The Presbyterian Outlook",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-20T23:09:25.298668",
+      "extra": {
+        "provider": "google_news",
+        "query": "Presbyterian church mission",
+        "publisher": "The Presbyterian Outlook"
+      },
+      "id": "cc0d384a2f233638"
     },
     {
       "title": "A trillion-dollar reinstatement with low morals?",
@@ -16050,7 +16386,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.336625",
+      "fetched_at": "2026-12-20T23:09:24.235632",
       "extra": {
         "provider": "google_news",
         "query": "church growth planting",
@@ -16890,7 +17226,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.474280",
+      "fetched_at": "2026-12-20T23:09:25.298481",
       "extra": {
         "provider": "google_news",
         "query": "Presbyterian church mission",
@@ -17030,7 +17366,7 @@
       "stance": "orthodox",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.684831",
+      "fetched_at": "2026-12-20T23:09:25.512943",
       "extra": {
         "provider": "google_news",
         "query": "Orthodox Christianity church",
@@ -17310,7 +17646,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.124732",
+      "fetched_at": "2026-12-20T23:09:24.934025",
       "extra": {
         "provider": "google_news",
         "query": "Anglican Journal church",
@@ -19776,7 +20112,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.124049",
+      "fetched_at": "2026-12-20T23:09:24.933578",
       "extra": {
         "provider": "google_news",
         "query": "Anglican Journal church",
@@ -20784,7 +21120,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.338681",
+      "fetched_at": "2026-12-20T23:09:24.236401",
       "extra": {
         "provider": "google_news",
         "query": "church growth planting",
@@ -21120,7 +21456,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.989347",
+      "fetched_at": "2026-12-20T23:09:24.885141",
       "extra": {
         "provider": "google_news",
         "query": "Lutheran World Federation",
@@ -22746,7 +23082,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.337428",
+      "fetched_at": "2026-12-20T23:09:24.236127",
       "extra": {
         "provider": "google_news",
         "query": "church growth planting",
@@ -22832,7 +23168,7 @@
         "灵恩现象"
       ],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.621714",
+      "fetched_at": "2026-12-20T23:09:25.383282",
       "extra": {
         "provider": "google_news",
         "query": "Charisma News charismatic",
@@ -23560,7 +23896,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.550787",
+      "fetched_at": "2026-12-20T23:09:24.630788",
       "extra": {
         "provider": "google_news",
         "query": "Middle East church Christians",
@@ -24596,7 +24932,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.338438",
+      "fetched_at": "2026-12-20T23:09:24.236312",
       "extra": {
         "provider": "google_news",
         "query": "church growth planting",
@@ -24624,7 +24960,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.337277",
+      "fetched_at": "2026-12-20T23:09:24.235833",
       "extra": {
         "provider": "google_news",
         "query": "church growth planting",
@@ -25912,7 +26248,7 @@
       "stance": "orthodox",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.684981",
+      "fetched_at": "2026-12-20T23:09:25.512849",
       "extra": {
         "provider": "google_news",
         "query": "Orthodox Christianity church",
@@ -26446,7 +26782,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.338894",
+      "fetched_at": "2026-12-20T23:09:24.236499",
       "extra": {
         "provider": "google_news",
         "query": "church growth planting",
@@ -26502,7 +26838,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.904223",
+      "fetched_at": "2026-12-20T23:09:24.897681",
       "extra": {
         "provider": "google_news",
         "query": "Baptist World Alliance",
@@ -27872,7 +28208,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-18T23:24:59.569562",
+      "fetched_at": "2026-12-20T23:09:25.298374",
       "extra": {
         "provider": "google_news",
         "query": "Presbyterian church mission",
@@ -29990,7 +30326,7 @@
       "stance": "orthodox",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.685449",
+      "fetched_at": "2026-12-20T23:09:25.513233",
       "extra": {
         "provider": "google_news",
         "query": "Orthodox Christianity church",
@@ -30321,7 +30657,7 @@
       "stance": "orthodox",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.685768",
+      "fetched_at": "2026-12-20T23:09:25.513413",
       "extra": {
         "provider": "google_news",
         "query": "Orthodox Christianity church",
@@ -30405,7 +30741,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.337606",
+      "fetched_at": "2026-12-20T23:09:24.236215",
       "extra": {
         "provider": "google_news",
         "query": "church growth planting",
@@ -30460,7 +30796,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.473448",
+      "fetched_at": "2026-12-20T23:09:25.298574",
       "extra": {
         "provider": "google_news",
         "query": "Presbyterian church mission",
@@ -30740,7 +31076,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.124388",
+      "fetched_at": "2026-12-20T23:09:24.933712",
       "extra": {
         "provider": "google_news",
         "query": "Anglican Journal church",
@@ -31182,7 +31518,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.124224",
+      "fetched_at": "2026-12-20T23:09:24.933818",
       "extra": {
         "provider": "google_news",
         "query": "Anglican Journal church",
@@ -31210,7 +31546,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-18T23:24:59.129180",
+      "fetched_at": "2026-12-20T23:09:24.885227",
       "extra": {
         "provider": "google_news",
         "query": "Lutheran World Federation",
@@ -31320,7 +31656,7 @@
       "stance": "orthodox",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.685619",
+      "fetched_at": "2026-12-20T23:09:25.513324",
       "extra": {
         "provider": "google_news",
         "query": "Orthodox Christianity church",
@@ -31515,7 +31851,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.124884",
+      "fetched_at": "2026-12-20T23:09:24.934121",
       "extra": {
         "provider": "google_news",
         "query": "Anglican Journal church",
@@ -31627,7 +31963,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.988117",
+      "fetched_at": "2026-12-20T23:09:24.884601",
       "extra": {
         "provider": "google_news",
         "query": "Lutheran World Federation",
@@ -31655,7 +31991,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.989196",
+      "fetched_at": "2026-12-20T23:09:24.885055",
       "extra": {
         "provider": "google_news",
         "query": "Lutheran World Federation",
@@ -31877,7 +32213,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.054933",
+      "fetched_at": "2026-12-20T23:09:24.824647",
       "extra": {
         "provider": "google_news",
         "query": "LCMS Lutheran church",
@@ -31961,7 +32297,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:31.054022",
+      "fetched_at": "2026-12-20T23:09:24.824088",
       "extra": {
         "provider": "google_news",
         "query": "LCMS Lutheran church",
@@ -32157,7 +32493,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-19T22:50:30.339106",
+      "fetched_at": "2026-12-20T23:09:24.236596",
       "extra": {
         "provider": "google_news",
         "query": "church growth planting",
