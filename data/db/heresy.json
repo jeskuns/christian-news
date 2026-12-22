@@ -1,9 +1,37 @@
 {
   "category": "heresy",
   "label": "异端辨析",
-  "count": 96,
-  "updated_at": "2026-12-21T07:13:33.442901+08:00",
+  "count": 95,
+  "updated_at": "2026-12-22T10:05:44.691675+08:00",
   "articles": [
+    {
+      "title": "Original Danish Book of Mormon republished for anniversary",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1PTFB1dXU4amszUXpadXBtandwcXFDbVNOSFprZW02ZU85UHpIR2ZyRHR5TG5Kdk0tTG1rM1ZUVk5lckp2VERMWEdId2VQVGRESlBKdTJBbVZTZzVldXplVXNnNzBYU25RbDk5cWRGMFV1dUtUNGZZd3RBYkZSTFFhQ1BwdWJPdWlNUmJuOUY0V1ZsdGNWNXoyejZvcEZJZ3BHSVVsNXBSZzVzOTRpNzV3?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-21",
+      "summary": "Original Danish Book of Mormon republished for anniversary Deseret News",
+      "summary_zh": "丹麦《摩尔门经》原版重印周年庆 沙漠新闻",
+      "title_zh": "丹麦语版《摩尔门经》原著为纪念周年而重新出版",
+      "content": "",
+      "content_zh": "",
+      "author": "Deseret News",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-22T02:00:37.900860",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "Deseret News"
+      },
+      "id": "5a372603a2978581"
+    },
     {
       "title": "Original Danish Book of Mormon republished for anniversary",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMURBeTg3bFV1N3QyMHBQOGNpVlAycWtSdDh5UW9HUVRxY3RsT3lOZHZYcHVycXdlcFRVYzUzaGIwdmZpYllqN2xiaVRURXc0T2o1M1JMbkk4amxxcWdaRnoxSlo2WTZhc3JGVFRlbGtUX1FkNzkxMkdTVUJDbFN1eW00clY2bUdtNzc1ZzFUUkY5a2NhOTctNnAyNl91MGZXZVNwNjhwWUxHNFVCSDlnVjFYZlgySzJZcHZmMzRQSTNGUjlzb0tCQkVubUVLSER3eEktZy1uZw?oc=5",
@@ -24,13 +52,41 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:09:27.876343",
+      "fetched_at": "2026-12-22T02:00:37.900703",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
         "publisher": "Church News"
       },
       "id": "17bb967e11b98169"
+    },
+    {
+      "title": "Voices: The LDS Church owes Utahns accountability, not another rebrand",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWDVpQkRaRDlodlFqYUFUYmtDWk01amlqZDdDeUpQR1p1elRjbUxKWGIwbTh2UzROLUI4ZERVdy1PZDNDUG0zV1dDa3VldjR1aHNwWTJRanNucjE0aU1mUmlCWlZ4NlZjbHFkUkpmcV9NdlpmYTVDN2s2eDVKejJNV01iU0h1V3liSnJZ?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-20",
+      "summary": "Voices: The LDS Church owes Utahns accountability, not another rebrand The Salt Lake Tribune",
+      "summary_zh": "声音：摩门教徒教会应该对犹他州负责，而不是再次重塑 盐湖论坛报",
+      "title_zh": "声音：耶稣基督后期圣徒教会欠犹他州人民一个交代，而不是另一次品牌重塑",
+      "content": "",
+      "content_zh": "",
+      "author": "The Salt Lake Tribune",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-22T02:00:37.900338",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "The Salt Lake Tribune"
+      },
+      "id": "0764ad3cee0865af"
     },
     {
       "title": "Taming a Peculiar People: How the Mormons Became American",
@@ -80,7 +136,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:09:27.875796",
+      "fetched_at": "2026-12-22T02:00:37.900536",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -108,7 +164,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:09:27.876497",
+      "fetched_at": "2026-12-22T02:00:37.901688",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -248,7 +304,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:09:27.876600",
+      "fetched_at": "2026-12-22T02:00:37.901353",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -601,12 +657,12 @@
       "source": "耶和华见证人",
       "source_url": "https://news.google.com/rss/search",
       "published": "2026-12-05",
-      "summary": "Jehovah's Witness Cult Leader Shuts Down Our Conversation! - YouTube Howl.Link",
-      "summary_zh": "耶和华见证人邪教领袖终止了我们的谈话！ - YouTube Howl.Link",
+      "summary": "Jehovah's Witness Cult Leader Shuts Down Our Conversation! - YouTube Howl.link",
+      "summary_zh": "耶和华见证人邪教领袖终止了我们的谈话！ - YouTube Howl.link",
       "title_zh": "耶和华见证会邪教领袖终止了我们的谈话！ - YouTube",
       "content": "",
       "content_zh": "",
-      "author": "Howl.Link",
+      "author": "Howl.link",
       "tags": [],
       "language": "en",
       "country": "US",
@@ -614,11 +670,11 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-13T08:25:32.375103",
+      "fetched_at": "2026-12-22T02:00:37.566113",
       "extra": {
         "provider": "google_news",
         "query": "Jehovah's Witnesses cult Christianity",
-        "publisher": "Howl.Link"
+        "publisher": "Howl.link"
       },
       "id": "5a6c35811a59d8bc"
     },
@@ -1125,6 +1181,34 @@
         "publisher": "Britannica"
       },
       "id": "7c6c93301d26a246"
+    },
+    {
+      "title": "343 年腓立比波利斯会议——尼西亚正统教义与阿里乌教派异端[2]",
+      "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxPbVJBaHNuaE42X0R0b0NJY1ozdVRIVWNndWRMTktydlNGS1RBRGRjVVVVWlVLcjdjUm5aSXg2cWxUMHZQRFBCVDBiSGRKaUc5U1BObWVCdTVLd05ZU0tKVjRRQXhJcnpsYjdMMDdrNEl3Tk5mSl9ENHVhNlExTVZoSC1ac3BZcFc5RW1pOHpyemR5X00td1dwY3R2WE5IY3JqekFaRGVxUjlJQmtVYVZvanhERHktVzNBem5qTzdXTWxCUUJ5RVVjR0E4TmNfcWtyMlQ4cXdUYzJla2FNTmMwSmpJVDh0azNLODZiaFdRZXJmNTFYRjRGS0x4NXZpSDFIOVBWc2JlNEI1M1lEeDNLU21NaTFYRFhTcGVUWTJaNXkzWTlKWDh1TzlwNGgxSGNkTEJ0bGZsMHVEM3FDOU9kbUV6ZEprT0ZoQmtXRnkwVGtfREZlUTdOa3poSEZvTjN2M3ppVHJSdmd2SUZnZ0pybzdrMGVvbjRfbEd5ZGZKMzRUV2N6TjZrWnh5REkyVC1NalhnU1Q3azVwOXpnQkRWa3BMay0?oc=5",
+      "category": "heresy",
+      "source": "异端辨析（中文）",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-11-23",
+      "summary": "343 年腓立比波利斯会议——尼西亚正统教义与阿里乌教派异端[2] The European Times",
+      "summary_zh": "",
+      "title_zh": "",
+      "content": "",
+      "content_zh": "",
+      "author": "The European Times",
+      "tags": [],
+      "language": "zh",
+      "country": "CN",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-22T02:00:37.506414",
+      "extra": {
+        "provider": "google_news",
+        "query": "基督教 异端",
+        "publisher": "The European Times"
+      },
+      "id": "053def9303adc76a"
     },
     {
       "title": "Arizona child abuse victims challenge church's protections under religious confession",
@@ -2576,118 +2660,6 @@
         "publisher": "The Salt Lake Tribune"
       },
       "id": "534f8bcffbfddfef"
-    },
-    {
-      "title": "Fewer Americans raised Mormon are staying in the faith, study finds",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVHR4TFlORmdXT2hGZHliQTZvRm9yaVhRdTh0N0hUN0VUYkduNFJWbHEyTWhXSDdRbTB2VTI1Yk15Uk50Uk14RWVYZ3N3dnpjTXJCRUxDb0dSS2JEbzZacHBZb1RiWDZJME90dXhkellZeTNyOUV6T2ZtMTkyc3dOeElLaEYwZE1LZ0dGZUlHTHE0THpxTnVpNXFjbEFWVkZYUVdkSmMzSGgwa05vSHRXeQ?oc=5",
-      "category": "heresy",
-      "source": "摩门教 LDS",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-09-22",
-      "summary": "Fewer Americans raised Mormon are staying in the faith, study finds The Washington Post",
-      "summary_zh": "研究发现，在摩门教长大的美国人中，坚持信仰的人越来越少",
-      "title_zh": "研究发现，在摩门教长大的美国人中，坚持信仰的人越来越少",
-      "content": "",
-      "content_zh": "",
-      "author": "The Washington Post",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-02T15:59:34.029112",
-      "extra": {
-        "provider": "google_news",
-        "query": "Mormon LDS church",
-        "publisher": "The Washington Post"
-      },
-      "id": "2e0dfd068c84d731"
-    },
-    {
-      "title": "Tradition and Change Among Latter-day Saints in the U.S.",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU2NxbTJ3QXBZWFI5UGxTeFlFTjFmeVVZZEF6dFZFSGlUX3BqUlBKa2tlcG5VdGhuNVRCSmxoM2dZOFhLQ0VhSVRKeFA2THVFWGdPWkVLT2FyWUdGeEM1eW44Uk51c3Q5SVBPeVhibUJ2Y0FJTHVyQ0J4ODBfQ0NjblJidUM2dTZPeXVSYUd0NWUyN2J6NzFXOTctQllROXVaV3lwX2pB?oc=5",
-      "category": "heresy",
-      "source": "摩门教 LDS",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-09-22",
-      "summary": "Tradition and Change Among Latter-day Saints in the U.S. Pew Research Center",
-      "summary_zh": "美国皮尤研究中心后期圣徒的传统与变化",
-      "title_zh": "美国后期圣徒的传统和变化",
-      "content": "",
-      "content_zh": "",
-      "author": "Pew Research Center",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-02T15:59:34.028626",
-      "extra": {
-        "provider": "google_news",
-        "query": "Mormon LDS church",
-        "publisher": "Pew Research Center"
-      },
-      "id": "76028826457f34a8"
-    },
-    {
-      "title": "Lifelong Latter-day Saints are more religious than both former members and converts",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYlpzQjJ1VThfdHVYRnBLTWVxbUdLc29WOFRTcjVIVHUxRmxEOUFab0pNSnA4QlBiQ0JMZkFfZUdvck1neE50d0FGa0dueV9uMUdsOXdtN0tvUnMzMU1Idy11NEEtdGNsRWlpSUw3UGZBRlhrZXRwdXg3YlJ4blpnb0VSTVRCbnB3WDhiOGJ4Ym9ha2FTdEF0MThucmlnODFFbUdQajVwOFZaVnNKa2xXdkUyTjZpcEVDbFVzUHdVRTcwU2tZY3d4VFhaejc?oc=5",
-      "category": "heresy",
-      "source": "摩门教 LDS",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-09-22",
-      "summary": "Lifelong Latter-day Saints are more religious than both former members and converts Pew Research Center",
-      "summary_zh": "终生是后期圣徒的人比曾经是成员的人和归信者都更虔诚皮尤研究中心",
-      "title_zh": "终生是后期圣徒的人比曾经是成员的人和归信者都更虔诚。",
-      "content": "",
-      "content_zh": "",
-      "author": "Pew Research Center",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-11-30T01:51:18.290109",
-      "extra": {
-        "provider": "google_news",
-        "query": "Mormon LDS church",
-        "publisher": "Pew Research Center"
-      },
-      "id": "db4ea5081749625c"
-    },
-    {
-      "title": "Mormons Becoming A Bit More Liberal, Less Religious",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUy1DQWEwTElQcVhqM282dXp0SXpJSk8zNkxqc21mQlMxaGk3NFVsN1hkWmNuckVvU3hPaTl5RUZLSW1ROUJuTDJQaHZWZmdsLXNlOXpkWlNsUF9WeXJZX3dYWEtkTkJtZGhxR2pFZC1wR0JDdEdxTy05QlVtek9WN2prb1FiVGM?oc=5",
-      "category": "heresy",
-      "source": "摩门教 LDS",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-09-22",
-      "summary": "Mormons Becoming A Bit More Liberal, Less Religious Religion Unplugged",
-      "summary_zh": "摩门教徒变得更加自由，宗教信仰更少",
-      "title_zh": "摩门教徒变得更加开明，宗教色彩有所减弱",
-      "content": "",
-      "content_zh": "",
-      "author": "Religion Unplugged",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-20T23:09:27.877157",
-      "extra": {
-        "provider": "google_news",
-        "query": "Mormon LDS church",
-        "publisher": "Religion Unplugged"
-      },
-      "id": "3a005eeccf27d5b2"
     }
   ]
 }

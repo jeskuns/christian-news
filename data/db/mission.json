@@ -1,8 +1,8 @@
 {
   "category": "mission",
   "label": "宣教运动",
-  "count": 66,
-  "updated_at": "2026-12-21T07:13:33.445816+08:00",
+  "count": 65,
+  "updated_at": "2026-12-22T10:05:44.694891+08:00",
   "articles": [
     {
       "title": "Glenn Smith",
@@ -24,7 +24,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:09:23.374393",
+      "fetched_at": "2026-12-22T02:00:33.080300",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -108,7 +108,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:09:23.374203",
+      "fetched_at": "2026-12-22T02:00:33.079599",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -136,7 +136,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:09:23.373649",
+      "fetched_at": "2026-12-22T02:00:33.078711",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -192,7 +192,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:09:24.049208",
+      "fetched_at": "2026-12-22T02:00:33.852589",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -500,10 +500,10 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-10T08:46:25.895292",
+      "fetched_at": "2026-12-22T02:00:33.623418",
       "extra": {
         "provider": "google_news",
-        "query": "Youth With A Mission",
+        "query": "Youth With A Mission YWAM",
         "publisher": "Salt&Light"
       },
       "id": "43b487745dd2a70b"
@@ -724,7 +724,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:09:23.609257",
+      "fetched_at": "2026-12-22T02:00:33.294132",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -921,7 +921,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:09:23.942323",
+      "fetched_at": "2026-12-22T02:00:33.789704",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1189,7 +1189,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:09:24.049311",
+      "fetched_at": "2026-12-22T02:00:33.852989",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1217,7 +1217,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:09:24.049407",
+      "fetched_at": "2026-12-22T02:00:33.853157",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1356,7 +1356,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:09:23.905368",
+      "fetched_at": "2026-12-22T02:00:33.734886",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -1412,7 +1412,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:09:23.609502",
+      "fetched_at": "2026-12-22T02:00:33.294492",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -1466,7 +1466,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:09:23.942148",
+      "fetched_at": "2026-12-22T02:00:33.789421",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1494,7 +1494,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:09:23.842748",
+      "fetched_at": "2026-12-22T02:00:33.568081",
       "extra": {
         "provider": "google_news",
         "query": "SIM mission Africa",
@@ -1550,7 +1550,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:09:24.049605",
+      "fetched_at": "2026-12-22T02:00:33.853330",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1578,7 +1578,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:09:23.558091",
+      "fetched_at": "2026-12-22T02:00:33.243426",
       "extra": {
         "provider": "google_news",
         "query": "Frontiers Islamic world mission",
@@ -1714,7 +1714,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:09:23.373792",
+      "fetched_at": "2026-12-22T02:00:33.078930",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1798,7 +1798,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:09:23.374109",
+      "fetched_at": "2026-12-22T02:00:33.079783",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1833,34 +1833,6 @@
         "publisher": "World Council of Churches"
       },
       "id": "9072052288f1f860"
-    },
-    {
-      "title": "中華差傳25週年感恩禮拜 從華民到萬民開展家門口宣教",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BV3EzbFZ3bHBYbnpfc0pKVzlBcnVqc0RLMXg3ZHp0Yjh6SVhuSVQxanhGcGVvWXRXWFdfQ2t6cTVRcTdiTFBIbjh1VHJYbzJpY21ObTRQTWJNRnhuYjYwN1lzR2hQSmFxMlE?oc=5",
-      "category": "mission",
-      "source": "亞州華人宣教禾場",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-09-21",
-      "summary": "中華差傳25週年感恩禮拜 從華民到萬民開展家門口宣教 基督教論壇報",
-      "summary_zh": "",
-      "title_zh": "",
-      "content": "",
-      "content_zh": "",
-      "author": "基督教論壇報",
-      "tags": [],
-      "language": "zh",
-      "country": "TW",
-      "region": "亚洲",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-11-03T04:21:24.255931",
-      "extra": {
-        "provider": "google_news",
-        "query": "華人 宣教士 日本 OR 韓國 OR 蒙古 差派",
-        "publisher": "基督教論壇報"
-      },
-      "id": "42342fa7cac68dcd"
     }
   ]
 }
