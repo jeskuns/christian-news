@@ -1,8 +1,8 @@
 {
   "category": "mission",
   "label": "宣教运动",
-  "count": 65,
-  "updated_at": "2026-12-22T10:05:44.694891+08:00",
+  "count": 63,
+  "updated_at": "2026-12-23T08:20:20.816478+08:00",
   "articles": [
     {
       "title": "Glenn Smith",
@@ -24,7 +24,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T02:00:33.080300",
+      "fetched_at": "2026-12-23T00:14:55.154896",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -108,7 +108,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T02:00:33.079599",
+      "fetched_at": "2026-12-23T00:14:55.154638",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -136,7 +136,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T02:00:33.078711",
+      "fetched_at": "2026-12-23T00:14:55.153897",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -192,7 +192,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T02:00:33.852589",
+      "fetched_at": "2026-12-23T00:14:55.804035",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -500,7 +500,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T02:00:33.623418",
+      "fetched_at": "2026-12-23T00:14:55.568389",
       "extra": {
         "provider": "google_news",
         "query": "Youth With A Mission YWAM",
@@ -724,7 +724,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T02:00:33.294132",
+      "fetched_at": "2026-12-23T00:14:55.421542",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -921,7 +921,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T02:00:33.789704",
+      "fetched_at": "2026-12-23T00:14:55.664895",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1189,7 +1189,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T02:00:33.852989",
+      "fetched_at": "2026-12-23T00:14:55.804373",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1217,7 +1217,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T02:00:33.853157",
+      "fetched_at": "2026-12-23T00:14:55.804541",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1356,7 +1356,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T02:00:33.734886",
+      "fetched_at": "2026-12-23T00:14:55.618363",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -1412,7 +1412,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T02:00:33.294492",
+      "fetched_at": "2026-12-23T00:14:55.421855",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -1466,7 +1466,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T02:00:33.789421",
+      "fetched_at": "2026-12-23T00:14:55.664727",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1494,7 +1494,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T02:00:33.568081",
+      "fetched_at": "2026-12-23T00:14:55.478380",
       "extra": {
         "provider": "google_news",
         "query": "SIM mission Africa",
@@ -1550,7 +1550,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T02:00:33.853330",
+      "fetched_at": "2026-12-23T00:14:55.804677",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1578,7 +1578,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T02:00:33.243426",
+      "fetched_at": "2026-12-23T00:14:55.251538",
       "extra": {
         "provider": "google_news",
         "query": "Frontiers Islamic world mission",
@@ -1714,7 +1714,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T02:00:33.078930",
+      "fetched_at": "2026-12-23T00:14:55.154068",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1777,62 +1777,6 @@
         "publisher": "Serving in Mission"
       },
       "id": "6ffa3d2e2e740e45"
-    },
-    {
-      "title": "Wycliffe Bible Translator Number of Employees 2026 | Employee Count & Headcount Data",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FYk5vd0VBQWJ4XzFLalBMQjdkdzE0MXpEVUhvOW50RDBfQlJEeGlRVGNGcEgtQ3c5dmNPdGN4a19Cc1R6QW9Hai1VMjdQU3NRbHA2NGxualcyUGNwejVOU2N4SE5CalBxQlBBb0hpOVhKOXdoeVUtRlVSNC03UQ?oc=5",
-      "category": "mission",
-      "source": "Wycliffe Bible Translators",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-09-23",
-      "summary": "Wycliffe Bible Translator Number of Employees 2026 | Employee Count & Headcount Data Revelio Labs",
-      "summary_zh": "Wycliffe Bible Translators 2026年员工人数 | 员工人数和人员编制数据 Revelio Labs",
-      "title_zh": "Wycliffe Bible Translators 2026年员工人数 | 员工人数与人员编制数据",
-      "content": "",
-      "content_zh": "",
-      "author": "Revelio Labs",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-22T02:00:33.079783",
-      "extra": {
-        "provider": "google_news",
-        "query": "Wycliffe Bible translators",
-        "publisher": "Revelio Labs"
-      },
-      "id": "d0f8c94f6a324dda"
-    },
-    {
-      "title": "WCC general secretary to speak on Christian mission at symposium in Hungary",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMWQ2b290NkQ2R2pTbXpxZjUwb0F3bFlTX3psVHRWTEpUMVlwWG1sb2VtSC1HdlVLRUk4TENMamlKRl9xUEc1TjRaSl8wekphS254Ym9wc1RWaE9NNTBWMmtleEd6MVhCc2pHWUhpb0x4alRjWU5KQUpPYzBUZVpnY2ZmVU1hV1lYX1ZMWFNfaHJVSnBtOWp2RnRXQ0NwTEdDXzY1WVMxTEhkUQ?oc=5",
-      "category": "mission",
-      "source": "非洲宣教",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-09-23",
-      "summary": "WCC general secretary to speak on Christian mission at symposium in Hungary World Council of Churches",
-      "summary_zh": "世界基督教协进会总干事将在匈牙利举行的研讨会上就基督教使命发表演讲 世界基督教协进会",
-      "title_zh": "世界基督教协进会总干事将在匈牙利举行的研讨会上就基督教宣教发表讲话",
-      "content": "",
-      "content_zh": "",
-      "author": "World Council of Churches",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "非洲",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-07T01:47:17.013568",
-      "extra": {
-        "provider": "google_news",
-        "query": "Christian mission",
-        "publisher": "World Council of Churches"
-      },
-      "id": "9072052288f1f860"
     }
   ]
 }

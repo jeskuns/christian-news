@@ -1,9 +1,37 @@
 {
   "category": "heresy",
   "label": "异端辨析",
-  "count": 95,
-  "updated_at": "2026-12-22T10:05:44.691675+08:00",
+  "count": 97,
+  "updated_at": "2026-12-23T08:20:20.813167+08:00",
   "articles": [
+    {
+      "title": "The first non-English Book of Mormon gets a special 175-year reprint",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOF9kdTd6QzVZLXdTTTNOX0hlb3VRdEdicTFvV29FeHlWT2duT3g4d2ZfWTRaNXFqejJEaDMteXZWdHp4dkxmcUNXWGV2eldtS1gzQUZLZDNjTE9vNW9LR0VvMUJwQk5MdEZNcmpyX2JSd1E1MUJ1VXhfWlJIX3ZxWWJuN3E0UVYwYm5YTjdNLXRPR3R5VGtzM2tvXzhjVWFsWFFNYQ?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-22",
+      "summary": "The first non-English Book of Mormon gets a special 175-year reprint LDS Living",
+      "summary_zh": "第一本非英语摩尔门经获得 175 年特别重印 LDS Living",
+      "title_zh": "第一本非英语版《摩尔门经》迎来175周年特别重印",
+      "content": "",
+      "content_zh": "",
+      "author": "LDS Living",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-23T00:14:59.360701",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "LDS Living"
+      },
+      "id": "79d78e7728215f99"
+    },
     {
       "title": "Original Danish Book of Mormon republished for anniversary",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1PTFB1dXU4amszUXpadXBtandwcXFDbVNOSFprZW02ZU85UHpIR2ZyRHR5TG5Kdk0tTG1rM1ZUVk5lckp2VERMWEdId2VQVGRESlBKdTJBbVZTZzVldXplVXNnNzBYU25RbDk5cWRGMFV1dUtUNGZZd3RBYkZSTFFhQ1BwdWJPdWlNUmJuOUY0V1ZsdGNWNXoyejZvcEZJZ3BHSVVsNXBSZzVzOTRpNzV3?oc=5",
@@ -24,7 +52,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T02:00:37.900860",
+      "fetched_at": "2026-12-23T00:14:59.361114",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -52,7 +80,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T02:00:37.900703",
+      "fetched_at": "2026-12-23T00:14:59.360985",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -80,7 +108,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T02:00:37.900338",
+      "fetched_at": "2026-12-23T00:14:59.360536",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -136,7 +164,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T02:00:37.900536",
+      "fetched_at": "2026-12-23T00:14:59.360851",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -472,7 +500,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-15T14:56:33.087885",
+      "fetched_at": "2026-12-23T00:14:59.361843",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -670,7 +698,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T02:00:37.566113",
+      "fetched_at": "2026-12-23T00:14:59.181180",
       "extra": {
         "provider": "google_news",
         "query": "Jehovah's Witnesses cult Christianity",
@@ -1209,6 +1237,34 @@
         "publisher": "The European Times"
       },
       "id": "053def9303adc76a"
+    },
+    {
+      "title": "公元343年腓立比波利斯会议：尼西亚信经与阿里乌教派",
+      "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxPbVJBaHNuaE42X0R0b0NJY1ozdVRIVWNndWRMTktydlNGS1RBRGRjVVVVWlVLcjdjUm5aSXg2cWxUMHZQRFBCVDBiSGRKaUc5U1BObWVCdTVLd05ZU0tKVjRRQXhJcnpsYjdMMDdrNEl3Tk5mSl9ENHVhNlExTVZoSC1ac3BZcFc5RW1pOHpyemR5X00td1dwY3R2WE5IY3JqekFaRGVxUjlJQmtVYVZvanhERHktVzNBem5qTzdXTWxCUUJ5RVVjR0E4TmNfcWtyMlQ4cXdUYzJla2FNTmMwSmpJVDh0azNLODZiaFdRZXJmNTFYRjRGS0x4NXZpSDFIOVBWc2JlNEI1M1lEeDNLU21NaTFYRFhTcGVUWTJaNXkzWTlKWDh1TzlwNGgxSGNkTEJ0bGZsMHVEM3FDOU9kbUV6ZEprT0ZoQmtXRnkwVGtfREZlUTdOa3poSEZvTjN2M3ppVHJSdmd2SUZnZ0pybzdrMGVvbjRfbEd5ZGZKMzRUV2N6TjZrWnh5REkyVC1NalhnU1Q3azVwOXpnQkRWa3BMay0?oc=5",
+      "category": "heresy",
+      "source": "异端辨析（中文）",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-11-23",
+      "summary": "公元343年腓立比波利斯会议：尼西亚信经与阿里乌教派 The European Times",
+      "summary_zh": "",
+      "title_zh": "",
+      "content": "",
+      "content_zh": "",
+      "author": "The European Times",
+      "tags": [],
+      "language": "zh",
+      "country": "CN",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-23T00:14:58.937316",
+      "extra": {
+        "provider": "google_news",
+        "query": "基督教 异端",
+        "publisher": "The European Times"
+      },
+      "id": "0217f010868c6a2a"
     },
     {
       "title": "Arizona child abuse victims challenge church's protections under religious confession",
