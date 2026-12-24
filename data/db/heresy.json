@@ -1,9 +1,37 @@
 {
   "category": "heresy",
   "label": "异端辨析",
-  "count": 97,
-  "updated_at": "2026-12-23T08:20:20.813167+08:00",
+  "count": 99,
+  "updated_at": "2026-12-24T08:06:56.425464+08:00",
   "articles": [
+    {
+      "title": "LDS Church announces the deaths of three missionaries",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNng5VjFfZ3QzeEViNkNmVm1sU0ZIUHROTFBlTEVRbDV3aFU5ZmJiVUFMY29LS0xONG5BdUZPQ2dxczUxQldBYlBTSzhobXg2WmMxYThabFNEVUtndERiUDZPT0FIYmM3ZU5aaVhJX2JSMGZuVGk4S2NvcjBWZE5LZHRjMno?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-23",
+      "summary": "LDS Church announces the deaths of three missionaries The Salt Lake Tribune",
+      "summary_zh": "摩门教教会宣布三名传教士去世 - 盐湖论坛报",
+      "title_zh": "耶稣基督后期圣徒教会宣布三名传教士去世",
+      "content": "",
+      "content_zh": "",
+      "author": "The Salt Lake Tribune",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-24T00:00:14.039005",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "The Salt Lake Tribune"
+      },
+      "id": "b8346f45b72218b3"
+    },
     {
       "title": "The first non-English Book of Mormon gets a special 175-year reprint",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOF9kdTd6QzVZLXdTTTNOX0hlb3VRdEdicTFvV29FeHlWT2duT3g4d2ZfWTRaNXFqejJEaDMteXZWdHp4dkxmcUNXWGV2eldtS1gzQUZLZDNjTE9vNW9LR0VvMUJwQk5MdEZNcmpyX2JSd1E1MUJ1VXhfWlJIX3ZxWWJuN3E0UVYwYm5YTjdNLXRPR3R5VGtzM2tvXzhjVWFsWFFNYQ?oc=5",
@@ -31,6 +59,34 @@
         "publisher": "LDS Living"
       },
       "id": "79d78e7728215f99"
+    },
+    {
+      "title": "Fundamentalist Church of Jesus Christ of Latter-day Saints | Polygamy, Mormons, Beliefs, Utah, Warren Jeffs, & Media",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaFZ0YzFMMHgyOERPT2NNQXBidWM4VG1xSUxIWWs0UkpralZmU2dnSlZTdk4wUDRydWdwajM1QmFrcTFYVkxOQWM5WHJTdVltb1VKSFJjZV9zM3J3b2RxT2lnNFF0OVNDRHdMcWlSRGEwRWtQVzhaSWRtWVNhV1NYRDRMQlA4TFVhT0NWWXk1SGYwTFdoOGc?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-22",
+      "summary": "Fundamentalist Church of Jesus Christ of Latter-day Saints | Polygamy, Mormons, Beliefs, Utah, Warren Jeffs, & Media Britannica",
+      "summary_zh": "耶稣基督后期圣徒原教旨主义教会 |一夫多妻制、摩门教、信仰、犹他州、沃伦·杰夫斯和大英媒体",
+      "title_zh": "耶稣基督后期圣徒原教旨主义教会 | 一夫多妻制、摩门教徒、信仰、犹他州、沃伦·杰夫斯和媒体",
+      "content": "",
+      "content_zh": "",
+      "author": "Britannica",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-24T00:00:14.038688",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "Britannica"
+      },
+      "id": "0a69459d44caea44"
     },
     {
       "title": "Original Danish Book of Mormon republished for anniversary",
@@ -80,7 +136,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:14:59.360985",
+      "fetched_at": "2026-12-24T00:00:14.038860",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -108,7 +164,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:14:59.360536",
+      "fetched_at": "2026-12-24T00:00:14.038362",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -164,7 +220,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:14:59.360851",
+      "fetched_at": "2026-12-24T00:00:14.038534",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -500,7 +556,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:14:59.361843",
+      "fetched_at": "2026-12-24T00:00:14.039160",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -698,7 +754,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:14:59.181180",
+      "fetched_at": "2026-12-24T00:00:13.655496",
       "extra": {
         "provider": "google_news",
         "query": "Jehovah's Witnesses cult Christianity",
