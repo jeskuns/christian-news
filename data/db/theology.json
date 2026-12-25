@@ -2,7 +2,7 @@
   "category": "theology",
   "label": "神学与合一",
   "count": 217,
-  "updated_at": "2026-12-24T08:06:56.302677+08:00",
+  "updated_at": "2026-12-25T08:02:43.546282+08:00",
   "articles": [
     {
       "title": "Global Prayer for Peace in Ukraine",
@@ -24,7 +24,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:11.603038",
+      "fetched_at": "2026-12-24T23:58:15.658775",
       "extra": {
         "feed_type": "rss20"
       },
@@ -50,7 +50,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:11.606739",
+      "fetched_at": "2026-12-24T23:58:15.660825",
       "extra": {
         "feed_type": "rss20"
       },
@@ -76,7 +76,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:11.609568",
+      "fetched_at": "2026-12-24T23:58:15.662333",
       "extra": {
         "feed_type": "rss20"
       },
@@ -102,7 +102,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:11.621696",
+      "fetched_at": "2026-12-24T23:58:15.667532",
       "extra": {
         "feed_type": "rss20"
       },
@@ -128,7 +128,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:11.592420",
+      "fetched_at": "2026-12-24T23:58:15.656148",
       "extra": {
         "feed_type": "rss20"
       },
@@ -154,7 +154,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:11.625943",
+      "fetched_at": "2026-12-24T23:58:15.669738",
       "extra": {
         "feed_type": "rss20"
       },
@@ -180,7 +180,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:11.627933",
+      "fetched_at": "2026-12-24T23:58:15.670941",
       "extra": {
         "feed_type": "rss20"
       },
@@ -206,7 +206,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:11.635196",
+      "fetched_at": "2026-12-24T23:58:15.674055",
       "extra": {
         "feed_type": "rss20"
       },
@@ -232,7 +232,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:11.638377",
+      "fetched_at": "2026-12-24T23:58:15.676130",
       "extra": {
         "feed_type": "rss20"
       },
@@ -258,7 +258,7 @@
       "stance": "mainline",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:11.624558",
+      "fetched_at": "2026-12-24T23:58:15.669031",
       "extra": {
         "feed_type": "rss20"
       },
@@ -414,13 +414,41 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:12.614670",
+      "fetched_at": "2026-12-24T23:58:16.367353",
       "extra": {
         "provider": "google_news",
         "query": "evangelical theology",
         "publisher": "Baptist News Global"
       },
       "id": "cf0fd8c5ba4d8267"
+    },
+    {
+      "title": "Cyprus - Culture, Religion, Cuisine",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WdlJVZGItS28tTVdJSGFHN3pQcEpFN3FWT3VHR2lGQlNuVVRlOWNlRUtVeXU1Q3hYTVYtS0JsQlp1WGhHNnJCbnA0NVZvSHplYkxSTnFZRl84OUVnSlphUVpuRQ?oc=5",
+      "category": "theology",
+      "source": "神学与文化",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-22",
+      "summary": "Cyprus - Culture, Religion, Cuisine Britannica",
+      "summary_zh": "塞浦路斯 - 文化、宗教、美食 大英百科全书",
+      "title_zh": "塞浦路斯 - 文化、宗教、美食",
+      "content": "",
+      "content_zh": "",
+      "author": "Britannica",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-24T23:58:16.456566",
+      "extra": {
+        "provider": "google_news",
+        "query": "theology and culture Christianity",
+        "publisher": "Britannica"
+      },
+      "id": "d7b4b1fbbd167dff"
     },
     {
       "title": "The Greco-Roman Origins of Christianity",
@@ -442,7 +470,7 @@
       "stance": "academic",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:11.494427",
+      "fetched_at": "2026-12-24T23:58:15.870208",
       "extra": {
         "provider": "google_news",
         "query": "First Things Christianity",
@@ -959,34 +987,6 @@
       "id": "dc04db2c93d936f0"
     },
     {
-      "title": "Cyprus - Culture, Religion, Cuisine",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WdlJVZGItS28tTVdJSGFHN3pQcEpFN3FWT3VHR2lGQlNuVVRlOWNlRUtVeXU1Q3hYTVYtS0JsQlp1WGhHNnJCbnA0NVZvSHplYkxSTnFZRl84OUVnSlphUVpuRQ?oc=5",
-      "category": "theology",
-      "source": "神学与文化",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-12-15",
-      "summary": "Cyprus - Culture, Religion, Cuisine Britannica",
-      "summary_zh": "塞浦路斯 - 文化、宗教、美食 大英百科全书",
-      "title_zh": "塞浦路斯 - 文化、宗教、美食",
-      "content": "",
-      "content_zh": "",
-      "author": "Britannica",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-22T02:00:36.721580",
-      "extra": {
-        "provider": "google_news",
-        "query": "theology and culture Christianity",
-        "publisher": "Britannica"
-      },
-      "id": "d7b4b1fbbd167dff"
-    },
-    {
       "title": "WCC provides update on call for responsible finance, climate justice",
       "url": "https://www.oikoumene.org/news/wcc-provides-update-on-call-for-responsible-finance-climate-justice",
       "category": "theology",
@@ -1348,7 +1348,7 @@
       "stance": "academic",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:14:57.476520",
+      "fetched_at": "2026-12-24T23:58:15.870328",
       "extra": {
         "provider": "google_news",
         "query": "First Things Christianity",
@@ -1828,7 +1828,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:14:57.312600",
+      "fetched_at": "2026-12-24T23:58:15.709581",
       "extra": {
         "provider": "google_news",
         "query": "ecumenical council theology",
@@ -2358,7 +2358,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:12.615579",
+      "fetched_at": "2026-12-24T23:58:16.367476",
       "extra": {
         "provider": "google_news",
         "query": "evangelical theology",
@@ -2594,7 +2594,7 @@
       "stance": "academic",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:11.844481",
+      "fetched_at": "2026-12-24T23:58:16.007622",
       "extra": {
         "provider": "google_news",
         "query": "Journal Evangelical Theological Society",
@@ -3288,7 +3288,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:12.533763",
+      "fetched_at": "2026-12-24T23:58:16.456479",
       "extra": {
         "provider": "google_news",
         "query": "theology and culture Christianity",
@@ -3992,7 +3992,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:12.533478",
+      "fetched_at": "2026-12-24T23:58:16.456365",
       "extra": {
         "provider": "google_news",
         "query": "theology and culture Christianity",
@@ -4178,7 +4178,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:12.534281",
+      "fetched_at": "2026-12-24T23:58:16.456722",
       "extra": {
         "provider": "google_news",
         "query": "theology and culture Christianity",
@@ -4336,7 +4336,7 @@
       "stance": "academic",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:11.672842",
+      "fetched_at": "2026-12-24T23:58:15.844982",
       "extra": {
         "provider": "google_news",
         "query": "Modern Reformation magazine",
@@ -4784,7 +4784,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:12.615322",
+      "fetched_at": "2026-12-24T23:58:16.367647",
       "extra": {
         "provider": "google_news",
         "query": "evangelical theology",
@@ -5251,7 +5251,7 @@
       "stance": "academic",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:11.494729",
+      "fetched_at": "2026-12-24T23:58:15.870494",
       "extra": {
         "provider": "google_news",
         "query": "First Things Christianity",
@@ -5362,7 +5362,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:11.782954",
+      "fetched_at": "2026-12-24T23:58:15.710054",
       "extra": {
         "provider": "google_news",
         "query": "ecumenical council theology",
@@ -5446,7 +5446,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:11.782534",
+      "fetched_at": "2026-12-24T23:58:15.709790",
       "extra": {
         "provider": "google_news",
         "query": "ecumenical council theology",
@@ -5670,7 +5670,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:12.534515",
+      "fetched_at": "2026-12-24T23:58:16.456800",
       "extra": {
         "provider": "google_news",
         "query": "theology and culture Christianity",
@@ -5782,7 +5782,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:11.782818",
+      "fetched_at": "2026-12-24T23:58:15.710385",
       "extra": {
         "provider": "google_news",
         "query": "ecumenical council theology",

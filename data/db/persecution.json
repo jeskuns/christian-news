@@ -1,8 +1,8 @@
 {
   "category": "persecution",
   "label": "信仰自由与逼迫",
-  "count": 446,
-  "updated_at": "2026-12-24T08:06:56.381920+08:00",
+  "count": 448,
+  "updated_at": "2026-12-25T08:02:43.628489+08:00",
   "articles": [
     {
       "title": "Why Arab Christians celebrate Christmas on January 7, not December 25",
@@ -80,10 +80,10 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.358606",
+      "fetched_at": "2026-12-24T23:58:12.920778",
       "extra": {
         "provider": "google_news",
-        "query": "Voice of the Martyrs",
+        "query": "Voice of the Martyrs persecution",
         "publisher": "CBN News"
       },
       "id": "fd44582afd5f708e"
@@ -108,7 +108,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.304196",
+      "fetched_at": "2026-12-24T23:58:13.389917",
       "extra": {
         "provider": "google_news",
         "query": "Pakistan Christians persecution blasphemy",
@@ -136,7 +136,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.482978",
+      "fetched_at": "2026-12-24T23:58:13.329035",
       "extra": {
         "provider": "google_news",
         "query": "Nigeria Christians persecution Boko Haram",
@@ -164,10 +164,10 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:09.408939",
+      "fetched_at": "2026-12-24T23:58:13.686940",
       "extra": {
         "provider": "google_news",
-        "query": "Middle East Christians",
+        "query": "Middle East Christians persecution",
         "publisher": "Middle East Eye"
       },
       "id": "b3239ed4115d4f3e"
@@ -192,7 +192,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.667671",
+      "fetched_at": "2026-12-24T23:58:12.874071",
       "extra": {
         "provider": "google_news",
         "query": "persecution of Christians religious freedom",
@@ -220,7 +220,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.667807",
+      "fetched_at": "2026-12-24T23:58:12.874150",
       "extra": {
         "provider": "google_news",
         "query": "persecution of Christians religious freedom",
@@ -248,7 +248,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.667525",
+      "fetched_at": "2026-12-24T23:58:12.873857",
       "extra": {
         "provider": "google_news",
         "query": "persecution of Christians religious freedom",
@@ -332,7 +332,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.668427",
+      "fetched_at": "2026-12-24T23:58:12.874232",
       "extra": {
         "provider": "google_news",
         "query": "persecution of Christians religious freedom",
@@ -400,7 +400,7 @@
       "title": "Senate Resolution on Christian Persecution Names Leah Sharibu",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZU1mOVh2QmZJV29jX3FBRlFuaTdlMnA1aXZWRXVGOG91OEpWTEVhODhXWlZqODJCanpRUmhnZ2xUNXpwcmlKM04xR25yVlRCNFpNRFBlQWVjd2RwZlpKY2RPU0hNVVNZVnEzbkM0ZUFkNWJ2WWhFNGY3VW1jYXRVU0Q4TzJfeXpCb18yQmFvR2UxU0VjVVA4T1E5LWdFanp4aU5rb2tKWlROZw?oc=5",
       "category": "persecution",
-      "source": "基督徒逼迫（国际）",
+      "source": "Open Doors",
       "source_url": "https://news.google.com/rss/search",
       "published": "2026-12-19",
       "summary": "Senate Resolution on Christian Persecution Names Leah Sharibu EEW Magazine",
@@ -411,15 +411,15 @@
       "author": "EEW Magazine",
       "tags": [],
       "language": "en",
-      "country": "US",
+      "country": "NL",
       "region": "",
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T02:00:32.219960",
+      "fetched_at": "2026-12-24T23:58:12.720303",
       "extra": {
         "provider": "google_news",
-        "query": "persecution of Christians religious freedom",
+        "query": "Open Doors persecution Christians",
         "publisher": "EEW Magazine"
       },
       "id": "3e319c3e59184a13"
@@ -444,7 +444,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:14:54.502667",
+      "fetched_at": "2026-12-24T23:58:12.874732",
       "extra": {
         "provider": "google_news",
         "query": "persecution of Christians religious freedom",
@@ -472,7 +472,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.946160",
+      "fetched_at": "2026-12-24T23:58:12.951317",
       "extra": {
         "provider": "google_news",
         "query": "Christian Solidarity Worldwide religious freedom",
@@ -528,7 +528,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.668100",
+      "fetched_at": "2026-12-24T23:58:12.874338",
       "extra": {
         "provider": "google_news",
         "query": "persecution of Christians religious freedom",
@@ -556,7 +556,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.668284",
+      "fetched_at": "2026-12-24T23:58:12.874418",
       "extra": {
         "provider": "google_news",
         "query": "persecution of Christians religious freedom",
@@ -568,7 +568,7 @@
       "title": "Indian Christians await repeal of Karnataka anti-conversion law, brace for persecution",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMMUdSTm9scmpLUmpkS1F0QTVMR09mVFZWRy12Y0lmanJfYmRxdjFwUUhoRFlIN05QTTQwSnpMYzhldUVFRXkzSjlNcHAxaUhRVmpVUUhLZ0hIRHBvVEFv?oc=5",
       "category": "persecution",
-      "source": "基督徒逼迫（国际）",
+      "source": "印度宗教自由",
       "source_url": "https://news.google.com/rss/search",
       "published": "2026-12-18",
       "summary": "Indian Christians await repeal of Karnataka anti-conversion law, brace for persecution Mission Network News",
@@ -579,15 +579,15 @@
       "author": "Mission Network News",
       "tags": [],
       "language": "en",
-      "country": "US",
-      "region": "",
+      "country": "IN",
+      "region": "亚洲",
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.668558",
+      "fetched_at": "2026-12-24T23:58:13.573286",
       "extra": {
         "provider": "google_news",
-        "query": "persecution of Christians religious freedom",
+        "query": "India Christians religious freedom persecution",
         "publisher": "Mission Network News"
       },
       "id": "e5feccd172ec05c1"
@@ -612,7 +612,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:14:54.502793",
+      "fetched_at": "2026-12-24T23:58:12.874804",
       "extra": {
         "provider": "google_news",
         "query": "persecution of Christians religious freedom",
@@ -640,10 +640,10 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.358776",
+      "fetched_at": "2026-12-24T23:58:12.920892",
       "extra": {
         "provider": "google_news",
-        "query": "Voice of the Martyrs",
+        "query": "Voice of the Martyrs persecution",
         "publisher": "ChurchLeaders"
       },
       "id": "212f13621cfdc14e"
@@ -696,7 +696,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.667346",
+      "fetched_at": "2026-12-24T23:58:12.873979",
       "extra": {
         "provider": "google_news",
         "query": "persecution of Christians religious freedom",
@@ -724,7 +724,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.669389",
+      "fetched_at": "2026-12-24T23:58:12.875154",
       "extra": {
         "provider": "google_news",
         "query": "persecution of Christians religious freedom",
@@ -759,6 +759,34 @@
         "publisher": "Arab News"
       },
       "id": "97987bb89eeefbbc"
+    },
+    {
+      "title": "WIN: Christian man facing death penalty for \"blasphemy\" acquitted in Pakistan, reunited with family in time for Christmas",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2V6RVU0VHlNYmFsYjdlUXNSV19NbXRLTGczdXR3RjdmUVB5dlYteUhfRlNyNzdUaU1kN1lyYnJxQ1A5cU5YWlJscmR5aUJ5REJBbDI3cGUtakh2UllVSDUyNURUSTZJSm9pRDJRemFsQUVhcUF5cHVoWWhuZ3RnSll0TmMtYjlmbEFsNS1tQmF3WWZXUURPcmdaVEd5M0JlbXhsVnY4dDdFVDBJbkE?oc=5",
+      "category": "persecution",
+      "source": "巴基斯坦基督徒",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-18",
+      "summary": "WIN: Christian man facing death penalty for \"blasphemy\" acquitted in Pakistan, reunited with family in time for Christmas ADF International",
+      "summary_zh": "胜利：巴基斯坦一名因“亵渎”罪面临死刑的基督徒男子被宣告无罪，赶在圣诞节前与家人团聚——ADF国际",
+      "title_zh": "胜利：巴基斯坦一名因“亵渎”罪面临死刑的基督徒男子被宣告无罪，赶在圣诞节前与家人团聚",
+      "content": "",
+      "content_zh": "",
+      "author": "ADF International",
+      "tags": [],
+      "language": "en",
+      "country": "PK",
+      "region": "亚洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-24T23:58:13.389648",
+      "extra": {
+        "provider": "google_news",
+        "query": "Pakistan Christians persecution blasphemy",
+        "publisher": "ADF International"
+      },
+      "id": "ba7db83a87034b83"
     },
     {
       "title": "Bipartisan Senate resolution urges U.S. sanctions to combat persecution of Christians",
@@ -864,7 +892,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.560335",
+      "fetched_at": "2026-12-24T23:58:12.719870",
       "extra": {
         "provider": "google_news",
         "query": "Open Doors persecution Christians",
@@ -920,7 +948,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T02:00:32.220607",
+      "fetched_at": "2026-12-24T23:58:12.874953",
       "extra": {
         "provider": "google_news",
         "query": "persecution of Christians religious freedom",
@@ -976,7 +1004,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.820188",
+      "fetched_at": "2026-12-24T23:58:13.419898",
       "extra": {
         "provider": "google_news",
         "query": "North Korea Christians persecution",
@@ -1116,7 +1144,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.483533",
+      "fetched_at": "2026-12-24T23:58:13.329563",
       "extra": {
         "provider": "google_news",
         "query": "Nigeria Christians persecution Boko Haram",
@@ -1228,7 +1256,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.560520",
+      "fetched_at": "2026-12-24T23:58:12.719981",
       "extra": {
         "provider": "google_news",
         "query": "Open Doors persecution Christians",
@@ -1312,7 +1340,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:14:55.004490",
+      "fetched_at": "2026-12-24T23:58:13.420044",
       "extra": {
         "provider": "google_news",
         "query": "North Korea Christians persecution",
@@ -1872,7 +1900,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.560968",
+      "fetched_at": "2026-12-24T23:58:12.720219",
       "extra": {
         "provider": "google_news",
         "query": "Open Doors persecution Christians",
@@ -2040,7 +2068,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.304351",
+      "fetched_at": "2026-12-24T23:58:13.389994",
       "extra": {
         "provider": "google_news",
         "query": "Pakistan Christians persecution blasphemy",
@@ -2161,34 +2189,6 @@
       "id": "7202c0f33b097d64"
     },
     {
-      "title": "Vatican scholarships to keep Christians in the Middle East",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONnJ2Z0QzZmVORXpuNzV5dE01TkkzRnhOUFVzOVlvdXFWczFLMkxLS2Q5WlVSd0I2WUpmOUt1N0VWXzczSnllOVZ4UEYwYjlWZTI4QjBwVnE1ejVnc2NQSzc0bnBYdjZOZjRQMlBIYVo2UGNvUzRmQmt1R2NSNEduU2U0LW9MWkhxcGhBbVdFOERlX19R?oc=5",
-      "category": "persecution",
-      "source": "中东逼迫",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-12-10",
-      "summary": "Vatican scholarships to keep Christians in the Middle East Aleteia EN",
-      "summary_zh": "梵蒂冈奖学金让基督徒留在中东Aleteia EN",
-      "title_zh": "梵蒂冈奖学金让基督徒留在中东",
-      "content": "",
-      "content_zh": "",
-      "author": "Aleteia EN",
-      "tags": [],
-      "language": "en",
-      "country": "IL",
-      "region": "中东",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-24T00:00:09.409766",
-      "extra": {
-        "provider": "google_news",
-        "query": "Middle East Christians",
-        "publisher": "Aleteia EN"
-      },
-      "id": "ecde5f1626e7fea9"
-    },
-    {
       "title": "North Korean Christians Face Persecution From Childhood as Regime Targets 'Anti-State Religious Organisation'",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQmoySEN2Ums5TmFETk5nS2dnaXZfYkFJdXd5NGFPSzNKNG5YZENHbC13bl9JYnRCX0poOTRsTUVkWGx2NmNqZ2tnb25LaS12amVQT01vd1VCdVhyMDRZNTlobkdsdkZXM2xCZmFXQ3lZREM2U2ZZNlJGQVVLQXYxNzFCQlR3UzdlazQ5SXgtWHlZQk4yeFd5cDJWVV9BZV9zTVowejZiZVZ3cngzOWVkVktVQ1JiVTR2dzBlaQ?oc=5",
       "category": "persecution",
@@ -2236,13 +2236,41 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:14:55.088612",
+      "fetched_at": "2026-12-24T23:58:13.687386",
       "extra": {
         "provider": "google_news",
         "query": "Middle East Christians persecution",
         "publisher": "EWTN News"
       },
       "id": "92bdf2eb7c5b79e3"
+    },
+    {
+      "title": "Jihadists are threat to Tinubu govt, Nigerian Christians; Trump will assist: Marco Rubio",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeElwLUFZZ3RTQ3FGbmdpVTF1LVpfTEJoTHhrVXhhRUxaV2VXVGFzd2xSRGZBZElMT250dGlfSU5vMk0tQ1NTVC1Rb2tWZEV1RGpFZER0QU54Rjg3MFQzb05RRjNmeDUyeU5Cdnl6Y1BTenZObklKUGZFZV9OT1FkYnpZVWY3OEhtcWZMNjE4U0tZdm40RHJxbV80eFdVRjViaE1GN1JpZnJhbjFoZlE?oc=5",
+      "category": "persecution",
+      "source": "尼日利亚逼迫",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-10",
+      "summary": "Jihadists are threat to Tinubu govt, Nigerian Christians; Trump will assist: Marco Rubio Peoples Gazette Nigeria",
+      "summary_zh": "圣战分子对蒂努布政府和尼日利亚基督徒构成威胁；特朗普将提供协助：马可·鲁比奥《人民公报》尼日利亚",
+      "title_zh": "吉哈德主义者对蒂努布政府和尼日利亚基督徒构成威胁；特朗普将提供协助：马可·卢比奥",
+      "content": "",
+      "content_zh": "",
+      "author": "Peoples Gazette Nigeria",
+      "tags": [],
+      "language": "en",
+      "country": "NG",
+      "region": "非洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-24T23:58:13.329318",
+      "extra": {
+        "provider": "google_news",
+        "query": "Nigeria Christians persecution Boko Haram",
+        "publisher": "Peoples Gazette Nigeria"
+      },
+      "id": "ea08fd7873ba8cc6"
     },
     {
       "title": "China Begins Annual ‘Christmas Trials’ With Long Sentence for Pastor - International Christian Concern",
@@ -2376,7 +2404,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:09:23.172750",
+      "fetched_at": "2026-12-24T23:58:13.329141",
       "extra": {
         "provider": "google_news",
         "query": "Nigeria Christians persecution Boko Haram",
@@ -2404,7 +2432,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.819921",
+      "fetched_at": "2026-12-24T23:58:13.419824",
       "extra": {
         "provider": "google_news",
         "query": "North Korea Christians persecution",
@@ -2432,7 +2460,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.560825",
+      "fetched_at": "2026-12-24T23:58:12.720143",
       "extra": {
         "provider": "google_news",
         "query": "Open Doors persecution Christians",
@@ -2544,7 +2572,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.483670",
+      "fetched_at": "2026-12-24T23:58:13.329646",
       "extra": {
         "provider": "google_news",
         "query": "Nigeria Christians persecution Boko Haram",
@@ -2572,7 +2600,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.819382",
+      "fetched_at": "2026-12-24T23:58:13.419415",
       "extra": {
         "provider": "google_news",
         "query": "North Korea Christians persecution",
@@ -2712,7 +2740,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.947350",
+      "fetched_at": "2026-12-24T23:58:12.952020",
       "extra": {
         "provider": "google_news",
         "query": "Christian Solidarity Worldwide religious freedom",
@@ -2740,10 +2768,10 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:09.409487",
+      "fetched_at": "2026-12-24T23:58:13.686824",
       "extra": {
         "provider": "google_news",
-        "query": "Middle East Christians",
+        "query": "Middle East Christians persecution",
         "publisher": "The Jerusalem Post"
       },
       "id": "e7a442f467d5be0a"
@@ -2964,7 +2992,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.572212",
+      "fetched_at": "2026-12-24T23:58:13.573674",
       "extra": {
         "provider": "google_news",
         "query": "India Christians religious freedom persecution",
@@ -3300,7 +3328,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.571747",
+      "fetched_at": "2026-12-24T23:58:13.573411",
       "extra": {
         "provider": "google_news",
         "query": "India Christians religious freedom persecution",
@@ -3468,7 +3496,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:14:55.087880",
+      "fetched_at": "2026-12-24T23:58:13.687115",
       "extra": {
         "provider": "google_news",
         "query": "Middle East Christians persecution",
@@ -3552,7 +3580,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:14:55.088295",
+      "fetched_at": "2026-12-24T23:58:13.687199",
       "extra": {
         "provider": "google_news",
         "query": "Middle East Christians persecution",
@@ -3580,7 +3608,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.613945",
+      "fetched_at": "2026-12-24T23:58:12.799301",
       "extra": {
         "provider": "google_news",
         "query": "USCIRF religious freedom persecuted",
@@ -3608,7 +3636,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.304622",
+      "fetched_at": "2026-12-24T23:58:13.390070",
       "extra": {
         "provider": "google_news",
         "query": "Pakistan Christians persecution blasphemy",
@@ -3664,7 +3692,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.892806",
+      "fetched_at": "2026-12-24T23:58:13.016510",
       "extra": {
         "provider": "google_news",
         "query": "Release International persecution Christians",
@@ -3804,7 +3832,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.304005",
+      "fetched_at": "2026-12-24T23:58:13.389751",
       "extra": {
         "provider": "google_news",
         "query": "Pakistan Christians persecution blasphemy",
@@ -3888,7 +3916,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.572046",
+      "fetched_at": "2026-12-24T23:58:13.573588",
       "extra": {
         "provider": "google_news",
         "query": "India Christians religious freedom persecution",
@@ -4039,6 +4067,34 @@
       "id": "cbc0c60ac66291ba"
     },
     {
+      "title": "CSW Advocacy Director to cycle length of Britain",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON2pRY0JYcTRscWFvUktmeVJJX3VBbHpqLUJTSlFGVlM0ekN1TW9KRHFIRWlLTGhfNmItcGtYYW9GN29pQnpDSG9hSGc0OTVtRFlVVHg1SXViQ0lUNnoyUlduQ3oxQmRVdHN4OFdLNjgzeDZqeGRNdkpUYi1lczZBVXlQcEF4WHZ0NWM4?oc=5",
+      "category": "persecution",
+      "source": "CSW 宗教自由",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-11-27",
+      "summary": "CSW Advocacy Director to cycle length of Britain Christian Solidarity Worldwide",
+      "summary_zh": "CSW 宣传总监将担任英国全球基督教团结会周期长度",
+      "title_zh": "CSW 倡导总监将骑行穿越英国",
+      "content": "",
+      "content_zh": "",
+      "author": "Christian Solidarity Worldwide",
+      "tags": [],
+      "language": "en",
+      "country": "GB",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-24T23:58:12.951506",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian Solidarity Worldwide religious freedom",
+        "publisher": "Christian Solidarity Worldwide"
+      },
+      "id": "af320b1b5c372755"
+    },
+    {
       "title": "'They left her in a pool of her own blood': Report alleges brutal persecution of Christians in North Korea",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOWVHVnJiTGZwZGpOYzkyMjdUTjRuNGlSUjZTNFpSR3RER1J0RWJQbktGRDhkaG5ISkw1aThxN1Z6dGlnMDMyVm5JRlhmRk1hZEpyYWd2NnctYlBuN3Q1emRmTGVPclRJR05QRHVlcU5fYWNMZE5TaTE0SHRPWEtqZWNCNEpUb2hzWXJUY2owX3dsblNCLXR0MGVpN3pMU0xUaWpTYUdJcUk?oc=5",
       "category": "persecution",
@@ -4170,10 +4226,10 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:09.410045",
+      "fetched_at": "2026-12-24T23:58:13.687547",
       "extra": {
         "provider": "google_news",
-        "query": "Middle East Christians",
+        "query": "Middle East Christians persecution",
         "publisher": "English"
       },
       "id": "e46a37b57b1cde5f"
@@ -4310,7 +4366,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.819516",
+      "fetched_at": "2026-12-24T23:58:13.419581",
       "extra": {
         "provider": "google_news",
         "query": "North Korea Christians persecution",
@@ -4338,7 +4394,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.819665",
+      "fetched_at": "2026-12-24T23:58:13.419748",
       "extra": {
         "provider": "google_news",
         "query": "North Korea Christians persecution",
@@ -4506,7 +4562,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.819233",
+      "fetched_at": "2026-12-24T23:58:13.419503",
       "extra": {
         "provider": "google_news",
         "query": "North Korea Christians persecution",
@@ -5066,7 +5122,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.893143",
+      "fetched_at": "2026-12-24T23:58:13.016723",
       "extra": {
         "provider": "google_news",
         "query": "Release International persecution Christians",
@@ -5794,7 +5850,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:14:54.665745",
+      "fetched_at": "2026-12-24T23:58:12.951838",
       "extra": {
         "provider": "google_news",
         "query": "Christian Solidarity Worldwide religious freedom",
@@ -5822,7 +5878,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.668686",
+      "fetched_at": "2026-12-24T23:58:12.874496",
       "extra": {
         "provider": "google_news",
         "query": "persecution of Christians religious freedom",
@@ -6298,7 +6354,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.572481",
+      "fetched_at": "2026-12-24T23:58:13.573829",
       "extra": {
         "provider": "google_news",
         "query": "India Christians religious freedom persecution",
@@ -7138,7 +7194,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.614593",
+      "fetched_at": "2026-12-24T23:58:12.799613",
       "extra": {
         "provider": "google_news",
         "query": "USCIRF religious freedom persecuted",
@@ -7278,7 +7334,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.483391",
+      "fetched_at": "2026-12-24T23:58:13.329396",
       "extra": {
         "provider": "google_news",
         "query": "Nigeria Christians persecution Boko Haram",
@@ -7446,7 +7502,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.484147",
+      "fetched_at": "2026-12-24T23:58:13.329804",
       "extra": {
         "provider": "google_news",
         "query": "Nigeria Christians persecution Boko Haram",
@@ -7726,7 +7782,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.668820",
+      "fetched_at": "2026-12-24T23:58:12.874655",
       "extra": {
         "provider": "google_news",
         "query": "persecution of Christians religious freedom",
@@ -7782,7 +7838,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.483822",
+      "fetched_at": "2026-12-24T23:58:13.329480",
       "extra": {
         "provider": "google_news",
         "query": "Nigeria Christians persecution Boko Haram",
@@ -8099,6 +8155,34 @@
       "id": "4484dc56d344199a"
     },
     {
+      "title": "5 held in mob attack over blasphemy claims in Pakistan",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcG5QRWpmeHlKc0s2cE0td1ItVVc2aGNWdjg4X3Nla3Y3Z180QWhHOVRCdmk3TnpyMVNFV2ZzT21wTldDQWhTSEg2Wm9zcTY4WjFMcEhacHpfMU1jTXlIeERqNktmM0xhREtyNkI1bzZadWZKNl9WWEtOTkg3N3hvTkxaeGVVV0VIRXQxd0hwYmt3TW5IVmt4Z1V5c3Q?oc=5",
+      "category": "persecution",
+      "source": "巴基斯坦基督徒",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-11-09",
+      "summary": "5 held in mob attack over blasphemy claims in Pakistan Genocide Watch",
+      "summary_zh": "巴基斯坦因亵渎指控发生暴民袭击事件，5人被拘留\n种族灭绝观察组织",
+      "title_zh": "巴基斯坦5人因涉嫌亵渎而被暴徒袭击并拘禁",
+      "content": "",
+      "content_zh": "",
+      "author": "Genocide Watch",
+      "tags": [],
+      "language": "en",
+      "country": "PK",
+      "region": "亚洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-24T23:58:13.390145",
+      "extra": {
+        "provider": "google_news",
+        "query": "Pakistan Christians persecution blasphemy",
+        "publisher": "Genocide Watch"
+      },
+      "id": "5fbb8bf84849b636"
+    },
+    {
       "title": "Accord Party Presidential Candidate Hashim Urges US Intervention Over Burning Of 11 Kebbi Villages, Mass Displacement In Nigeria",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUlhLb3R5UGhOMHBETUREUWlhREVsY0RsUTVJQmp3c3VvRFZjc3gzdEczT1p1N3FoeXpvUHlXNXo5R2RSak5GQzdaQ0k3eTZpYXhybmVJaExHemtLOEQ3MzlVNTY1MF9yb0dIY1pMZG9ZVU5KVlFjdjVGcFYxeU5xNXFjLXpXTVNRWnU1eTE2cFp4ZzBHdzFPYmdNQ3Fka29mRGJ0NXIzWHRDLTg0VGVodVNfanhPblp6bHN5U1EtSmZIX1E?oc=5",
       "category": "persecution",
@@ -8342,7 +8426,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.572753",
+      "fetched_at": "2026-12-24T23:58:13.573912",
       "extra": {
         "provider": "google_news",
         "query": "India Christians religious freedom persecution",
@@ -8370,7 +8454,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.572885",
+      "fetched_at": "2026-12-24T23:58:13.574063",
       "extra": {
         "provider": "google_news",
         "query": "India Christians religious freedom persecution",
@@ -8622,7 +8706,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.669113",
+      "fetched_at": "2026-12-24T23:58:12.874879",
       "extra": {
         "provider": "google_news",
         "query": "persecution of Christians religious freedom",
@@ -8706,7 +8790,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:14:54.558514",
+      "fetched_at": "2026-12-24T23:58:12.921226",
       "extra": {
         "provider": "google_news",
         "query": "Voice of the Martyrs persecution",
@@ -9182,10 +9266,10 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.359773",
+      "fetched_at": "2026-12-24T23:58:12.921065",
       "extra": {
         "provider": "google_news",
-        "query": "Voice of the Martyrs",
+        "query": "Voice of the Martyrs persecution",
         "publisher": "Mission Network News"
       },
       "id": "34fb912aaff051d2"
@@ -9238,10 +9322,10 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.359642",
+      "fetched_at": "2026-12-24T23:58:12.921547",
       "extra": {
         "provider": "google_news",
-        "query": "Voice of the Martyrs",
+        "query": "Voice of the Martyrs persecution",
         "publisher": "The Roys Report"
       },
       "id": "9e1600264f5462c2"
@@ -9266,10 +9350,10 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.359909",
+      "fetched_at": "2026-12-24T23:58:12.921395",
       "extra": {
         "provider": "google_news",
-        "query": "Voice of the Martyrs",
+        "query": "Voice of the Martyrs persecution",
         "publisher": "Heartlander News"
       },
       "id": "156c9e862ef2657d"
@@ -9516,7 +9600,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.892968",
+      "fetched_at": "2026-12-24T23:58:13.016623",
       "extra": {
         "provider": "google_news",
         "query": "Release International persecution Christians",
@@ -9628,7 +9712,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:14:54.558660",
+      "fetched_at": "2026-12-24T23:58:12.921144",
       "extra": {
         "provider": "google_news",
         "query": "Voice of the Martyrs persecution",
@@ -9851,7 +9935,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.305008",
+      "fetched_at": "2026-12-24T23:58:13.390306",
       "extra": {
         "provider": "google_news",
         "query": "Pakistan Christians persecution blasphemy",
@@ -10018,10 +10102,10 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.359239",
+      "fetched_at": "2026-12-24T23:58:12.921317",
       "extra": {
         "provider": "google_news",
-        "query": "Voice of the Martyrs",
+        "query": "Voice of the Martyrs persecution",
         "publisher": "Yahoo Finance"
       },
       "id": "9fd852c664ad7793"
@@ -10046,13 +10130,41 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.359507",
+      "fetched_at": "2026-12-24T23:58:12.921471",
       "extra": {
         "provider": "google_news",
-        "query": "Voice of the Martyrs",
+        "query": "Voice of the Martyrs persecution",
         "publisher": "The Globe and Mail"
       },
       "id": "d60641a758f0088e"
+    },
+    {
+      "title": "Five Ways to Pray for Persecuted Christians",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JdEluVUxaSjZQQTBRZ3ZOaGhLT2JId2tMZVU1clNtUXdsc2UyRVR4bGNCbTVpMXVmMmJhUWdyWVplVHJlYXlIbnlWeVg5Y01UOW9YYWRURzZlMlc2TXlzeWw0MUM?oc=5",
+      "category": "persecution",
+      "source": "朝鲜基督徒",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-10-28",
+      "summary": "Five Ways to Pray for Persecuted Christians Make Jesus Known Everywhere",
+      "summary_zh": "为受迫害的基督徒祈祷的五种方法让耶稣无处不在",
+      "title_zh": "为受迫害的基督徒祈祷的五种方式",
+      "content": "",
+      "content_zh": "",
+      "author": "Make Jesus Known Everywhere",
+      "tags": [],
+      "language": "en",
+      "country": "KP",
+      "region": "亚洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-24T23:58:13.419972",
+      "extra": {
+        "provider": "google_news",
+        "query": "North Korea Christians persecution",
+        "publisher": "Make Jesus Known Everywhere"
+      },
+      "id": "17bdf076ed1b9fd1"
     },
     {
       "title": "CubaBrief: International Religious Freedom Day in Cuba",
@@ -10267,10 +10379,10 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.358928",
+      "fetched_at": "2026-12-24T23:58:12.920982",
       "extra": {
         "provider": "google_news",
-        "query": "Voice of the Martyrs",
+        "query": "Voice of the Martyrs persecution",
         "publisher": "Crosswalk.com"
       },
       "id": "06a07eb0816adfb1"
@@ -10709,7 +10821,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.946891",
+      "fetched_at": "2026-12-24T23:58:12.952162",
       "extra": {
         "provider": "google_news",
         "query": "Christian Solidarity Worldwide religious freedom",
@@ -10765,7 +10877,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.893561",
+      "fetched_at": "2026-12-24T23:58:13.018093",
       "extra": {
         "provider": "google_news",
         "query": "Release International persecution Christians",
@@ -10933,7 +11045,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.893289",
+      "fetched_at": "2026-12-24T23:58:13.016811",
       "extra": {
         "provider": "google_news",
         "query": "Release International persecution Christians",
@@ -11155,7 +11267,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.484422",
+      "fetched_at": "2026-12-24T23:58:13.329726",
       "extra": {
         "provider": "google_news",
         "query": "Nigeria Christians persecution Boko Haram",
@@ -11239,7 +11351,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.946326",
+      "fetched_at": "2026-12-24T23:58:12.951421",
       "extra": {
         "provider": "google_news",
         "query": "Christian Solidarity Worldwide religious freedom",
@@ -11350,7 +11462,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:14:54.665605",
+      "fetched_at": "2026-12-24T23:58:12.951757",
       "extra": {
         "provider": "google_news",
         "query": "Christian Solidarity Worldwide religious freedom",
@@ -11798,7 +11910,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:14:55.088458",
+      "fetched_at": "2026-12-24T23:58:13.687469",
       "extra": {
         "provider": "google_news",
         "query": "Middle East Christians persecution",
@@ -11965,7 +12077,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:14:54.665878",
+      "fetched_at": "2026-12-24T23:58:12.951916",
       "extra": {
         "provider": "google_news",
         "query": "Christian Solidarity Worldwide religious freedom",
@@ -12021,7 +12133,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:14:55.087743",
+      "fetched_at": "2026-12-24T23:58:13.687033",
       "extra": {
         "provider": "google_news",
         "query": "Middle East Christians persecution",
@@ -12186,7 +12298,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:07.894096",
+      "fetched_at": "2026-12-24T23:58:13.017975",
       "extra": {
         "provider": "google_news",
         "query": "Release International persecution Christians",
@@ -12417,62 +12529,6 @@
         "publisher": "亲友传真"
       },
       "id": "ba0aa2f93ffbfc2b"
-    },
-    {
-      "title": "What do persecuted Christians know that we don’t?",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTDR4bW1LWW12RFM0clhOZlNkVURyTjFRbFhWTlBvZ1FfTEU1bkh1SVpJQ2k4TjJBMlUzbGoyRjZsWm5lNnVIbDk2ZW1nOXNleDl2Ulc5aTYtWWdoZlh2dFhCTk1nNFlweklIZUw2ZVRjd1M3bUFWZGlTTXU1WDNlOFlGTmUtc25jeUg5NUNwUjFQN2h5T0NlZg?oc=5",
-      "category": "persecution",
-      "source": "Release International",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-09-25",
-      "summary": "What do persecuted Christians know that we don’t? Voice of Persecuted Christians",
-      "summary_zh": "受迫害的基督徒知道哪些我们不知道的事情？受迫害基督徒的声音",
-      "title_zh": "受迫害的基督徒知道我们不知道什么？",
-      "content": "",
-      "content_zh": "",
-      "author": "Voice of Persecuted Christians",
-      "tags": [],
-      "language": "en",
-      "country": "GB",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-15T14:56:27.410514",
-      "extra": {
-        "provider": "google_news",
-        "query": "Release International persecution Christians",
-        "publisher": "Voice of Persecuted Christians"
-      },
-      "id": "5a978e26e8d1e591"
-    },
-    {
-      "title": "'From textbooks to a hand-copied Bible': More than 500 North Korean records collected over 20 years go on display",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWDhlQS00N19EMVlvbkNJMldiQXlFRExYV3RoNHJyeG1sRVYxOGVLTlRMd3VCeXRIT0I4dV81NmxET1hUZzNQdml1d1ZoekhuZGl0amFnWjA0UUs2N3ZyemxFQWdjQzNOd185eklxZy12V0ZseV9HR25KT0d2c1hId1VTQUhQMEpVQm5kam5xcHd3VFFYQVEwbWlEUzVoZFNIaDFoLV9DVnRtLWRs?oc=5",
-      "category": "persecution",
-      "source": "朝鲜基督徒",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-09-25",
-      "summary": "'From textbooks to a hand-copied Bible': More than 500 North Korean records collected over 20 years go on display www.christiandaily.com",
-      "summary_zh": "“从教科书到手抄圣经” ： 20多年来收集的500多份朝鲜记录继续展出www.christiandaily.com",
-      "title_zh": "“从教科书到手抄圣经” ： 20多年来收集的500多份朝鲜记录继续展出",
-      "content": "",
-      "content_zh": "",
-      "author": "www.christiandaily.com",
-      "tags": [],
-      "language": "en",
-      "country": "KP",
-      "region": "亚洲",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-07T01:47:15.626361",
-      "extra": {
-        "provider": "google_news",
-        "query": "North Korea Christians persecution",
-        "publisher": "www.christiandaily.com"
-      },
-      "id": "5e1631bdbd39eaaa"
     }
   ]
 }

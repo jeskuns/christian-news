@@ -1,8 +1,8 @@
 {
   "category": "mission",
   "label": "宣教运动",
-  "count": 63,
-  "updated_at": "2026-12-24T08:06:56.429105+08:00",
+  "count": 62,
+  "updated_at": "2026-12-25T08:02:43.635310+08:00",
   "articles": [
     {
       "title": "Glenn Smith",
@@ -24,7 +24,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.680430",
+      "fetched_at": "2026-12-24T23:58:13.479354",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -108,7 +108,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.679166",
+      "fetched_at": "2026-12-24T23:58:13.478677",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -136,7 +136,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.679905",
+      "fetched_at": "2026-12-24T23:58:13.479124",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -192,7 +192,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:09.667250",
+      "fetched_at": "2026-12-24T23:58:14.246520",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -500,7 +500,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:09.458216",
+      "fetched_at": "2026-12-24T23:58:13.919503",
       "extra": {
         "provider": "google_news",
         "query": "Youth With A Mission YWAM",
@@ -724,7 +724,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:09.077189",
+      "fetched_at": "2026-12-24T23:58:13.987907",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -921,7 +921,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:09.350108",
+      "fetched_at": "2026-12-24T23:58:14.113837",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1189,7 +1189,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:09.667572",
+      "fetched_at": "2026-12-24T23:58:14.246948",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1217,7 +1217,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:09.667720",
+      "fetched_at": "2026-12-24T23:58:14.247039",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1300,7 +1300,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:09.521444",
+      "fetched_at": "2026-12-24T23:58:14.152948",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -1356,7 +1356,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:09.520970",
+      "fetched_at": "2026-12-24T23:58:14.152596",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -1412,7 +1412,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:09.077497",
+      "fetched_at": "2026-12-24T23:58:13.988092",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -1466,7 +1466,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:09.349914",
+      "fetched_at": "2026-12-24T23:58:14.113730",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1494,7 +1494,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:09.119818",
+      "fetched_at": "2026-12-24T23:58:13.942274",
       "extra": {
         "provider": "google_news",
         "query": "SIM mission Africa",
@@ -1550,7 +1550,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:09.667858",
+      "fetched_at": "2026-12-24T23:58:14.247290",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1714,7 +1714,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:08.679346",
+      "fetched_at": "2026-12-24T23:58:13.478797",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -1749,34 +1749,6 @@
         "publisher": "Rising Kashmir"
       },
       "id": "f4627a4216507800"
-    },
-    {
-      "title": "Richard and Valérie teach mission workers and Christians to walk in spiritual authority",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OT2ZnMXduVVJKNGZRTUpPOGtxeGo5T3JXcHp3RHJleENpY0hGRWZLMWZZR1VKT3huSDBJUXd5OENIQmVjRUtvSVowU21fYUEyeFBBWXB3X0VGOWt4VDhtM0VxbDVUMGRKNVlpbjRqOV9wUFBaLXc?oc=5",
-      "category": "mission",
-      "source": "SIM 宣教",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-09-25",
-      "summary": "Richard and Valérie teach mission workers and Christians to walk in spiritual authority Serving in Mission",
-      "summary_zh": "理查德和瓦莱丽教导传教士和基督徒在属灵权威中行走在传教中服务",
-      "title_zh": "理查德和瓦莱丽教导传教士和基督徒在属灵权威中行走",
-      "content": "",
-      "content_zh": "",
-      "author": "Serving in Mission",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-02T15:59:30.252832",
-      "extra": {
-        "provider": "google_news",
-        "query": "SIM mission Africa",
-        "publisher": "Serving in Mission"
-      },
-      "id": "6ffa3d2e2e740e45"
     }
   ]
 }

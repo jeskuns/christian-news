@@ -1,8 +1,8 @@
 {
   "category": "culture",
   "label": "文化媒体",
-  "count": 324,
-  "updated_at": "2026-12-24T08:06:56.312902+08:00",
+  "count": 328,
+  "updated_at": "2026-12-25T08:02:43.566943+08:00",
   "articles": [
     {
       "title": "‘Dune: Part Three’ Looks Great but Doesn’t Know Where to Look",
@@ -29,7 +29,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:12.556948",
+      "fetched_at": "2026-12-24T23:58:16.297273",
       "extra": {
         "feed_type": "rss20"
       },
@@ -92,7 +92,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:12.545342",
+      "fetched_at": "2026-12-24T23:58:16.292147",
       "extra": {
         "feed_type": "rss20"
       },
@@ -126,7 +126,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:12.550096",
+      "fetched_at": "2026-12-24T23:58:16.293231",
       "extra": {
         "feed_type": "rss20"
       },
@@ -158,7 +158,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:12.553116",
+      "fetched_at": "2026-12-24T23:58:16.294832",
       "extra": {
         "feed_type": "rss20"
       },
@@ -190,7 +190,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:12.541620",
+      "fetched_at": "2026-12-24T23:58:16.290132",
       "extra": {
         "feed_type": "rss20"
       },
@@ -226,7 +226,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:12.544279",
+      "fetched_at": "2026-12-24T23:58:16.291470",
       "extra": {
         "feed_type": "rss20"
       },
@@ -252,7 +252,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:13.024927",
+      "fetched_at": "2026-12-24T23:58:17.041580",
       "extra": {
         "feed_type": "rss20"
       },
@@ -278,7 +278,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:13.025159",
+      "fetched_at": "2026-12-24T23:58:17.041778",
       "extra": {
         "feed_type": "rss20"
       },
@@ -336,7 +336,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:12.526945",
+      "fetched_at": "2026-12-24T23:58:16.286921",
       "extra": {
         "feed_type": "rss20"
       },
@@ -369,7 +369,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:12.538257",
+      "fetched_at": "2026-12-24T23:58:16.288347",
       "extra": {
         "feed_type": "rss20"
       },
@@ -395,7 +395,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:13.024662",
+      "fetched_at": "2026-12-24T23:58:17.041451",
       "extra": {
         "feed_type": "rss20"
       },
@@ -429,7 +429,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:12.523051",
+      "fetched_at": "2026-12-24T23:58:16.284831",
       "extra": {
         "feed_type": "rss20"
       },
@@ -462,7 +462,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:12.525596",
+      "fetched_at": "2026-12-24T23:58:16.286164",
       "extra": {
         "feed_type": "rss20"
       },
@@ -488,7 +488,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:13.021746",
+      "fetched_at": "2026-12-24T23:58:17.039912",
       "extra": {
         "feed_type": "rss20"
       },
@@ -514,7 +514,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:13.021945",
+      "fetched_at": "2026-12-24T23:58:17.040019",
       "extra": {
         "feed_type": "rss20"
       },
@@ -545,7 +545,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:12.485306",
+      "fetched_at": "2026-12-24T23:58:16.279019",
       "extra": {
         "feed_type": "rss20"
       },
@@ -581,7 +581,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:12.488362",
+      "fetched_at": "2026-12-24T23:58:16.280686",
       "extra": {
         "feed_type": "rss20"
       },
@@ -613,7 +613,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:12.513660",
+      "fetched_at": "2026-12-24T23:58:16.282632",
       "extra": {
         "feed_type": "rss20"
       },
@@ -639,7 +639,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:13.019756",
+      "fetched_at": "2026-12-24T23:58:17.038571",
       "extra": {
         "feed_type": "rss20"
       },
@@ -665,7 +665,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:13.021534",
+      "fetched_at": "2026-12-24T23:58:17.039789",
       "extra": {
         "feed_type": "rss20"
       },
@@ -696,7 +696,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:12.478436",
+      "fetched_at": "2026-12-24T23:58:16.278262",
       "extra": {
         "feed_type": "rss20"
       },
@@ -722,7 +722,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:13.017790",
+      "fetched_at": "2026-12-24T23:58:17.037623",
       "extra": {
         "feed_type": "rss20"
       },
@@ -748,11 +748,96 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:13.019515",
+      "fetched_at": "2026-12-24T23:58:17.038440",
       "extra": {
         "feed_type": "rss20"
       },
       "id": "37405fc77299e445"
+    },
+    {
+      "title": "Wanted: A Good Shepherd for Helpless Sheep",
+      "url": "https://www.thegospelcoalition.org/article/good-shepherd-helpless-sheep/",
+      "category": "culture",
+      "source": "The Gospel Coalition",
+      "source_url": "https://www.thegospelcoalition.org/feed/",
+      "published": "2026-12-24",
+      "summary": "The Good Shepherd promises to tend, gather, carry, and lead his sheep all the way home.",
+      "summary_zh": "好牧人应许要看顾、聚集、背负并引领祂的羊一路归家。",
+      "title_zh": "征聘：为无助的羊群寻找一位好牧人",
+      "content": "Read He will tend his flock like a shepherd; he will gather the lambs in his arms; he will carry them in his bosom, and gently lead those that are with young. (Isa. 40:11) Reflect I’m not sure who thought it was a good idea to cast shepherds in a children’s Christmas play. It’s truly nothing short of madness to dress elementary-school boys in repurposed bathrobes, hand them wooden sticks, put them in charge of woolly preschoolers, and expect things to turn out well. Staffs will be used as swords and the sheep will cry. Little boys just don’t make good shepherds. Isaiah’s hearers had experience with bad shepherds too. Over the course of Old Testament Israel’s history, God’s people had endured prophets and priests who failed to care well for them. Isaiah condemned religious leaders who should have fed and protected the flock of Israel but who instead “turned to their own way, each to his own gain” (56:11). Such shepherds were ignorant, lazy, greedy, selfish drunkards—and they harmed the sheep by their foolishness (56:9–57:1). God’s people had endured prophets and priests who failed to care well for them. To people suffering under poor leaders, Isaiah’s prophecy in today’s verse would have been a glorious vision. Instead of the incompetent hirelings they’d had for generations, the Lord was going to send them a new shepherd. This shepherd would gather, rather than scatter, the sheep. He’d care for them rather than neglect them. He’d be gentle rather than abusive. This shepherd would lovingly do what their sinful leaders had failed to do. Best of all, this shepherd wouldn’t simply be God’s appointed servant. He’d be God himself (40:10). For hundreds of years, God’s people waited for this promise’s fulfillment, and then, in John 10, Jesus made a bold statement: “I am the good shepherd” (v. 11). This was no mere agricultural metaphor. This was a declaration of Isaiah’s prophecy fulfilled and of Jesus’s identity as God. His followers would have knowingly received it with joy. Here, finally, was the Shepherd who’d nourish the sheep with his own body, quench their thirst with his own Spirit, defeat their enemies with his own wounds, and gather them safely to himself for eternity at the cost of his own blood. Christ is the “great shepherd” (Heb. 13:20) and he’s the “one shepherd” (John 10:16). He’s the One whose voice we know and whose will we follow (v. 27). At times in this life, we may suffer under church leaders who fail us—sometimes grievously. We may have pastors and elders who neglect our souls or who sin against us. When we experience these griefs, we can cry out to the Lord as the people in Isaiah’s day doubtless did, asking the Good Shepherd to care for us. Here, finally, was the Shepherd who’d nourish the sheep with his own body and gather them safely to himself for eternity at the cost of his own blood. At other times, we’ll have earthly shepherds who love and minister to us well, undershepherds who obey Christ the Chief Shepherd (1 Pet. 5:2). When we experience their faithful shepherding, we can give thanks. They’re the gifts of the risen Christ to us (Eph. 4:10–12), and in their care we receive the care of Christ himself. Whether you’ve experienced good or bad earthly shepherds, Isaiah’s prophecy can remind you to trust in the Good Shepherd who promises to tend, gather, carry, and lead his sheep all the way home. Respond What needs do literal sheep have? How are those things a picture of believers’ needs in the local church? In what ways does Christ tend, gather, carry, and lead the flock? Thank God for sending Jesus, the Good Shepherd, to care for you.",
+      "content_zh": "",
+      "author": "Megan Hill",
+      "tags": [
+        "Christian Living",
+        "Advent",
+        "Christmas",
+        "Person of Christ"
+      ],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-24T23:58:16.274268",
+      "extra": {
+        "feed_type": "rss20"
+      },
+      "id": "a5ba931f56604859"
+    },
+    {
+      "title": "Is Christmas Too Sentimental?",
+      "url": "https://rss.desiringgod.org/link/10732/17576398/is-christmas-too-sentimental",
+      "category": "culture",
+      "source": "Desiring God",
+      "source_url": "https://www.desiringgod.org/blog.rss",
+      "published": "2026-12-24",
+      "summary": "What do we miss when the Christmas story is too sentimental? Pastor John draws from Matthew, Luke, and Revelation to reveal the warfare of Christ’s coming. Listen Now",
+      "summary_zh": "当圣诞节的故事过于煽情时，我们会错过什么？约翰牧师援引马太福音、路加福音和启示录，揭示基督降临所带来的争战。立即聆听",
+      "title_zh": "圣诞节是不是太感性了？",
+      "content": "",
+      "content_zh": "",
+      "author": "John Piper",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-24T23:58:17.037494",
+      "extra": {
+        "feed_type": "rss20"
+      },
+      "id": "3954baf6ed7dea29"
+    },
+    {
+      "title": "How a Kathakali Nativity travelled from Kerala to the Vatican—and sparked a global controversy",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYkJLSl9SbW5oV2tuYjhwY2RkdTdzR3A1NzlOOHM2WTkzZ1BuY09NSHh4dUFPSllxNVB6cmRJbjZTV2loYnRuVk4yQmVMTDYxN2JsTHVjNFcxOFY0Z3F1YnRPODZVUDE0NWgwUXdhZ1VQRTlWMlFmRGtQYnBSWjlmUjFFdGNQYU90ZEVNQ250YzIybFg3RVgzcjR3OWtCSHBa0gGmAUFVX3lxTE0yNGhCWThtS21LYTREOVNOOFQtWUt6X012UFJtTUMzenVESFhOX0hjdmJST3J5SEJTZlljMndfVzZVYm0xXzNPYzB4UF91NmxianRyaEthdG5hYWllUHhNcFhOMVZaZEFqcFh0bWxSMk1RXzh0cVo5UTF6cVE0NjgzUWZEcTlhcXltNHBNQUZxMWRBcXJKX0hUSU52RDE0ckd2c2JucXc?oc=5",
+      "category": "culture",
+      "source": "基督徒艺术",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-24",
+      "summary": "How a Kathakali Nativity travelled from Kerala to the Vatican—and sparked a global controversy The Week",
+      "summary_zh": "一个卡塔卡利耶稣诞生场景如何从喀拉拉邦一路来到梵蒂冈——并引发全球争议《周刊》",
+      "title_zh": "一个卡塔卡利耶稣降生故事如何从喀拉拉邦传到梵蒂冈，并引发全球争议",
+      "content": "",
+      "content_zh": "",
+      "author": "The Week",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-24T23:58:17.284081",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian art painting",
+        "publisher": "The Week"
+      },
+      "id": "bb0b1ce21437e76a"
     },
     {
       "title": "Was Christmas Originally a Pagan Holiday? New Evidence from the 3rd Century",
@@ -836,6 +921,34 @@
         "feed_type": "rss20"
       },
       "id": "b1b1a40c293a12a8"
+    },
+    {
+      "title": "Gospel in Art: Blessed be the Lord God of Israel, for he has visited us",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oYmZGN0swOVpLdG9oOWlnOXFiOUNjYlNyMVJtR3EyVUpsTGo1cGJzQ0hBbHVWNDdlTDJtYjlnMFNyWkdFakRXQ2FzRjVkbnhGMTBCbg?oc=5",
+      "category": "culture",
+      "source": "基督徒艺术",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-23",
+      "summary": "Gospel in Art: Blessed be the Lord God of Israel, for he has visited us Independent Catholic News",
+      "summary_zh": "艺术中的福音：应当称颂主——以色列的神，因他眷顾了他的百姓，为他们施行了救赎。独立天主教新闻",
+      "title_zh": "艺术中的福音：愿以色列的神耶和华受称颂，因祂眷顾祂的百姓，为他们施行救赎。",
+      "content": "",
+      "content_zh": "",
+      "author": "Independent Catholic News",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-24T23:58:17.283885",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian art painting",
+        "publisher": "Independent Catholic News"
+      },
+      "id": "c7d6ea5ce0c35c1f"
     },
     {
       "title": "Why He Can’t Quit Sports Betting—and How to Help",
@@ -1005,7 +1118,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:13.097164",
+      "fetched_at": "2026-12-24T23:58:16.847309",
       "extra": {
         "provider": "google_news",
         "query": "Jesus Film Project",
@@ -1404,7 +1517,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-22T02:00:37.460698",
+      "fetched_at": "2026-12-24T23:58:17.283990",
       "extra": {
         "provider": "google_news",
         "query": "Christian art painting",
@@ -2631,7 +2744,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:13.097344",
+      "fetched_at": "2026-12-24T23:58:16.847420",
       "extra": {
         "provider": "google_news",
         "query": "Jesus Film Project",
@@ -3505,7 +3618,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:13.612780",
+      "fetched_at": "2026-12-24T23:58:17.284409",
       "extra": {
         "provider": "google_news",
         "query": "Christian art painting",
@@ -5873,7 +5986,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:14:58.187168",
+      "fetched_at": "2026-12-24T23:58:16.561500",
       "extra": {
         "provider": "google_news",
         "query": "Christian film music movie",
@@ -6257,10 +6370,10 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:13.256277",
+      "fetched_at": "2026-12-24T23:58:16.561708",
       "extra": {
         "provider": "google_news",
-        "query": "Christian film music",
+        "query": "Christian film music movie",
         "publisher": "GodTube.com"
       },
       "id": "ef7f2300f03cd489"
@@ -7962,7 +8075,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:14:58.187662",
+      "fetched_at": "2026-12-24T23:58:16.561873",
       "extra": {
         "provider": "google_news",
         "query": "Christian film music movie",
@@ -8907,7 +9020,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:13.097623",
+      "fetched_at": "2026-12-24T23:58:16.847658",
       "extra": {
         "provider": "google_news",
         "query": "Jesus Film Project",
@@ -8963,7 +9076,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:13.613202",
+      "fetched_at": "2026-12-24T23:58:17.284623",
       "extra": {
         "provider": "google_news",
         "query": "Christian art painting",
@@ -9157,7 +9270,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:13.612159",
+      "fetched_at": "2026-12-24T23:58:17.284159",
       "extra": {
         "provider": "google_news",
         "query": "Christian art painting",

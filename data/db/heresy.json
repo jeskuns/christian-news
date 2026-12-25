@@ -1,9 +1,37 @@
 {
   "category": "heresy",
   "label": "异端辨析",
-  "count": 99,
-  "updated_at": "2026-12-24T08:06:56.425464+08:00",
+  "count": 101,
+  "updated_at": "2026-12-25T08:02:43.626563+08:00",
   "articles": [
+    {
+      "title": "How many Mormon missionaries die each year? Usually a few, and the church has reported eight in 2026",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMzMyaU5DUkIyNzNpNnNSS2RPUXVQY2ZYSVlhang3OU1DdWh5enhPc2V4REhrNW5SbGJnUk5lUjNudXM1cTQydXo3UldXSlpwdzk2ZE9ZVlZGN0pSbHFIOE5DbVZHU3F5dk9NdE1PU3NHbWtKY0J0dXE0dFBydDVZRl9zQXRfazlpLVlCanBaUkg0QmRqU05rSW1ac1JfWVRndUZodg?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-24",
+      "summary": "How many Mormon missionaries die each year? Usually a few, and the church has reported eight in 2026 Nacionale",
+      "summary_zh": "每年有多少摩门教传教士去世？通常只有几位，教会报告称2026年有八位传教士去世。Nacionale",
+      "title_zh": "每年有多少摩门教传教士死亡？通常只有几位，教会报告称2026年有八位传教士去世。",
+      "content": "",
+      "content_zh": "",
+      "author": "Nacionale",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-24T23:58:17.645392",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "Nacionale"
+      },
+      "id": "36a0f3490720baa4"
+    },
     {
       "title": "LDS Church announces the deaths of three missionaries",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNng5VjFfZ3QzeEViNkNmVm1sU0ZIUHROTFBlTEVRbDV3aFU5ZmJiVUFMY29LS0xONG5BdUZPQ2dxczUxQldBYlBTSzhobXg2WmMxYThabFNEVUtndERiUDZPT0FIYmM3ZU5aaVhJX2JSMGZuVGk4S2NvcjBWZE5LZHRjMno?oc=5",
@@ -24,13 +52,41 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:14.039005",
+      "fetched_at": "2026-12-24T23:58:17.645778",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
         "publisher": "The Salt Lake Tribune"
       },
       "id": "b8346f45b72218b3"
+    },
+    {
+      "title": "Church Announces the Deaths of Three Latter-day Saint Missionaries",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWm1RTWZUUnJORWIwWmVQZTJMakVndEhXRG9IZ1Njb2ZIWUtULTlBV19YemNQeHVrUENleFA1WEo3bGlUWnlEY1FRUEkwaWV1RGp4MU13eVF4S0Q3MjlfWER5SUVPdE1SNndNZGZVdDdNUUFrc1J4Y1JodVZ5VGFremdIXzFLcXpTcElaQ3RRNjV1UU8tVjI1dGFTbXY?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-23",
+      "summary": "Church Announces the Deaths of Three Latter-day Saint Missionaries LDS Daily",
+      "summary_zh": "教会宣布三名后期圣徒传教士去世LDS Daily",
+      "title_zh": "教会宣布三名后期圣徒传教士去世",
+      "content": "",
+      "content_zh": "",
+      "author": "LDS Daily",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-24T23:58:17.646096",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "LDS Daily"
+      },
+      "id": "0f7eef8aaf4d9303"
     },
     {
       "title": "The first non-English Book of Mormon gets a special 175-year reprint",
@@ -136,7 +192,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:14.038860",
+      "fetched_at": "2026-12-24T23:58:17.645301",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -164,7 +220,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:14.038362",
+      "fetched_at": "2026-12-24T23:58:17.645181",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -220,7 +276,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:14.038534",
+      "fetched_at": "2026-12-24T23:58:17.645479",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -556,7 +612,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:14.039160",
+      "fetched_at": "2026-12-24T23:58:17.645557",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",

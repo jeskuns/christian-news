@@ -2,7 +2,7 @@
   "category": "wiki",
   "label": "百科背景",
   "count": 66,
-  "updated_at": "2026-12-24T08:06:56.310363+08:00",
+  "updated_at": "2026-12-25T08:02:43.565678+08:00",
   "articles": [
     {
       "title": "Reformed Christianity",
@@ -24,7 +24,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:13.982588",
+      "fetched_at": "2026-12-24T23:58:17.359045",
       "extra": {
         "wordcount": 13115
       },
@@ -50,7 +50,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:14.643357",
+      "fetched_at": "2026-12-24T23:58:17.922458",
       "extra": {
         "wordcount": 25630
       },
@@ -76,7 +76,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:14.643387",
+      "fetched_at": "2026-12-24T23:58:17.922472",
       "extra": {
         "wordcount": 9256
       },
@@ -102,7 +102,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:14.976982",
+      "fetched_at": "2026-12-24T23:58:18.187546",
       "extra": {
         "wordcount": 26785
       },
@@ -128,7 +128,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:14.977011",
+      "fetched_at": "2026-12-24T23:58:18.187561",
       "extra": {
         "wordcount": 3170
       },
@@ -154,7 +154,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:15.289210",
+      "fetched_at": "2026-12-24T23:58:18.369194",
       "extra": {
         "wordcount": 23215
       },
@@ -180,7 +180,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:14.643412",
+      "fetched_at": "2026-12-24T23:58:17.922482",
       "extra": {
         "wordcount": 8724
       },
@@ -206,7 +206,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:13.982528",
+      "fetched_at": "2026-12-24T23:58:17.359009",
       "extra": {
         "wordcount": 34049
       },
@@ -232,7 +232,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:14.280739",
+      "fetched_at": "2026-12-24T23:58:17.592643",
       "extra": {
         "wordcount": 24817
       },
@@ -258,7 +258,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:15.289255",
+      "fetched_at": "2026-12-24T23:58:18.369233",
       "extra": {
         "wordcount": 348
       },
@@ -284,7 +284,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:15.289281",
+      "fetched_at": "2026-12-24T23:58:18.369248",
       "extra": {
         "wordcount": 8122
       },
@@ -310,7 +310,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:13.982548",
+      "fetched_at": "2026-12-24T23:58:17.359023",
       "extra": {
         "wordcount": 9950
       },
@@ -336,7 +336,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:14.977044",
+      "fetched_at": "2026-12-24T23:58:18.187579",
       "extra": {
         "wordcount": 7683
       },
@@ -362,7 +362,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:14.643446",
+      "fetched_at": "2026-12-24T23:58:17.922498",
       "extra": {
         "wordcount": 5045
       },
@@ -388,7 +388,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:14.280760",
+      "fetched_at": "2026-12-24T23:58:17.592655",
       "extra": {
         "wordcount": 31255
       },
@@ -414,7 +414,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:13.982570",
+      "fetched_at": "2026-12-24T23:58:17.359036",
       "extra": {
         "wordcount": 2466
       },
@@ -440,7 +440,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T00:00:14.280778",
+      "fetched_at": "2026-12-24T23:58:17.592663",
       "extra": {
         "wordcount": 19672
       },
@@ -530,7 +530,7 @@
       "category": "wiki",
       "source": "Wikipedia (en)",
       "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-12-23",
+      "published": "2026-12-24",
       "summary": "up Bible study in Wiktionary, the free dictionary. Bible study or Biblical study may refer to: Bible study (Christianity), the study of the Bible by people",
       "summary_zh": "在免费词典维基词典中进行圣经学习。圣经研究或圣经研究可以指：圣经研究（基督教），人们对圣经的研究",
       "title_zh": "圣经研究",
@@ -544,11 +544,63 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:15:00.296762",
+      "fetched_at": "2026-12-24T23:58:18.369208",
       "extra": {
         "wordcount": 252
       },
       "id": "77c9b9dd5e4f6d48"
+    },
+    {
+      "title": "Proto-Protestantism",
+      "url": "https://en.wikipedia.org/wiki/Proto-Protestantism",
+      "category": "wiki",
+      "source": "Wikipedia (en)",
+      "source_url": "https://en.wikipedia.org/w/api.php",
+      "published": "2026-12-24",
+      "summary": "Proto-Protestantism, also called pre-Protestantism, refers to individuals and movements that propagated various ideas later associated with Protestantism before",
+      "summary_zh": "原始新教，也称为前新教，是指后来传播与新教相关的各种思想的个人和运动。",
+      "title_zh": "原始-原始新教",
+      "content": "",
+      "content_zh": "",
+      "author": "",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-24T23:58:17.592673",
+      "extra": {
+        "wordcount": 9664
+      },
+      "id": "bcf3626112e992d6"
+    },
+    {
+      "title": "Greek Orthodox Church",
+      "url": "https://en.wikipedia.org/wiki/Greek_Orthodox_Church",
+      "category": "wiki",
+      "source": "Wikipedia (en)",
+      "source_url": "https://en.wikipedia.org/w/api.php",
+      "published": "2026-12-24",
+      "summary": "Jerusalem, the Church of Greece and the Church of Cyprus. The third meaning refers to the Church of Greece, an Eastern Orthodox church operating within",
+      "summary_zh": "耶路撒冷、希腊教会和塞浦路斯教会。第三个含义指的是希腊教会，这是一座在希腊境内运作的东正教教会。",
+      "title_zh": "希腊东正教",
+      "content": "",
+      "content_zh": "",
+      "author": "",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-24T23:58:18.187590",
+      "extra": {
+        "wordcount": 1499
+      },
+      "id": "e5ff167f874cb73f"
     },
     {
       "title": "Ecumenical Patriarchate of Constantinople",
@@ -575,32 +627,6 @@
         "wordcount": 9397
       },
       "id": "d043dc97f4a3de04"
-    },
-    {
-      "title": "Proto-Protestantism",
-      "url": "https://en.wikipedia.org/wiki/Proto-Protestantism",
-      "category": "wiki",
-      "source": "Wikipedia (en)",
-      "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-12-22",
-      "summary": "Proto-Protestantism, also called pre-Protestantism, refers to individuals and movements that propagated various ideas later associated with Protestantism before",
-      "summary_zh": "原始新教，也称为前新教，是指后来传播与新教相关的各种思想的个人和运动。",
-      "title_zh": "原始-原始新教",
-      "content": "",
-      "content_zh": "",
-      "author": "",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-22T02:00:37.793396",
-      "extra": {
-        "wordcount": 9664
-      },
-      "id": "bcf3626112e992d6"
     },
     {
       "title": "Protestantism by country",
@@ -887,32 +913,6 @@
         "wordcount": 6765
       },
       "id": "708a2cf3fc347de0"
-    },
-    {
-      "title": "Greek Orthodox Church",
-      "url": "https://en.wikipedia.org/wiki/Greek_Orthodox_Church",
-      "category": "wiki",
-      "source": "Wikipedia (en)",
-      "source_url": "https://en.wikipedia.org/w/api.php",
-      "published": "2026-11-26",
-      "summary": "Jerusalem, the Church of Greece and the Church of Cyprus. The third meaning refers to the Church of Greece, an Eastern Orthodox Church operating within",
-      "summary_zh": "耶路撒冷、希腊教会和塞浦路斯教会。第三个含义是指希腊教会，一个在境内运作的东正教教会。",
-      "title_zh": "希腊东正教",
-      "content": "",
-      "content_zh": "",
-      "author": "",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-11-26T02:42:30.372782",
-      "extra": {
-        "wordcount": 1499
-      },
-      "id": "e5ff167f874cb73f"
     },
     {
       "title": "Minister (Christianity)",
