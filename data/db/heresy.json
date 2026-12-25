@@ -1,8 +1,8 @@
 {
   "category": "heresy",
   "label": "异端辨析",
-  "count": 101,
-  "updated_at": "2026-12-25T08:02:43.626563+08:00",
+  "count": 102,
+  "updated_at": "2026-12-26T07:50:36.095242+08:00",
   "articles": [
     {
       "title": "How many Mormon missionaries die each year? Usually a few, and the church has reported eight in 2026",
@@ -24,7 +24,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T23:58:17.645392",
+      "fetched_at": "2026-12-25T23:45:49.031225",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -52,7 +52,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T23:58:17.645778",
+      "fetched_at": "2026-12-25T23:45:49.030981",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -164,7 +164,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-23T00:14:59.361114",
+      "fetched_at": "2026-12-25T23:45:49.031845",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -192,7 +192,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T23:58:17.645301",
+      "fetched_at": "2026-12-25T23:45:49.031111",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -227,6 +227,34 @@
         "publisher": "The Salt Lake Tribune"
       },
       "id": "0764ad3cee0865af"
+    },
+    {
+      "title": "Tabernacle Choir’s 2026 Christmas Concerts Celebrate ‘The Gift of Christmas’",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNHJPV09fbTZtR0dieS1NdXJXYUl0dkE4UmFsT1hzbTF2MjBUamZIMFltWEVLVmtZYk9yMW5EMkRURjJBUVgzendVUWNweThnOWJxRUd5dHhFanBnR1Z2c1pNaGRhRG9ONlFVV1ZidjNBUFU5MzNNT3NxMV9KOFY3SGp6WXAyQldZZHRQeGUyM2NGZlE?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-19",
+      "summary": "Tabernacle Choir’s 2026 Christmas Concerts Celebrate ‘The Gift of Christmas’ newsroom.churchofjesuschrist.org",
+      "summary_zh": "大礼拜堂唱诗班2026年圣诞音乐会庆祝「圣诞的礼物」newsroom.churchofjesuschrist.org",
+      "title_zh": "大礼堂唱诗班2026年圣诞音乐会庆祝“圣诞的礼物”",
+      "content": "",
+      "content_zh": "",
+      "author": "newsroom.churchofjesuschrist.org",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-25T23:45:49.031549",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "newsroom.churchofjesuschrist.org"
+      },
+      "id": "23127be07bee39b3"
     },
     {
       "title": "Taming a Peculiar People: How the Mormons Became American",
@@ -276,7 +304,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T23:58:17.645479",
+      "fetched_at": "2026-12-25T23:45:49.031338",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -612,7 +640,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T23:58:17.645557",
+      "fetched_at": "2026-12-25T23:45:49.031438",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",

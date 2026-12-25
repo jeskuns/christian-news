@@ -1,8 +1,8 @@
 {
   "category": "mission",
   "label": "宣教运动",
-  "count": 62,
-  "updated_at": "2026-12-25T08:02:43.635310+08:00",
+  "count": 63,
+  "updated_at": "2026-12-26T07:50:36.107502+08:00",
   "articles": [
     {
       "title": "Glenn Smith",
@@ -24,7 +24,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T23:58:13.479354",
+      "fetched_at": "2026-12-25T23:45:44.866251",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -108,7 +108,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T23:58:13.478677",
+      "fetched_at": "2026-12-25T23:45:44.865216",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -136,7 +136,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T23:58:13.479124",
+      "fetched_at": "2026-12-25T23:45:44.865793",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -192,7 +192,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T23:58:14.246520",
+      "fetched_at": "2026-12-25T23:45:45.528394",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -500,7 +500,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T23:58:13.919503",
+      "fetched_at": "2026-12-25T23:45:45.364058",
       "extra": {
         "provider": "google_news",
         "query": "Youth With A Mission YWAM",
@@ -591,6 +591,34 @@
         "publisher": "Juicy Ecumenism"
       },
       "id": "efaf5e7f343890ca"
+    },
+    {
+      "title": "The Completion of Bible Translation Is Within Reach: Global Church Steps Up",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTFdWeUxDOG1sVGhrWFl6WWluZ19SSnpycnNJRmNOX040cGx5UWp0TVp1YlhnUk1kV2lWX2J6U2YzMk9SVmhLcEVlOERMSXhyZ3B4SjYtZmhZUHNUSWtrRHZzeFFuTVlnRUkyLUQzWGVhSWxiemRsUW0zTU5ETmVqaDdldXFrc3RJY3pHSWI3dHRZdw?oc=5",
+      "category": "mission",
+      "source": "Wycliffe Bible Translators",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-11-12",
+      "summary": "The Completion of Bible Translation Is Within Reach: Global Church Steps Up CBN News",
+      "summary_zh": "圣经翻译即将完成：全球教会加紧努力（CBN新闻）",
+      "title_zh": "圣经翻译即将完成：全球教会加快步伐",
+      "content": "",
+      "content_zh": "",
+      "author": "CBN News",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-25T23:45:44.866152",
+      "extra": {
+        "provider": "google_news",
+        "query": "Wycliffe Bible translators",
+        "publisher": "CBN News"
+      },
+      "id": "62b116f5ce96017e"
     },
     {
       "title": "Mission India doubles impact of summer Bible clubs",
@@ -724,7 +752,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T23:58:13.987907",
+      "fetched_at": "2026-12-25T23:45:45.263833",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -921,7 +949,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T23:58:14.113837",
+      "fetched_at": "2026-12-25T23:45:45.562563",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1189,7 +1217,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T23:58:14.246948",
+      "fetched_at": "2026-12-25T23:45:45.528642",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1217,7 +1245,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T23:58:14.247039",
+      "fetched_at": "2026-12-25T23:45:45.528757",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1300,7 +1328,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T23:58:14.152948",
+      "fetched_at": "2026-12-25T23:45:45.498360",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -1356,7 +1384,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T23:58:14.152596",
+      "fetched_at": "2026-12-25T23:45:45.498064",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -1412,7 +1440,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T23:58:13.988092",
+      "fetched_at": "2026-12-25T23:45:45.264065",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -1466,7 +1494,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T23:58:14.113730",
+      "fetched_at": "2026-12-25T23:45:45.562435",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1550,7 +1578,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T23:58:14.247290",
+      "fetched_at": "2026-12-25T23:45:45.529059",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1714,7 +1742,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-24T23:58:13.478797",
+      "fetched_at": "2026-12-25T23:45:44.865352",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
