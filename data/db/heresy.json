@@ -1,9 +1,37 @@
 {
   "category": "heresy",
   "label": "异端辨析",
-  "count": 102,
-  "updated_at": "2026-12-26T07:50:36.095242+08:00",
+  "count": 104,
+  "updated_at": "2026-12-27T07:31:00.239098+08:00",
   "articles": [
+    {
+      "title": "「錯誤引述」抑或「捏造異端」？楊子聰補充函自證散播不實訊息",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80YjJTQlJsQTZkdzA0dnVxZzJjd1dQT3VtWHlxalk0YVdrOWN4X1pMZHRVdmhPcXQxeEhEMDZYOWIyd2dMbGh4VzQyZjZuZW9odVFtbVg1TFVsNkN5cFpqYXFKTjRDcDVBY2hRWGNvNA?oc=5",
+      "category": "heresy",
+      "source": "异端辨析（中文）",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-25",
+      "summary": "「錯誤引述」抑或「捏造異端」？楊子聰補充函自證散播不實訊息 基督日報",
+      "summary_zh": "",
+      "title_zh": "",
+      "content": "",
+      "content_zh": "",
+      "author": "基督日報",
+      "tags": [],
+      "language": "zh",
+      "country": "CN",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-26T23:27:12.012549",
+      "extra": {
+        "provider": "google_news",
+        "query": "基督教 异端",
+        "publisher": "基督日報"
+      },
+      "id": "da3ca9e21211f9c0"
+    },
     {
       "title": "How many Mormon missionaries die each year? Usually a few, and the church has reported eight in 2026",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMzMyaU5DUkIyNzNpNnNSS2RPUXVQY2ZYSVlhang3OU1DdWh5enhPc2V4REhrNW5SbGJnUk5lUjNudXM1cTQydXo3UldXSlpwdzk2ZE9ZVlZGN0pSbHFIOE5DbVZHU3F5dk9NdE1PU3NHbWtKY0J0dXE0dFBydDVZRl9zQXRfazlpLVlCanBaUkg0QmRqU05rSW1ac1JfWVRndUZodg?oc=5",
@@ -24,7 +52,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-25T23:45:49.031225",
+      "fetched_at": "2026-12-26T23:27:12.354465",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -52,7 +80,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-25T23:45:49.030981",
+      "fetched_at": "2026-12-26T23:27:12.354321",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -192,7 +220,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-25T23:45:49.031111",
+      "fetched_at": "2026-12-26T23:27:12.354581",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -257,6 +285,34 @@
       "id": "23127be07bee39b3"
     },
     {
+      "title": "Tabernacle Choir’s 2026 Christmas Concerts Celebrate ‘The Gift of Christ’",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNHJPV09fbTZtR0dieS1NdXJXYUl0dkE4UmFsT1hzbTF2MjBUamZIMFltWEVLVmtZYk9yMW5EMkRURjJBUVgzendVUWNweThnOWJxRUd5dHhFanBnR1Z2c1pNaGRhRG9ONlFVV1ZidjNBUFU5MzNNT3NxMV9KOFY3SGp6WXAyQldZZHRQeGUyM2NGZlE?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-19",
+      "summary": "Tabernacle Choir’s 2026 Christmas Concerts Celebrate ‘The Gift of Christ’ newsroom.churchofjesuschrist.org",
+      "summary_zh": "大礼拜堂唱诗班2026年圣诞音乐会庆祝「基督的恩赐」newsroom.churchofjesuschrist.org",
+      "title_zh": "大礼拜堂唱诗班2026年圣诞音乐会颂扬“基督的恩赐”",
+      "content": "",
+      "content_zh": "",
+      "author": "newsroom.churchofjesuschrist.org",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-26T23:27:12.356531",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "newsroom.churchofjesuschrist.org"
+      },
+      "id": "38fbb06d2b0e49c2"
+    },
+    {
       "title": "Taming a Peculiar People: How the Mormons Became American",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE45SmVyYU5aWDIzakFpOS1ubzlBRXhPWjc4bnRUeTlPTGdVQ0M3cTBWVVJBQWYtdUJ5eHk4?oc=5",
       "category": "heresy",
@@ -304,7 +360,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-25T23:45:49.031338",
+      "fetched_at": "2026-12-26T23:27:12.354700",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -640,7 +696,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-25T23:45:49.031438",
+      "fetched_at": "2026-12-26T23:27:12.354804",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
