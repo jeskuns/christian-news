@@ -2,7 +2,7 @@
   "category": "heresy",
   "label": "异端辨析",
   "count": 104,
-  "updated_at": "2026-12-27T07:31:00.239098+08:00",
+  "updated_at": "2026-12-28T07:37:06.740750+08:00",
   "articles": [
     {
       "title": "「錯誤引述」抑或「捏造異端」？楊子聰補充函自證散播不實訊息",
@@ -52,7 +52,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-26T23:27:12.354465",
+      "fetched_at": "2026-12-27T23:33:27.356573",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -80,7 +80,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-26T23:27:12.354321",
+      "fetched_at": "2026-12-27T23:33:27.356428",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -220,7 +220,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-26T23:27:12.354581",
+      "fetched_at": "2026-12-27T23:33:27.356939",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -304,7 +304,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-26T23:27:12.356531",
+      "fetched_at": "2026-12-27T23:33:27.357501",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -360,7 +360,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-26T23:27:12.354700",
+      "fetched_at": "2026-12-27T23:33:27.356700",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -696,7 +696,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-26T23:27:12.354804",
+      "fetched_at": "2026-12-27T23:33:27.357162",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
