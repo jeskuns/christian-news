@@ -1,9 +1,65 @@
 {
   "category": "heresy",
   "label": "异端辨析",
-  "count": 104,
-  "updated_at": "2026-12-28T07:37:06.740750+08:00",
+  "count": 106,
+  "updated_at": "2026-12-29T10:52:54.351765+08:00",
   "articles": [
+    {
+      "title": "Jana Riess: From missionaries to ‘Mormon wives’ — the top LDS stories of 2026",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PSXpjVWxSUS1SQ3I2d1JZREtPeXg5OXBna04ydG1SM2ZaX3lHVzdjNFZwaVliU0tGbHZhQXRZT1dfaUdiT0EtXzJidktjS0wzU0hDcXU0UlhyOE00Ul9ZMlFJY01NaXFrM1ZXYllvT0NpUU10X1NOR05wLTV3dw?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-28",
+      "summary": "Jana Riess: From missionaries to ‘Mormon wives’ — the top LDS stories of 2026 The Salt Lake Tribune",
+      "summary_zh": "雅娜·里斯：从传教士到“摩门妻子”——2026年最受关注的耶稣基督后期圣徒教会故事《盐湖论坛报》",
+      "title_zh": "雅娜·里斯：从传教士到“摩门妻子”——2026年最受关注的耶稣基督后期圣徒教会故事",
+      "content": "",
+      "content_zh": "",
+      "author": "The Salt Lake Tribune",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-29T02:48:37.215887",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "The Salt Lake Tribune"
+      },
+      "id": "f911b719fdb9b80a"
+    },
+    {
+      "title": "40% of once-active LDS members have left in 25 years, report finds",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTDZtanBSX0RyM1hucDUyZzhUck9YTzlrSVNGZXp4M1hNbm9HekpFTVVSNy1OekRLZk44VE5kNkJpZUxhLVdSUkoxUEk2TV9RQ0VNX1YyQ0pyNFQ2V1BaeEhPNVdqTmdLRGxVcDFRQ3Exc01uMVMwWjdJaDcwWXdiLVBmSkFPNjRzbm9r0gGQAUFVX3lxTE9DMm9HWG1JVTlaZC1GQWFBdUFOYzNwSGR4WC1QbXEzVC1oZ3VXVEdYUU5KQTVXLU5Xc3M1emgyODFlSEhrdjRJMlpteFVVLW1hM1hyT096SkFhaXd4MVdZVnhoaWR6ZEZfWDYzYTFZTnZFR3cwLUFBMklMai03dUxZckU5WGdrREtfNXNyYmhRNw?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-26",
+      "summary": "40% of once-active LDS members have left in 25 years, report finds NewsNation",
+      "summary_zh": "报告显示，25年来，40%的曾经活跃的耶稣基督后期圣徒教会成员已离开教会 NewsNation",
+      "title_zh": "报告显示，40%曾经活跃的耶稣基督后期圣徒教会成员在25年内离开了教会",
+      "content": "",
+      "content_zh": "",
+      "author": "NewsNation",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-29T02:48:37.216393",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "NewsNation"
+      },
+      "id": "d6f4d4f5eca098da"
+    },
     {
       "title": "「錯誤引述」抑或「捏造異端」？楊子聰補充函自證散播不實訊息",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80YjJTQlJsQTZkdzA0dnVxZzJjd1dQT3VtWHlxalk0YVdrOWN4X1pMZHRVdmhPcXQxeEhEMDZYOWIyd2dMbGh4VzQyZjZuZW9odVFtbVg1TFVsNkN5cFpqYXFKTjRDcDVBY2hRWGNvNA?oc=5",
@@ -52,7 +108,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-27T23:33:27.356573",
+      "fetched_at": "2026-12-29T02:48:37.216238",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -220,7 +276,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-27T23:33:27.356939",
+      "fetched_at": "2026-12-29T02:48:37.216719",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -360,7 +416,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-27T23:33:27.356700",
+      "fetched_at": "2026-12-29T02:48:37.216073",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -696,7 +752,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-27T23:33:27.357162",
+      "fetched_at": "2026-12-29T02:48:37.217019",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -1090,7 +1146,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-20T23:09:27.876979",
+      "fetched_at": "2026-12-29T02:48:37.217333",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
