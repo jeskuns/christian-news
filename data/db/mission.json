@@ -2,7 +2,7 @@
   "category": "mission",
   "label": "宣教运动",
   "count": 60,
-  "updated_at": "2026-12-30T09:20:07.329443+08:00",
+  "updated_at": "2026-12-31T09:01:30.726701+08:00",
   "articles": [
     {
       "title": "Glenn Smith",
@@ -24,7 +24,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-29T02:48:32.609700",
+      "fetched_at": "2026-12-31T00:56:23.420887",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -108,10 +108,10 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-30T01:15:15.148150",
+      "fetched_at": "2026-12-31T00:56:23.420501",
       "extra": {
         "provider": "google_news",
-        "query": "Wycliffe Bible",
+        "query": "Wycliffe Bible translators",
         "publisher": "KLTV.com"
       },
       "id": "8963784f5134d98a"
@@ -136,10 +136,10 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-30T01:15:15.148482",
+      "fetched_at": "2026-12-31T00:56:23.419940",
       "extra": {
         "provider": "google_news",
-        "query": "Wycliffe Bible",
+        "query": "Wycliffe Bible translators",
         "publisher": "KLTV.com"
       },
       "id": "71d4f35f2ab093e5"
@@ -192,7 +192,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-30T01:15:15.614914",
+      "fetched_at": "2026-12-31T00:56:24.153034",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -500,7 +500,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-30T01:15:15.283248",
+      "fetched_at": "2026-12-31T00:56:24.125815",
       "extra": {
         "provider": "google_news",
         "query": "Youth With A Mission YWAM",
@@ -752,7 +752,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-30T01:15:15.237559",
+      "fetched_at": "2026-12-31T00:56:23.696250",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -949,7 +949,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-30T01:15:15.508488",
+      "fetched_at": "2026-12-31T00:56:24.234730",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1217,7 +1217,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-30T01:15:15.614998",
+      "fetched_at": "2026-12-31T00:56:24.153122",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1245,7 +1245,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-30T01:15:15.615154",
+      "fetched_at": "2026-12-31T00:56:24.153288",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1384,7 +1384,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-30T01:15:15.552495",
+      "fetched_at": "2026-12-31T00:56:24.083698",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -1440,7 +1440,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-30T01:15:15.237764",
+      "fetched_at": "2026-12-31T00:56:23.696444",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -1494,7 +1494,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-30T01:15:15.508318",
+      "fetched_at": "2026-12-31T00:56:24.234561",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1522,7 +1522,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-30T01:15:15.307508",
+      "fetched_at": "2026-12-31T00:56:23.933917",
       "extra": {
         "provider": "google_news",
         "query": "SIM mission Africa",
@@ -1578,7 +1578,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-30T01:15:15.615389",
+      "fetched_at": "2026-12-31T00:56:24.153450",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
