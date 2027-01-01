@@ -1,9 +1,37 @@
 {
   "category": "heresy",
   "label": "异端辨析",
-  "count": 110,
-  "updated_at": "2026-12-31T09:01:30.723884+08:00",
+  "count": 111,
+  "updated_at": "2027-01-01T09:20:01.500292+08:00",
   "articles": [
+    {
+      "title": "Latest from Mormon Land: Church paid $526,316 per unit for an apartment complex; best of 2026",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRXowZ2pHRWJoeEVWMnhJYl9veTgtSEFRUjRaQ25BRFZXbzA5QU9UWFRaVTl2ZDNNRmE4R3RxVU9VNmlnOFdFaXlLSjVqTlJxOGtBUEg1cm1MSkljd3B1LU95NTdlUmxOTlg5T0l0WG1MR0tDZFotQ1EwemJtVlE3UDBtaDg?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-31",
+      "summary": "Latest from Mormon Land: Church paid $526,316 per unit for an apartment complex; best of 2026 The Salt Lake Tribune",
+      "summary_zh": "摩门之地最新消息：教会以每套526,316美元的价格购买了一处公寓楼；2026年最佳《盐湖城论坛报》",
+      "title_zh": "摩门之地最新消息：教会以每套526,316美元的价格购买了一处公寓楼；2026年最佳投资",
+      "content": "",
+      "content_zh": "",
+      "author": "The Salt Lake Tribune",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2027-01-01T01:15:22.405796",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "The Salt Lake Tribune"
+      },
+      "id": "0feda3ad5176f198"
+    },
     {
       "title": "LDS Church’s lawsuit against ‘Mormon Stories’ podcast allowed to proceed",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeHUtWmQxT2VhMDRXRmNwLTZDSThnTmJWZmdfYWtYczFrbUlPdmVnUGtwV3VXMW9TeXVoMUFuUHlJY3BxNml0S0dfNHB1eGtENnhHRlp2cXpseV9VMzhpdVpHdFlxYzRuTnkxUDZTTU1yZ24tX1dpZ1VlSVUxbjJ5U1Z1TGhLenFNSkpvY2Z2ckRYbFFZM2p6NkUwNGpURlEteXZVM2ZLTWlHSFBvcUtKY2t0ZkJBS1pWendEcnJXOEE4cXpwWDM0US12VDc3QQ?oc=5",
@@ -12,7 +40,7 @@
       "source_url": "https://news.google.com/rss/search",
       "published": "2026-12-30",
       "summary": "LDS Church’s lawsuit against ‘Mormon Stories’ podcast allowed to proceed ABC4 Utah",
-      "summary_zh": "",
+      "summary_zh": "犹他州ABC4电视台报道：耶稣基督后期圣徒教会起诉“摩门故事”播客的诉讼获准进行",
       "title_zh": "耶稣基督后期圣徒教会对“摩门故事”播客的诉讼获准进行",
       "content": "",
       "content_zh": "",
@@ -24,7 +52,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-31T00:56:27.677517",
+      "fetched_at": "2027-01-01T01:15:22.405625",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -40,7 +68,7 @@
       "source_url": "https://news.google.com/rss/search",
       "published": "2026-12-30",
       "summary": "LDS Church’s lawsuit against ‘Mormon Stories’ podcast allowed to proceed Yahoo",
-      "summary_zh": "",
+      "summary_zh": "耶稣基督后期圣徒教会对“摩门故事”播客的诉讼获准进行 Yahoo",
       "title_zh": "耶稣基督后期圣徒教会对“摩门故事”播客的诉讼获准进行",
       "content": "",
       "content_zh": "",
@@ -52,7 +80,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-31T00:56:27.677609",
+      "fetched_at": "2027-01-01T01:15:22.405708",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -80,7 +108,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-31T00:56:27.677389",
+      "fetched_at": "2027-01-01T01:15:22.405520",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -164,7 +192,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-31T00:56:27.677789",
+      "fetched_at": "2027-01-01T01:15:22.405872",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -388,7 +416,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-31T00:56:27.677950",
+      "fetched_at": "2027-01-01T01:15:22.406036",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -864,7 +892,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-31T00:56:27.678194",
+      "fetched_at": "2027-01-01T01:15:22.406362",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
