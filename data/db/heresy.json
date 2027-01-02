@@ -2,7 +2,7 @@
   "category": "heresy",
   "label": "异端辨析",
   "count": 111,
-  "updated_at": "2027-01-01T09:20:01.500292+08:00",
+  "updated_at": "2027-01-02T09:12:10.464461+08:00",
   "articles": [
     {
       "title": "Latest from Mormon Land: Church paid $526,316 per unit for an apartment complex; best of 2026",
@@ -52,7 +52,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2027-01-01T01:15:22.405625",
+      "fetched_at": "2027-01-02T01:07:55.745312",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -80,13 +80,41 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2027-01-01T01:15:22.405708",
+      "fetched_at": "2027-01-02T01:07:55.745391",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
         "publisher": "Yahoo"
       },
       "id": "1bb86d8bf9086680"
+    },
+    {
+      "title": "The LDS Church Lawsuit Against Mormon Stories: Timeline, Court Filings & FAQ",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BUjdkRTFHeTgydTFnUU1vRHZDUlRaTU9lWC1zcUFnMlViTjIyQkxuRldlSWZrMV9ub21YenphRllHUE9CdTN6Yk50ZEdod3lrYU1xWUZsTnRyRWx6WGc?oc=5",
+      "category": "heresy",
+      "source": "摩门教 LDS",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-30",
+      "summary": "The LDS Church Lawsuit Against Mormon Stories: Timeline, Court Filings & FAQ Mormon Stories",
+      "summary_zh": "耶稣基督后期圣徒教会起诉“摩门故事”：时间线、法院诉讼文件和常见问题解答“摩门故事”",
+      "title_zh": "耶稣基督后期圣徒教会起诉《摩门故事》：时间线、法院诉讼文件和常见问题解答",
+      "content": "",
+      "content_zh": "",
+      "author": "Mormon Stories",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2027-01-02T01:07:55.745224",
+      "extra": {
+        "provider": "google_news",
+        "query": "Mormon LDS church",
+        "publisher": "Mormon Stories"
+      },
+      "id": "bba1e2e3fca01a74"
     },
     {
       "title": "‘Mormon Stories’ podcast loses a round in federal court. LDS Church’s lawsuit will proceed.",
@@ -108,7 +136,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2027-01-01T01:15:22.405520",
+      "fetched_at": "2027-01-02T01:07:55.745107",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -164,7 +192,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-31T00:56:27.677698",
+      "fetched_at": "2027-01-02T01:07:55.745550",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -416,7 +444,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2027-01-01T01:15:22.406036",
+      "fetched_at": "2027-01-02T01:07:55.745630",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",
@@ -535,34 +563,6 @@
         "publisher": "Howl.link"
       },
       "id": "2248380800d4ebd5"
-    },
-    {
-      "title": "The LDS Church Lawsuit Against Mormon Stories: Timeline, Court Filings & FAQ",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BUjdkRTFHeTgydTFnUU1vRHZDUlRaTU9lWC1zcUFnMlViTjIyQkxuRldlSWZrMV9ub21YenphRllHUE9CdTN6Yk50ZEdod3lrYU1xWUZsTnRyRWx6WGc?oc=5",
-      "category": "heresy",
-      "source": "摩门教 LDS",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-12-18",
-      "summary": "The LDS Church Lawsuit Against Mormon Stories: Timeline, Court Filings & FAQ Mormon Stories",
-      "summary_zh": "耶稣基督后期圣徒教会起诉“摩门故事”：时间线、法院诉讼文件和常见问题解答“摩门故事”",
-      "title_zh": "耶稣基督后期圣徒教会起诉《摩门故事》：时间线、法院诉讼文件和常见问题解答",
-      "content": "",
-      "content_zh": "",
-      "author": "Mormon Stories",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-30T01:15:19.245673",
-      "extra": {
-        "provider": "google_news",
-        "query": "Mormon LDS church",
-        "publisher": "Mormon Stories"
-      },
-      "id": "bba1e2e3fca01a74"
     },
     {
       "title": "Gordon Monson: Nutjobs? Love and respect you, Elder Bednar, but, c’mon, choose a better word.",
@@ -892,7 +892,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2027-01-01T01:15:22.406362",
+      "fetched_at": "2027-01-02T01:07:55.745985",
       "extra": {
         "provider": "google_news",
         "query": "Mormon LDS church",

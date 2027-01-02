@@ -1,9 +1,37 @@
 {
   "category": "mission",
   "label": "宣教运动",
-  "count": 60,
-  "updated_at": "2027-01-01T09:20:01.502666+08:00",
+  "count": 59,
+  "updated_at": "2027-01-02T09:12:10.466698+08:00",
   "articles": [
+    {
+      "title": "Confronting workplace injustice part of Christian mission, Nigerian bishop says",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSjNSSVI2cV8tREVRUFNNd2Y0LVlyU0J2MDNHbGtibTJuSlNiVVZvbjlydHNJTHI4NFBZM2pKQkZpSy1mS25yQmNWYkkzY1F2bUNOS0Nvd05vdGpFZWp6amxzbXRvUXlCWXplMWhmUTZHa3dyT3lqUUJ4TkNyWmg4RkdTUUNVRW1JLTFhWWJrN0RydUQ0ZVRVdW93V2RkV1ZOeG1ZVlpjdkZSaWZ5VnowSWJ2ZHoycHM?oc=5",
+      "category": "mission",
+      "source": "非洲宣教",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-22",
+      "summary": "Confronting workplace injustice part of Christian mission, Nigerian bishop says EWTN News",
+      "summary_zh": "尼日利亚主教说，面对工作场所的不公正是基督教使命的一部分， EWTN新闻",
+      "title_zh": "尼日利亚主教说，面对工作场所的不公正是基督徒使命的一部分",
+      "content": "",
+      "content_zh": "",
+      "author": "EWTN News",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "非洲",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2027-01-02T01:07:52.252818",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian mission Africa",
+        "publisher": "EWTN News"
+      },
+      "id": "5b75fe7b127f5fd1"
+    },
     {
       "title": "Glenn Smith",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QMWktMjN6UldVSEhJRjJ6cVQ2V1diWFZQVERWdTRlZFVxS1ZWcERHMWxaSHN0VTdmWlFCVGJCb2NTSXRGQi11MnQwM2hKMG80UnNCRUdGVkFOQlYxeHh4b2NneEU5NEpsTllMNjBYMHltd2xv?oc=5",
@@ -108,7 +136,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2027-01-01T01:15:18.279246",
+      "fetched_at": "2027-01-02T01:07:51.656104",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -136,7 +164,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2027-01-01T01:15:18.278701",
+      "fetched_at": "2027-01-02T01:07:51.655545",
       "extra": {
         "provider": "google_news",
         "query": "Wycliffe Bible translators",
@@ -192,7 +220,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2027-01-01T01:15:19.071509",
+      "fetched_at": "2027-01-02T01:07:52.252934",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -500,7 +528,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2027-01-01T01:15:18.758715",
+      "fetched_at": "2027-01-02T01:07:52.100358",
       "extra": {
         "provider": "google_news",
         "query": "Youth With A Mission YWAM",
@@ -668,7 +696,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-17T23:24:48.269261",
+      "fetched_at": "2027-01-02T01:07:52.208191",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -752,7 +780,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2027-01-01T01:15:18.564744",
+      "fetched_at": "2027-01-02T01:07:51.932044",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -949,7 +977,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2027-01-01T01:15:18.800213",
+      "fetched_at": "2027-01-02T01:07:52.170901",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1217,41 +1245,13 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2027-01-01T01:15:19.071713",
+      "fetched_at": "2027-01-02T01:07:52.253135",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
         "publisher": "The Christian Chronicle"
       },
       "id": "9b4410a781c81e4f"
-    },
-    {
-      "title": "Confronting workplace injustice part of Christian mission, Nigerian bishop says",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSjNSSVI2cV8tREVRUFNNd2Y0LVlyU0J2MDNHbGtibTJuSlNiVVZvbjlydHNJTHI4NFBZM2pKQkZpSy1mS25yQmNWYkkzY1F2bUNOS0Nvd05vdGpFZWp6amxzbXRvUXlCWXplMWhmUTZHa3dyT3lqUUJ4TkNyWmg4RkdTUUNVRW1JLTFhWWJrN0RydUQ0ZVRVdW93V2RkV1ZOeG1ZVlpjdkZSaWZ5VnowSWJ2ZHoycHM?oc=5",
-      "category": "mission",
-      "source": "非洲宣教",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-10-22",
-      "summary": "Confronting workplace injustice part of Christian mission, Nigerian bishop says EWTN News",
-      "summary_zh": "尼日利亚主教说，面对工作场所的不公正是基督教使命的一部分， EWTN新闻",
-      "title_zh": "尼日利亚主教说，面对工作场所的不公正是基督徒使命的一部分",
-      "content": "",
-      "content_zh": "",
-      "author": "EWTN News",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "非洲",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2027-01-01T01:15:19.071794",
-      "extra": {
-        "provider": "google_news",
-        "query": "Christian mission Africa",
-        "publisher": "EWTN News"
-      },
-      "id": "5b75fe7b127f5fd1"
     },
     {
       "title": "Sim Lab: The Importance of Pilots Being ‘Mission Ready’",
@@ -1384,7 +1384,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2027-01-01T01:15:18.866083",
+      "fetched_at": "2027-01-02T01:07:52.208278",
       "extra": {
         "provider": "google_news",
         "query": "unreached people groups mission",
@@ -1440,7 +1440,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2027-01-01T01:15:18.564924",
+      "fetched_at": "2027-01-02T01:07:51.932258",
       "extra": {
         "provider": "google_news",
         "query": "Operation Mobilization mission",
@@ -1494,7 +1494,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2027-01-01T01:15:18.800035",
+      "fetched_at": "2027-01-02T01:07:52.170788",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission to Muslims",
@@ -1522,7 +1522,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2027-01-01T01:15:18.614580",
+      "fetched_at": "2027-01-02T01:07:51.985004",
       "extra": {
         "provider": "google_news",
         "query": "SIM mission Africa",
@@ -1578,7 +1578,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2027-01-01T01:15:19.071873",
+      "fetched_at": "2027-01-02T01:07:52.253248",
       "extra": {
         "provider": "google_news",
         "query": "Christian mission Africa",
@@ -1606,7 +1606,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2027-01-01T01:15:18.507055",
+      "fetched_at": "2027-01-02T01:07:51.764202",
       "extra": {
         "provider": "google_news",
         "query": "Frontiers Islamic world mission",
@@ -1669,34 +1669,6 @@
         "publisher": "National Guard.mil"
       },
       "id": "5bf5ea3cb30d1b34"
-    },
-    {
-      "title": "「為什麼我們要宣教？」蔡頌輝牧師從《創世記》談起",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11bHgycmg1M18tVjhGNDNsUXVUZEloNl9qV0dQV3ZwOTZRNV9KbU5XUG1VTnNwYUNRZ2lma0ZGZi1FZV9fekZqOEc3cEdfNUtCZ0R4em1KZE5uWWdqeU96UC1TcWF5MERnUEx4TUNoSQ?oc=5",
-      "category": "mission",
-      "source": "宣教运动（中文）",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-10-03",
-      "summary": "「為什麼我們要宣教？」蔡頌輝牧師從《創世記》談起 基督日報",
-      "summary_zh": "",
-      "title_zh": "",
-      "content": "",
-      "content_zh": "",
-      "author": "基督日報",
-      "tags": [],
-      "language": "zh",
-      "country": "CN",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-12-15T14:56:28.240131",
-      "extra": {
-        "provider": "google_news",
-        "query": "基督教 宣教 宣教士 差会",
-        "publisher": "基督日報"
-      },
-      "id": "bc5381d5b2cbaa40"
     }
   ]
 }
